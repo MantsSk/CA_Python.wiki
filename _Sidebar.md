@@ -1,4 +1,4 @@
-**Kursas**
+**# Kursas**
 
 **Duomenų vizualizacija**:\
 [Seaborn teorija](https://github.com/robotautas/kursas/blob/master/Seaborn/Seaborn.ipynb)\
