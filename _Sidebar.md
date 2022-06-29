@@ -9,7 +9,7 @@
 [6. Objektinis Programavimas](https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/ETluWhSU6kZCoFXf4SYWlDQBDz5tlU8MHC_sRro1L-AcOA?e=PY3Pzx)\
 [7. Objektinis Programavimas 2](https://github.com/MantasSkara/CA_Python/blob/master/Skaidres-Medziaga/07_paskaita%20(Objektinis%20programavimas.%202%20dalis).pptx)\
 [8. Debugger/Import](https://github.com/MantasSkara/CA_Python/blob/master/Skaidres-Medziaga/08_paskaita%20(debugger%20ir%20import).pptx)\
-[9. Properties](https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/EaISLEFfyG5Hl-C3JjgMM4gBanWAAR8UZHVhegXjqOEmeg?e=0lkiQE)\
+[9. Properties](https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/EaISLEFfyG5Hl-C3JjgMM4gBanWAAR8UZHVhegXjqOEmeg?e=0lkiQE)
 
 ### Duomenų vizualizacija
 
