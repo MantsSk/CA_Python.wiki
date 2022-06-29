@@ -3,6 +3,11 @@
 ### Kartojimas
 
 ### Duomenų vizualizacija
-[Seaborn teorija](https://github.com/robotautas/kursas/blob/master/Seaborn/Seaborn.ipynb)\
-[Seaborn užduotys](https://github.com/robotautas/kursas/blob/master/Seaborn/seaborn_uzduotys.ipynb)\
-[Seaborn atsakymai](https://github.com/robotautas/kursas/blob/master/Seaborn/seaborn_atsakymai.ipynb)
+
+[Matplotlib teorija](https://github.com/MantasSkara/CA_Python/blob/master/DataVisualisation/Matplotlib.ipynb)\
+[Matplotlib užduotys](https://github.com/MantasSkara/CA_Python/blob/master/DataVisualisation/Matplotlib_uzduotys.ipynb)\
+[Matplotlib atsakymai](https://github.com/MantasSkara/CA_Python/blob/master/DataVisualisation/Matplotlib_atsakymai.ipynb)
+
+[Seaborn teorija](https://github.com/MantasSkara/CA_Python/blob/master/DataVisualisation/Seaborn.ipynb)\
+[Seaborn užduotys](https://github.com/MantasSkara/CA_Python/blob/master/DataVisualisation/seaborn_uzduotys.ipynb)\
+[Seaborn atsakymai](https://github.com/MantasSkara/CA_Python/blob/master/DataVisualisation/seaborn_atsakymai.ipynb)
