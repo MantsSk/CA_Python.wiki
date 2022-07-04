@@ -14,23 +14,24 @@
 [Duomenų bazės](https://github.com/DonatasNoreika/python1lygis/wiki/Duomen%C5%B3-baz%C4%97s)\
 [Duomenų bazės ORM (SQLAlchemy)](https://github.com/DonatasNoreika/python1lygis/wiki/Duomen%C5%B3-baz%C4%97s-2)\
 [Flask](https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/EfgzpTuPekJMngjjVNdjok0BIK6_PrJuns5XX5J1F5WwLw?e=LZedc7)\
-[GIT] (https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/EUcl8I2EjExMgmQtUMsarJsBWiO9qCXBSodY2r3Cbhyx1g?e=OFwTte)\
-[Triukai su sąrašais] (https://github.com/DonatasNoreika/python1lygis/wiki/Triukai-su-s%C4%85ra%C5%A1ais) \
-[Tkinter] (https://github.com/DonatasNoreika/python1lygis/wiki/Triukai-su-s%C4%85ra%C5%A1ais) \
-[Logginimas] (https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/EY8VzHAggk1Cp3jKby5Lc7wBeREY_frkXIp0OVR-eq7Tww?e=M8NMgU) \
-[Konsultacija] (https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/EaHPiuo5oZFEo9fUX4a3PvQBUNdP0Inaar9BXNU1xPXrdw?e=l9ny4h) 
+[GIT](https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/EUcl8I2EjExMgmQtUMsarJsBWiO9qCXBSodY2r3Cbhyx1g?e=OFwTte)\
+[Triukai su sąrašais](https://github.com/DonatasNoreika/python1lygis/wiki/Triukai-su-s%C4%85ra%C5%A1ais) \
+[Tkinter](https://github.com/DonatasNoreika/python1lygis/wiki/Triukai-su-s%C4%85ra%C5%A1ais) \
+[Logginimas](https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/EY8VzHAggk1Cp3jKby5Lc7wBeREY_frkXIp0OVR-eq7Tww?e=M8NMgU) \
+[Konsultacija](https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/EaHPiuo5oZFEo9fUX4a3PvQBUNdP0Inaar9BXNU1xPXrdw?e=l9ny4h) 
 
 ### Python level 2 medžiaga
-[Dekoratoriai] (https://github.com/robotautas/kursas/wiki/Dekoratoriai-I) \
-[RegEx] (https://github.com/robotautas/kursas/wiki/Regex-I) \
-[Pillow] (https://github.com/robotautas/kursas/wiki/Pillow) \
-[Requests] (https://github.com/robotautas/kursas/wiki/Requests-u%C5%BEduotys) \
-[Beautiful-Soup) (https://github.com/robotautas/kursas/wiki/Beautiful-Soup) \
-[Email] (https://github.com/robotautas/kursas/wiki/Email)
+[Dekoratoriai](https://github.com/robotautas/kursas/wiki/Dekoratoriai-I) \
+[Generatoriai](https://github.com/robotautas/kursas/wiki/Generatoriai) \
+[RegEx](https://github.com/robotautas/kursas/wiki/Regex-I) \
+[Pillow](https://github.com/robotautas/kursas/wiki/Pillow) \
+[Requests](https://github.com/robotautas/kursas/wiki/Requests-u%C5%BEduotys) \
+[Beautiful-Soup)(https://github.com/robotautas/kursas/wiki/Beautiful-Soup) \
+[Email](https://github.com/robotautas/kursas/wiki/Email)
 
 ### Duomenų analizė
-[NumPy (Užduotys ir Teorija)] (https://github.com/robotautas/kursas/tree/master/NumPy) \ 
-[Pandas (Užduotys ir Teorija)] (https://github.com/robotautas/kursas/tree/master/Pandas) \
+[NumPy (Užduotys ir Teorija)](https://github.com/robotautas/kursas/tree/master/NumPy) \ 
+[Pandas (Užduotys ir Teorija)](https://github.com/robotautas/kursas/tree/master/Pandas) \
 
 ### Duomenų vizualizacija
 
