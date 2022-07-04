@@ -12,9 +12,9 @@
 [Properties](https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/EaISLEFfyG5Hl-C3JjgMM4gBanWAAR8UZHVhegXjqOEmeg?e=0lkiQE)\
 [UNIT Tests](https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/Eduw4y0Us45ApbS4N-cgASkBxn_jkNFFx-jBVGwOFn-_FA?e=1vJ41z)\
 [Duomenų bazės](https://github.com/DonatasNoreika/python1lygis/wiki/Duomen%C5%B3-baz%C4%97s)\
-[Duomenų bazės ORM (SQLAlchemy) ](https://github.com/DonatasNoreika/python1lygis/wiki/Duomen%C5%B3-baz%C4%97s-2)\
-[Flask ](https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/EfgzpTuPekJMngjjVNdjok0BIK6_PrJuns5XX5J1F5WwLw?e=LZedc7)\
-[GIT ] (https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/EUcl8I2EjExMgmQtUMsarJsBWiO9qCXBSodY2r3Cbhyx1g?e=OFwTte)\
+[Duomenų bazės ORM (SQLAlchemy)](https://github.com/DonatasNoreika/python1lygis/wiki/Duomen%C5%B3-baz%C4%97s-2)\
+[Flask](https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/EfgzpTuPekJMngjjVNdjok0BIK6_PrJuns5XX5J1F5WwLw?e=LZedc7)\
+[GIT] (https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/EUcl8I2EjExMgmQtUMsarJsBWiO9qCXBSodY2r3Cbhyx1g?e=OFwTte)\
 [Triukai su sąrašais] (https://github.com/DonatasNoreika/python1lygis/wiki/Triukai-su-s%C4%85ra%C5%A1ais) \
 [Tkinter] (https://github.com/DonatasNoreika/python1lygis/wiki/Triukai-su-s%C4%85ra%C5%A1ais) \
 [Logginimas] (https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/EY8VzHAggk1Cp3jKby5Lc7wBeREY_frkXIp0OVR-eq7Tww?e=M8NMgU) \
