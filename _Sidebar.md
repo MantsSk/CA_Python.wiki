@@ -31,15 +31,10 @@
 [Email](https://github.com/robotautas/kursas/wiki/Email)
 
 ### Duomenų analizė
-[NumPy](https://github.com/robotautas/kursas/blob/master/NumPy) \ 
+[NumPy](https://github.com/robotautas/kursas/blob/master/NumPy) \
 [Pandas - Teorija ir Užduotys](https://github.com/robotautas/kursas/tree/master/Pandas) 
 
 ### Duomenų vizualizacija
 
-[Matplotlib teorija](https://github.com/MantasSkara/CA_Python/blob/master/DataVisualisation/Matplotlib.ipynb)\
-[Matplotlib užduotys](https://github.com/MantasSkara/CA_Python/blob/master/DataVisualisation/Matplotlib_uzduotys.ipynb)\
-[Matplotlib atsakymai](https://github.com/MantasSkara/CA_Python/blob/master/DataVisualisation/Matplotlib_atsakymai.ipynb)
-
-[Seaborn teorija](https://github.com/MantasSkara/CA_Python/blob/master/DataVisualisation/Seaborn.ipynb)\
-[Seaborn užduotys](https://github.com/MantasSkara/CA_Python/blob/master/DataVisualisation/seaborn_uzduotys.ipynb)\
-[Seaborn atsakymai](https://github.com/MantasSkara/CA_Python/blob/master/DataVisualisation/seaborn_atsakymai.ipynb)
+[Matplotlib - Teorija ir Užduotys](https://github.com/MantasSkara/CA_Python/blob/master/DataVisualisation/Matplotlib) \
+[Seaborn - Teorija ir Užduotys](https://github.com/MantasSkara/CA_Python/blob/master/DataVisualisation/Seaborn) 
