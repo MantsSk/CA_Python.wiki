@@ -21,17 +21,18 @@
 [Konsultacija](https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/EaHPiuo5oZFEo9fUX4a3PvQBUNdP0Inaar9BXNU1xPXrdw?e=l9ny4h) 
 
 ### Python level 2 medžiaga
-[Dekoratoriai](https://github.com/robotautas/kursas/wiki/Dekoratoriai-I) \
+[Dekoratoriai I](https://github.com/robotautas/kursas/wiki/Dekoratoriai-I) \
+[Dekoratoriai II](https://github.com/robotautas/kursas/wiki/Dekoratoriai-II) \
 [Generatoriai](https://github.com/robotautas/kursas/wiki/Generatoriai) \
 [RegEx](https://github.com/robotautas/kursas/wiki/Regex-I) \
 [Pillow](https://github.com/robotautas/kursas/wiki/Pillow) \
 [Requests](https://github.com/robotautas/kursas/wiki/Requests-u%C5%BEduotys) \
-[Beautiful-Soup)(https://github.com/robotautas/kursas/wiki/Beautiful-Soup) \
+[Beautiful-Soup](https://github.com/robotautas/kursas/wiki/Beautiful-Soup) \
 [Email](https://github.com/robotautas/kursas/wiki/Email)
 
 ### Duomenų analizė
-[NumPy (Užduotys ir Teorija)](https://github.com/robotautas/kursas/tree/master/NumPy) \ 
-[Pandas (Užduotys ir Teorija)](https://github.com/robotautas/kursas/tree/master/Pandas) \
+[NumPy](https://github.com/robotautas/kursas/blob/master/NumPy) \ 
+[Pandas - Teorija ir Užduotys](https://github.com/robotautas/kursas/tree/master/Pandas) 
 
 ### Duomenų vizualizacija
 
