@@ -30,6 +30,6 @@
 [Beautiful-Soup](https://github.com/robotautas/kursas/wiki/Beautiful-Soup) \
 [Email](https://github.com/robotautas/kursas/wiki/Email)
 [NumPy](https://github.com/robotautas/kursas/blob/master/NumPy) \
-[Pandas - Teorija ir Užduotys](https://github.com/robotautas/kursas/tree/master/Pandas) 
+[Pandas - Teorija ir Užduotys](https://github.com/robotautas/kursas/tree/master/Pandas) \
 [Matplotlib - Teorija ir Užduotys](https://github.com/MantasSkara/CA_Python/blob/master/DataVisualisation/Matplotlib) \
 [Seaborn - Teorija ir Užduotys](https://github.com/MantasSkara/CA_Python/blob/master/DataVisualisation/Seaborn) 
