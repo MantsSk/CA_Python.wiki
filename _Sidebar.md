@@ -29,12 +29,7 @@
 [Requests](https://github.com/robotautas/kursas/wiki/Requests-u%C5%BEduotys) \
 [Beautiful-Soup](https://github.com/robotautas/kursas/wiki/Beautiful-Soup) \
 [Email](https://github.com/robotautas/kursas/wiki/Email)
-
-### Duomenų analizė
 [NumPy](https://github.com/robotautas/kursas/blob/master/NumPy) \
 [Pandas - Teorija ir Užduotys](https://github.com/robotautas/kursas/tree/master/Pandas) 
-
-### Duomenų vizualizacija
-
 [Matplotlib - Teorija ir Užduotys](https://github.com/MantasSkara/CA_Python/blob/master/DataVisualisation/Matplotlib) \
 [Seaborn - Teorija ir Užduotys](https://github.com/MantasSkara/CA_Python/blob/master/DataVisualisation/Seaborn) 
