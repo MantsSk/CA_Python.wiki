@@ -36,3 +36,8 @@
 
 ### DB - SQLite 
 [SQL1](https://github.com/MantasSkara/CA_Python/tree/master/35-SQL1)
+[SQL2](https://github.com/DonatasNoreika/Python-pamokos/wiki/SQL-2-u%C5%BEduotys)
+[SQLite - Python teorija](https://github.com/robotautas/kursas/blob/master/DB/db_python/db.md)
+[SQLite - Python užduotis nr.1 (su atsakymu)] 
+[SQLite - Python užduotis nr.2 (su atsakymu)]
+[SQL3]
