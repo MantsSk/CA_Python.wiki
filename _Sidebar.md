@@ -34,7 +34,7 @@
 [Matplotlib - Teorija ir Užduotys](https://github.com/MantasSkara/CA_Python/blob/master/DataVisualisation/Matplotlib) \
 [Seaborn - Teorija ir Užduotys](https://github.com/MantasSkara/CA_Python/blob/master/DataVisualisation/Seaborn) 
 
-### DB - SQLite 
+### DB - SQL - SQLite - Python 
 [SQL1](https://github.com/robotautas/kursas/blob/master/DB/db1/db1.md) \
 [SQL1 - Užduotys](https://github.com/DonatasNoreika/Python-pamokos/wiki/SQL-1-u%C5%BEduotys) \
 [SQL2 - Atsakymai](https://github.com/DonatasNoreika/Python-pamokos/wiki/SQL-1-atsakymai) \
