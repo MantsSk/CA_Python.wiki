@@ -35,9 +35,6 @@
 [Seaborn - Teorija ir Užduotys](https://github.com/MantasSkara/CA_Python/blob/master/DataVisualisation/Seaborn) 
 
 ### DB - SQLite 
-[SQL1](https://github.com/MantasSkara/CA_Python/tree/master/35-SQL1)
-[SQL2](https://github.com/DonatasNoreika/Python-pamokos/wiki/SQL-2-u%C5%BEduotys)
-[SQLite - Python teorija](https://github.com/robotautas/kursas/blob/master/DB/db_python/db.md)
-[SQLite - Python užduotis nr.1 (su atsakymu)] 
-[SQLite - Python užduotis nr.2 (su atsakymu)]
-[SQL3]
+[SQL1](https://github.com/robotautas/kursas/blob/master/DB/db1/db1.md) \
+[SQL1 - Užduotys](https://github.com/DonatasNoreika/Python-pamokos/wiki/SQL-1-u%C5%BEduotys) \
+[SQL2 - Atsakymai](https://github.com/DonatasNoreika/Python-pamokos/wiki/SQL-1-atsakymai)
