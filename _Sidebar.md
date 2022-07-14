@@ -41,8 +41,8 @@
 [SQL2](https://github.com/robotautas/kursas/blob/master/DB/db2/db2.md) \
 [SQL2 - Užduotys](https://github.com/DonatasNoreika/Python-pamokos/wiki/SQL-2-u%C5%BEduotys) \
 [SQL2 - Atsakymai](https://github.com/DonatasNoreika/Python-pamokos/wiki/SQL-2-atsakymai) \
-[SQLite per Python](https://github.com/robotautas/kursas/blob/master/DB/db_python/db.md) \
-[SQLite per Python užduotis](https://github.com/robotautas/kursas/wiki/DB-Python-u%C5%BEduotys) \
+[SQL per Python](https://github.com/robotautas/kursas/blob/master/DB/db_python/db.md) \
+[SQL per Python užduotis](https://github.com/robotautas/kursas/wiki/DB-Python-u%C5%BEduotys) \
 [SQL3](https://github.com/robotautas/kursas/blob/master/DB/db3/db3.md) \
 [SQL3 - Užduotys](https://github.com/DonatasNoreika/Python-pamokos/wiki/SQL-3-u%C5%BEduotys) \
 [SQL3 - Atsakymai](https://github.com/DonatasNoreika/Python-pamokos/wiki/SQL-3-atsakymai)
