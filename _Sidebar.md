@@ -33,3 +33,6 @@
 [Pandas - Teorija ir Užduotys](https://github.com/robotautas/kursas/tree/master/Pandas) \
 [Matplotlib - Teorija ir Užduotys](https://github.com/MantasSkara/CA_Python/blob/master/DataVisualisation/Matplotlib) \
 [Seaborn - Teorija ir Užduotys](https://github.com/MantasSkara/CA_Python/blob/master/DataVisualisation/Seaborn) 
+
+### DB - SQLite 
+[SQL1]https://github.com/MantasSkara/CA_Python/tree/master/35-SQL1
