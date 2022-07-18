@@ -6,10 +6,13 @@
 3. suformuokite porą užklausų:
 
 kad rezultate matytųsi užsakymo id, užsakovo pavardė, data, bendra užsakymo suma:
+
 ![image](https://user-images.githubusercontent.com/22573801/179469690-c6bc47bc-44ae-4052-999d-ba5254374532.png)
 
 kad rezultate matytųsi užsakymo id, pozicijos su kiekiais, kainomis ir bendra pozicijos suma:
+
 ![image](https://user-images.githubusercontent.com/22573801/179469753-86e6ca11-88db-4549-a7f7-dab6224a7846.png)
 
 prieš tai buvusios užklausos pagrindu sukurkite užklausą, kurioje matytųsi, kiek ir kokio produkto buvo užsakyta:
+
 ![image](https://user-images.githubusercontent.com/22573801/179469788-0272fc07-6424-49d4-bcbd-812e399707a2.png)
