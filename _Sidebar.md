@@ -45,5 +45,5 @@
 [SQL per Python užduotis - Mašinos](https://github.com/robotautas/kursas/wiki/DB-Python-u%C5%BEduotys) \
 [SQL per Python užduotis - Citatų žaidimas](https://github.com/MantasSkara/CA_Python/wiki/Citat%C5%B3-%C5%BEaidimas) \
 [SQL3](https://github.com/MantasSkara/CA_Python/blob/master/38-SQL3/Teorija/db3.md) \
-[SQL3 - Užduotys](https://github.com/DonatasNoreika/Python-pamokos/wiki/SQL-3-u%C5%BEduotys) \
+[SQL3 - Užduotys](https://github.com/MantasSkara/CA_Python/wiki/SQL3-U%C5%BEduotys) \
 [SQL3 - Atsakymai](https://github.com/DonatasNoreika/Python-pamokos/wiki/SQL-3-atsakymai)
