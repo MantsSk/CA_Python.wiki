@@ -47,6 +47,6 @@
 [SQL3](https://github.com/MantasSkara/CA_Python/blob/master/38-SQL3/Teorija/db3.md) \
 [SQL3 - Užduotys](https://github.com/MantasSkara/CA_Python/wiki/SQL3-U%C5%BEduotys) \
 [SQL3 - Atsakymai](https://github.com/MantasSkara/CA_Python/wiki/SQL3-Atsakymai) \
-[SQL4]() \
+[SQL4](https://github.com/MantasSkara/CA_Python/blob/master/39-SQL4/Teorija/db4.md) \
 [SQL4 - Užduotis]() \
 [SQL4 - Atsakymai]()
