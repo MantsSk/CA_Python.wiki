@@ -183,15 +183,25 @@ while True:
 
 Sukurti programą, kuri:
 
-* Leistų įvesti video žaidimus: jų pavadinimą, išleidimo datą, aprašymą, įvertinimą ir žanrą 
+* Leistų įvesti darbuotojus: vardą, pavardę, gimimo datą, pareigas, atlyginimą, nuo kada dirba (data būtų nustatoma automatiškai, pagal dabartinę datą).
 * Duomenys būtų saugomi duomenų bazėję, panaudojant SQLAlchemy ORM (be SQL užklausų)
-* Vartotojas galėtų įrašyti, peržiūrėti, ištrinti ir atnaujinti video žaidimus
+* Vartotojas galėtų įrašyti, peržiūrėti, ištrinti ir atnaujinti darbuotojus.
 
 ### 2 užduotis
 
 Perdaryti programą 1 užduotyje, kad ji:
 
-* Būtų web puslapyje (naudoti Flask, prisiminimui galite peržiurėti https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/EfgzpTuPekJMngjjVNdjok0BIK6_PrJuns5XX5J1F5WwLw?e=LZedc7
+Turėtų grafinę sąsają (su ikona ir pavadinimu). Sukurti per Tkinter
+Leistų įvesti asmenis į duomenų bazę (jų vardą, pavardę, amžių, ...)
+Parodytų visų į duomenų bazę įvestų asmenų sąrašą
+Leistų ištrinti pasirinktą asmenį iš duomenų bazės
+Leistų paredaguoti įvesto asmens duomenis ir įrašyti atnaujinimus į duomenų bazę Sukurti paleidžiamąjį programos failą (exe, su ikona)
+
+### 3 užduotis
+![9A6723E0-4AEA-47BC-A2E3-0BCB8913D2B2](https://user-images.githubusercontent.com/22573801/179681219-e46cf46e-1504-4132-850c-cb04545e2402.jpeg)
+Sukurti web puslapį kuris laiko aprašymus apie žaidimus ir jų įvertinimus. Turėtų susidėti iš pavadinimų, įvertinimų, aprašymų ir datos kada žaidimas pridėtas į duombazę
+
+* Naudoti Flask, prisiminimui galite peržiurėti https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/EfgzpTuPekJMngjjVNdjok0BIK6_PrJuns5XX5J1F5WwLw?e=LZedc7
 * Leistų įvesti žaidimus į duomenų bazę (tas pats kas praeitoje užduotyje)
 * Parodytų visų į duomenų bazę įvestų žaidimų sąrašą
 * Leistų ištrinti pasirinktą žaidimą iš duomenų bazės
