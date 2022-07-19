@@ -191,11 +191,11 @@ Sukurti programą, kuri:
 
 Perdaryti programą 1 užduotyje, kad ji:
 
-Turėtų grafinę sąsają (su ikona ir pavadinimu). Sukurti per Tkinter
-Leistų įvesti asmenis į duomenų bazę (jų vardą, pavardę, amžių, ...)
-Parodytų visų į duomenų bazę įvestų asmenų sąrašą
-Leistų ištrinti pasirinktą asmenį iš duomenų bazės
-Leistų paredaguoti įvesto asmens duomenis ir įrašyti atnaujinimus į duomenų bazę Sukurti paleidžiamąjį programos failą (exe, su ikona)
+* Turėtų grafinę sąsają (su ikona ir pavadinimu). Sukurti per Tkinter
+* Leistų įvesti asmenis į duomenų bazę (jų vardą, pavardę, amžių, ...)
+* Parodytų visų į duomenų bazę įvestų asmenų sąrašą
+* Leistų ištrinti pasirinktą asmenį iš duomenų bazės
+* Leistų paredaguoti įvesto asmens duomenis ir įrašyti atnaujinimus į duomenų bazę Sukurti paleidžiamąjį programos failą (exe, su ikona)
 
 ### 3 užduotis
 ![9A6723E0-4AEA-47BC-A2E3-0BCB8913D2B2](https://user-images.githubusercontent.com/22573801/179681219-e46cf46e-1504-4132-850c-cb04545e2402.jpeg)
