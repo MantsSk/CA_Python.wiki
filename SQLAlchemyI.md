@@ -207,4 +207,7 @@ Perdaryti programą 1 užduotyje, kad ji:
 * Leistų ištrinti pasirinktą asmenį iš duomenų bazės
 * Leistų paredaguoti įvesto asmens duomenis ir įrašyti atnaujinimus į duomenų bazę
 
-
+Naudingos nurodos:
+https://github.com/MantasSkara/CA_Python/tree/master/13-Duombazes%202
+https://github.com/MantasSkara/CA_Python/tree/master/14-Flask
+https://github.com/MantasSkara/CA_Python/tree/master/17-GUI
