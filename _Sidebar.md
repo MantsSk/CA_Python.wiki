@@ -53,3 +53,5 @@
 [SQLAlchemy - Kartojimas](https://github.com/MantasSkara/CA_Python/wiki/SQLAlchemyI) \
 [SQLAlchemy - Kartojimo Atsakymai](https://github.com/MantasSkara/CA_Python/tree/master/40-SQLAlchemy1) \
 [SQLAlchemy II](https://github.com/DonatasNoreika/Python-pamokos/wiki/ORM-(sqlalchemy)-II-dalis)
+[HTML I Teorija ir Užduotys])(https://github.com/MantasSkara/Canaria)
+[HTML I Atsakymai](https://github.com/MantasSkara/CA_Python/tree/master/42-HTML)
