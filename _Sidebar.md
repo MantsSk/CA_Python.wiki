@@ -56,5 +56,5 @@
 
 
 ### Front-End
-[HTML I Teorija ir Užduotys])(https://github.com/MantasSkara/Canaria) \
+[HTML I Teorija ir Užduotys](https://github.com/MantasSkara/Canaria) \
 [HTML I Atsakymai](https://github.com/MantasSkara/CA_Python/tree/master/42-HTML)
