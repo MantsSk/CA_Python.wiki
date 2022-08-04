@@ -63,6 +63,6 @@
 [CSS niuansai](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/04.%20CSS%20niuansai.pptx?d=wf581f6839fe6420dbce3558a3f83da64&csf=1&web=1&e=awldgM) \
 [CSS niuansai - Užduotys](https://github.com/MantasSkara/CA_Python/tree/master/45-CSS-Specificity) \
 [CSS - Box Model](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/05.%20Box%20Model.pptx?d=w8e365350cd03427c8d1c65eafb54a6ea&csf=1&web=1&e=XsinbN) \
-[CSS - Box Model - Užduotys](https://github.com/MantasSkara/CA_Python/tree/master/46-CSS-BoxModel)
+[CSS - Box Model - Užduotys](https://github.com/MantasSkara/CA_Python/tree/master/46-CSS-BoxModel) \
 [HTML Lentelės](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/07.%20HTML%20Lentele%CC%87s.pptx?d=w8d4be87b2598497bbcf122a22dc1c0f1&csf=1&web=1&e=yYx43Q) \
 [HTML Lentelės - Užduotys](https://github.com/MantasSkara/CA_Python/tree/master/47-Table)
