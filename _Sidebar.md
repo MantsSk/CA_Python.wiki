@@ -57,4 +57,13 @@
 
 ### Front-End
 [HTML I Teorija ir Užduotys](https://github.com/MantasSkara/Canaria) \
-[HTML I Atsakymai](https://github.com/MantasSkara/CA_Python/tree/master/42-HTML)
+[HTML I Atsakymai](https://github.com/MantasSkara/CA_Python/tree/master/42-HTML) \
+[CSS Teorija](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/02.%20CSS%20Pagrindai.pptx?d=w143c404afcbc47a19bd943f32ee76da4&csf=1&web=1&e=2wU7EI) \
+[CSS Užduotys](https://github.com/MantasSkara/CA_Python/tree/master/43-CSS)
+[Daugiau apie HTML ir CSS Teorija](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/03.%20Daugiau%20apie%20HTML%20ir%20CSS%20bei%20nars%CC%8Cykle%CC%87s%20i%CC%A8rankius.pptx?d=w24d256775fb74681b433f906c25f18f0&csf=1&web=1&e=GSXz4p) \ 
+[CSS niuansai](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/04.%20CSS%20niuansai.pptx?d=wf581f6839fe6420dbce3558a3f83da64&csf=1&web=1&e=awldgM) \
+[CSS niuansai - Užduotys](https://github.com/MantasSkara/CA_Python/tree/master/45-CSS-Specificity) \
+[CSS - Box Model](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/05.%20Box%20Model.pptx?d=w8e365350cd03427c8d1c65eafb54a6ea&csf=1&web=1&e=XsinbN) \
+[CSS - Box Model - Užduotys](https://github.com/MantasSkara/CA_Python/tree/master/46-CSS-BoxModel)
+[HTML Lentelės](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/07.%20HTML%20Lentele%CC%87s.pptx?d=w8d4be87b2598497bbcf122a22dc1c0f1&csf=1&web=1&e=yYx43Q) \
+[HTML Lentelės - Užduotys](https://github.com/MantasSkara/CA_Python/tree/master/47-Table)
