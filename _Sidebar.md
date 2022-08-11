@@ -65,4 +65,5 @@
 [CSS - Box Model](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/05.%20Box%20Model.pptx?d=w8e365350cd03427c8d1c65eafb54a6ea&csf=1&web=1&e=XsinbN) \
 [CSS - Box Model - Užduotys](https://github.com/MantasSkara/CA_Python/tree/master/46-CSS-BoxModel) \
 [HTML Lentelės](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/07.%20HTML%20Lentele%CC%87s.pptx?d=w8d4be87b2598497bbcf122a22dc1c0f1&csf=1&web=1&e=yYx43Q) \
-[HTML Lentelės - Užduotys](https://github.com/MantasSkara/CA_Python/tree/master/47-Table)
+[HTML Lentelės - Užduotys](https://github.com/MantasSkara/CA_Python/tree/master/47-Table) \
+[CSS pseudo klasės ir pseudo elementai](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/08.%20CSS%20pseudo%20klas%C4%97s%20ir%20pseudo%20elementai.pptx?d=w090ee41afe7f4c7cadce5885314d3452&csf=1&web=1&e=V7jLSv) \
