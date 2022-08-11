@@ -70,3 +70,4 @@
 [HTML Formos](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/09.%20HTML%20Formos.pptx?d=w2a8880822cd44147a619b04dd24717c2&csf=1&web=1&e=iMwucK) \
 [CSS user-action pseudo klasės](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/10.%20CSS%20user-action%20pseudo%20klas%C4%97s.pptx?d=w353af36f5d8f4e989f9f936a96f360f3&csf=1&web=1&e=FJxnu6) \
 [Flexbox ir Responsive-Design](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/11.%20Flexbox-Responsive.pptx?d=w5b53a7bc8c7342858bccca02b273d4fd&csf=1&web=1&e=dSHZ0f)
+[Flexbox ir Responsive-Design užduotys](https://github.com/MantasSkara/CA_Python/tree/master/50-Flexbox-Responsive)
