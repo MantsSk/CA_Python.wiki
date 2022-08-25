@@ -55,7 +55,7 @@
 [SQLAlchemy II](https://github.com/DonatasNoreika/Python-pamokos/wiki/ORM-(sqlalchemy)-II-dalis) 
 
 
-### Front-End
+### Front-End (HTML,CSS,JS)
 [HTML I Teorija ir Užduotys](https://github.com/MantasSkara/Canaria) \
 [HTML I Atsakymai](https://github.com/MantasSkara/CA_Python/tree/master/42-HTML) \
 [CSS Teorija](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/02.%20CSS%20Pagrindai.pptx?d=w143c404afcbc47a19bd943f32ee76da4&csf=1&web=1&e=2wU7EI) \
@@ -71,4 +71,13 @@
 [CSS user-action pseudo klasės](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/10.%20CSS%20user-action%20pseudo%20klas%C4%97s.pptx?d=w353af36f5d8f4e989f9f936a96f360f3&csf=1&web=1&e=FJxnu6) \
 [Flexbox ir Responsive-Design](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/11.%20Flexbox-Responsive.pptx?d=w5b53a7bc8c7342858bccca02b273d4fd&csf=1&web=1&e=dSHZ0f) \
 [Flexbox ir Responsive-Design atsakymai](https://github.com/MantasSkara/CA_Python/tree/master/50-Flexbox-Responsive) \
-[JS Kintamieji, sąlygos](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/JS%20kintamieji,%20operatoriai,%20sa%CC%A8lygos.pptx?d=w986ff60b1c5a47489865108e3fa6e9e1&csf=1&web=1&e=p9jtHk)
+[JS Kintamieji, sąlygos](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/JS%20kintamieji,%20operatoriai,%20sa%CC%A8lygos.pptx?d=w986ff60b1c5a47489865108e3fa6e9e1&csf=1&web=1&e=p9jtHk) \
+[JS Kintamieji, sąlygos užduotys](https://github.com/MantasSkara/CA_Python/tree/master/51-JSIntro) \
+[JS Ciklai, masyvai](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/02-JS-Ciklai,%20Masyvai.pptx?d=w89ad9eb46f8a4ce4a2d15614155d27e6&csf=1&web=1&e=l5jiOa) \ 
+[JS Ciklai, masyvai užduotys](https://github.com/MantasSkara/CA_Python/tree/master/52-JS/Loops) \
+[JS Funkcijos](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/4th%20Lesson.pptx?d=w650e9dcd2949439f937244cbd9725cac&csf=1&web=1&e=OaLmJN) \
+[JS Funkcijos užduotys](https://github.com/MantasSkara/CA_Python/tree/master/53-JS-funkcijos-eventai) \
+[DOM Pagrindai](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/05%20-%20DOM-Atnaujinta.pptx?d=wd505b4974d2443b48a8c38f43665611b&csf=1&web=1&e=6W17mj) \ 
+[DOM Pagrindų užduotys](https://github.com/MantasSkara/CA_Python/tree/master/54-JSDOM) \
+[DOM ir Formų teorija](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/06%20-%20JS%20Formos.pptx?d=wc120c54d300e42fdb0614421a3d5ad0e&csf=1&web=1&e=ardEuo) \
+[DOM ir Formų užduotys](https://github.com/MantasSkara/CA_Python/tree/master/55-56-JSDOMFormos)
