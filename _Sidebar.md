@@ -73,7 +73,7 @@
 [Flexbox ir Responsive-Design atsakymai](https://github.com/MantasSkara/CA_Python/tree/master/50-Flexbox-Responsive) \
 [JS Kintamieji, sąlygos](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/JS%20kintamieji,%20operatoriai,%20sa%CC%A8lygos.pptx?d=w986ff60b1c5a47489865108e3fa6e9e1&csf=1&web=1&e=p9jtHk) \
 [JS Kintamieji, sąlygos užduotys](https://github.com/MantasSkara/CA_Python/tree/master/51-JSIntro) \
-[JS Ciklai, masyvai](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/02-JS-Ciklai,%20Masyvai.pptx?d=w89ad9eb46f8a4ce4a2d15614155d27e6&csf=1&web=1&e=l5jiOa) \ 
+[JS Ciklai, masyvai](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/02-JS-Ciklai,%20Masyvai.pptx?d=w89ad9eb46f8a4ce4a2d15614155d27e6&csf=1&web=1&e=l5jiOa) \
 [JS Ciklai, masyvai užduotys](https://github.com/MantasSkara/CA_Python/tree/master/52-JS/Loops) \
 [JS Funkcijos](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/4th%20Lesson.pptx?d=w650e9dcd2949439f937244cbd9725cac&csf=1&web=1&e=OaLmJN) \
 [JS Funkcijos užduotys](https://github.com/MantasSkara/CA_Python/tree/master/53-JS-funkcijos-eventai) \
