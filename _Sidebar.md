@@ -77,7 +77,7 @@
 [JS Ciklai, masyvai užduotys](https://github.com/MantasSkara/CA_Python/tree/master/52-JS/Loops) \
 [JS Funkcijos](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/4th%20Lesson.pptx?d=w650e9dcd2949439f937244cbd9725cac&csf=1&web=1&e=OaLmJN) \
 [JS Funkcijos užduotys](https://github.com/MantasSkara/CA_Python/tree/master/53-JS-funkcijos-eventai) \
-[DOM Pagrindai](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/05%20-%20DOM-Atnaujinta.pptx?d=wd505b4974d2443b48a8c38f43665611b&csf=1&web=1&e=6W17mj) \ 
+[DOM Pagrindai](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/05%20-%20DOM-Atnaujinta.pptx?d=wd505b4974d2443b48a8c38f43665611b&csf=1&web=1&e=6W17mj) \
 [DOM Pagrindų užduotys](https://github.com/MantasSkara/CA_Python/tree/master/54-JSDOM) \
 [DOM ir Formų teorija](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/06%20-%20JS%20Formos.pptx?d=wc120c54d300e42fdb0614421a3d5ad0e&csf=1&web=1&e=ardEuo) \
 [DOM ir Formų užduotys](https://github.com/MantasSkara/CA_Python/tree/master/55-56-JSDOMFormos)
