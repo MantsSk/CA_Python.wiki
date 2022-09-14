@@ -21,6 +21,8 @@ class Vaikas(db.Model):
     tevai = db.relationship("Tevas", back_populates="vaikas")
 ```
 
+Daugiau apie [back_populates](https://stackoverflow.com/questions/39869793/when-do-i-need-to-use-sqlalchemy-back-populates) 
+
 
 ### Formos python failas:
 
@@ -52,8 +54,6 @@ class VaikasForm(FlaskForm):
     pavarde = StringField('Pavardė', [DataRequired()])
     submit = SubmitField('Įvesti')
 ```
-
-Daugiau apie [back_populates](https://stackoverflow.com/questions/39869793/when-do-i-need-to-use-sqlalchemy-back-populates) 
 
 ### Formos html failas:
 
