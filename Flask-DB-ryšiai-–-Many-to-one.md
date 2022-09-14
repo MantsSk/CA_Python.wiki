@@ -20,6 +20,8 @@ class Vaikas(db.Model):
     pavarde = db.Column("Pavardė", db.String)
     tevai = db.relationship("Tevas", back_populates="vaikas")
 ```
+
+
 ### Formos python failas:
 
 Tam, kad tėvo formoje galėtume turėti pasirenkamą vaiko lauką, turime panaudoti QuerySelectField lauką. Atkreipkite dėmesį, kad jį reikia importuoti iš wtforms_sqlalchemy.fields, o ne wtforms. Štai ką reiškia šio lauko argumentai:
@@ -50,6 +52,8 @@ class VaikasForm(FlaskForm):
     pavarde = StringField('Pavardė', [DataRequired()])
     submit = SubmitField('Įvesti')
 ```
+
+Daugiau apie [back_populates](https://stackoverflow.com/questions/39869793/when-do-i-need-to-use-sqlalchemy-back-populates) 
 
 ### Formos html failas:
 
