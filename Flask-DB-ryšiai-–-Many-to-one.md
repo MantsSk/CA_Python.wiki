@@ -155,7 +155,13 @@ def new_parent():
 
 **Užduotis**
 
-Padaryti sąskaitų programą pagal [ORM 2 užduotį](https://github.com/DonatasNoreika/Python-pamokos/wiki/ORM-2-u%C5%BEduotis) (objektai: asmenys, bankai, sąskaitos).
+Padaryti svetainę, kurį leistų įvesti asmenis, bankus bei sąskaitas.
+
+1. Asmuo turi vardą, pavardę, asmens kodą, tel. numerį.
+2. Bankas turi pavadinimą, adresą, banko kodą, SWIFT kodą
+3. Sąskaita turi numerį, balansą, priskirtą asmenį ir banką
+4. Asmuo gali turėti daug sąskaitų tame pačiame arba skirtinguose bankuose
+5. Įvestus duomenis galima peržiurėti svetainėje. Galite pasižiurėti įgyvendinimą pasileidę atsakymą, rekomenduoju tik kodo nežiurėti ir stengtis padaryti patiems :)
 
 **Atsakymas**
 
