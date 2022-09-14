@@ -155,4 +155,4 @@ Padaryti sąskaitų programą pagal [ORM 2 užduotį](https://github.com/Donatas
 
 **Atsakymas**
 
-[saskaitos_flask](https://github.com/DonatasNoreika/saskaitos_flask)
+[saskaitos_flask](https://github.com/MantasSkara/CA_Python/tree/master/65-Flask-Relationships/saskaitos_flask_app)
