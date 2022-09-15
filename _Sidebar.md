@@ -93,3 +93,4 @@
 [Flask REST API](https://github.com/DonatasNoreika/Python-pamokos/wiki/REST-API-k%C5%ABrimas)  \
 [Flask many2one](https://github.com/MantasSkara/CA_Python/wiki/Flask-DB-ry%C5%A1iai-%E2%80%93-Many-to-one)  \
 [Flask one2many, many2one](https://github.com/MantasSkara/CA_Python/wiki/Flask-DB-ry%C5%A1iai-%E2%80%93-One-to-many,-Many-to-many)
+[Flask relationships - tasks](https://github.com/MantasSkara/CA_Python/tree/master/65-Flask-Relationships)
