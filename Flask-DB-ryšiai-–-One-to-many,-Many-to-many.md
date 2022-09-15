@@ -175,30 +175,22 @@ class Vaikas(db.Model):
 
 Viskas praktiškai taip pat, kaip ir One2many atveju. Tam, kad tėvo formoje galėtume turėti pasirenkamą vaikų lauką, turime panaudoti **QuerySelectMultipleField** lauką. Atkreipkite dėmesį, kad jį reikia importuoti iš **wtforms_sqlalchemy.fields**, o ne wtforms. Štai ką reiškia šio lauko argumentai:
 
-**query_factory** nurodome visų vaikų užklausą (app.Vaikas.query.all, priekyje pridėtas app, nes importuotas visas app failas, kad pasiektume vaiko ir tėvo objektus).
+**query_factory** nurodome visų vaikų užklausą (Vaikas.query.all)
 **get_label** nurodoma, kokį vaiko lauką norime matyti, pasirinkdami vaiką tėvo formoje.
 
 ```
-association_table = db.Table('association', db.metadata,
-    db.Column('tevas_id', db.Integer, db.ForeignKey('tevas.id')),
-    db.Column('vaikas_id', db.Integer, db.ForeignKey('vaikas.id'))
-)
+class TevasForm(FlaskForm):
+    vardas = StringField('Vardas', [DataRequired()])
+    pavarde = StringField('Pavardė', [DataRequired()])
+    vaikai = QuerySelectMultipleField(query_factory=Vaikas.query.all, get_label="vardas")
+    submit = SubmitField('Įvesti')
 
-class Tevas(db.Model):
-    __tablename__ = 'tevas'
-    id = db.Column(db.Integer, primary_key=True)
-    vardas = db.Column("Vardas", db.String)
-    pavarde = db.Column("Pavardė", db.String)
-    vaikai = db.relationship("Vaikas", secondary=association_table,
-                          back_populates="tevai")
+class VaikasForm(FlaskForm):
+    vardas = StringField('Vardas', [DataRequired()])
+    pavarde = StringField('Pavardė', [DataRequired()])
+    tevai = QuerySelectMultipleField(query_factory=Tevas.query.all, get_label="vardas")
+    submit = SubmitField('Įvesti')
 
-class Vaikas(db.Model):
-    __tablename__ = 'vaikas'
-    id = db.Column(db.Integer, primary_key=True)
-    vardas = db.Column("Vardas", db.String)
-    pavarde = db.Column("Pavardė", db.String)
-    tevai = db.relationship("Tevas", secondary=association_table,
-                         back_populates="vaikai")
 ```
 
 ### Formos html failas:
