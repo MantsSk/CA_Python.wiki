@@ -2,7 +2,7 @@
 
 ### Sqlalchemy dalis:
 
-Vienas tėvas gali turėti daug vaikų. Vaikas gali turėti vieną tėvą (atvirkščiai, nei Many2one). Šiam ryšiui tėvo klasėje sukuriamas vaikų vaiko objektas (relationship laukas). Iš vaiko pusės sukuriamas tėvo id (foreign key) ir tėvo objektas (relationship laukas).
+Vienas tėvas gali turėti daug vaikų. Vaikas gali turėti vieną tėvą (atvirkščiai, nei Many2one). Šiam ryšiui iš vaiko pusės sukuriamas tėvo id (foreign key). Taip pat, iš abiejų pusių sukuriame relationships. 
 
 ```
 class Tevas(db.Model):
