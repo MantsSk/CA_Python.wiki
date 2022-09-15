@@ -141,7 +141,7 @@ def new_parent():
     return render_template("prideti_teva.html", form=forma)
 ```
 Pilnas kodas:
-[tevas-vaikai-flask](https://github.com/DonatasNoreika/tevas-vaikai-flask)
+[one2many](https://github.com/MantasSkara/CA_Python/tree/master/65-Flask-Relationships/one2many)
 
 ## Many2many ryšio įgyvendinimas su Flask
 
@@ -277,7 +277,7 @@ def new_parent():
 ```
 
 Pilnas kodas:
-[tevai-vaikai-flask](https://github.com/DonatasNoreika/tevai-vaikai-flask)
+[many2many](https://github.com/MantasSkara/CA_Python/tree/master/65-Flask-Relationships/many2many)
 
 **Užduotis**
 * Sukurti Flask programą, kuri leistų išsaugoti studentus, dėstytojus ir paskaitas
