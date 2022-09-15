@@ -83,13 +83,13 @@
 [DOM ir Formų užduotys](https://github.com/MantasSkara/CA_Python/tree/master/55-56-JSDOMFormos)
 
 ### Flask
-[Flask 1 dalis](https://github.com/robotautas/kursas/wiki/Flask-1-dalis)
-[Flask 1 dalis - task](https://github.com/robotautas/kursas/blob/master/Flask/MDs/1%20dalis/1uzduotis.md)
-[Flask 2 dalis](https://github.com/robotautas/kursas/wiki/Flask-2-dalis)
-[Flask 2 dalis - task](https://github.com/robotautas/kursas/wiki/Flask-2-U%C5%BEduotis)
-[Flask 3 dalis](https://github.com/robotautas/kursas/wiki/Flask-3-dalis)
-[Flask 3 dalis - task](https://github.com/robotautas/kursas/wiki/Flask-3-U%C5%BEduotis)
-[Flask - konsultacija](https://github.com/MantasSkara/CA_Python/tree/master/63-Flask-Konsultacija)
-[Flask REST API](https://github.com/DonatasNoreika/Python-pamokos/wiki/REST-API-k%C5%ABrimas)
-[Flask many2one](https://github.com/MantasSkara/CA_Python/wiki/Flask-DB-ry%C5%A1iai-%E2%80%93-Many-to-one)
+[Flask 1 dalis](https://github.com/robotautas/kursas/wiki/Flask-1-dalis)  \
+[Flask 1 dalis - task](https://github.com/robotautas/kursas/blob/master/Flask/MDs/1%20dalis/1uzduotis.md)  \
+[Flask 2 dalis](https://github.com/robotautas/kursas/wiki/Flask-2-dalis)  \
+[Flask 2 dalis - task](https://github.com/robotautas/kursas/wiki/Flask-2-U%C5%BEduotis)  \
+[Flask 3 dalis](https://github.com/robotautas/kursas/wiki/Flask-3-dalis)  \
+[Flask 3 dalis - task](https://github.com/robotautas/kursas/wiki/Flask-3-U%C5%BEduotis)  \
+[Flask - konsultacija](https://github.com/MantasSkara/CA_Python/tree/master/63-Flask-Konsultacija)  \
+[Flask REST API](https://github.com/DonatasNoreika/Python-pamokos/wiki/REST-API-k%C5%ABrimas)  \
+[Flask many2one](https://github.com/MantasSkara/CA_Python/wiki/Flask-DB-ry%C5%A1iai-%E2%80%93-Many-to-one)  \
 [Flask one2many, many2one](https://github.com/MantasSkara/CA_Python/wiki/Flask-DB-ry%C5%A1iai-%E2%80%93-One-to-many,-Many-to-many)
