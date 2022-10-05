@@ -99,7 +99,7 @@
 [Flask: slaptažodžio keitimas, error puslapiai](https://github.com/DonatasNoreika/Python-pamokos/wiki/Flask:-slapta%C5%BEod%C5%BEio-keitimas,-error-puslapiai) \
 [Projekto sutvarkymas, naudojant paketus](https://github.com/DonatasNoreika/Python-pamokos/wiki/Projekto-sutvarkymas,-naudojant-paketus) \
 [Flask skirtingos struktūros](https://github.com/MantasSkara/CA_Python/tree/master/70-Flask-Struktura) \
-[Prekių užsakymo programa](https://github.com/DonatasNoreika/Python-pamokos/wiki/Preki%C5%B3-u%C5%BEsakymo-programa) \ 
+[Prekių užsakymo programa](https://github.com/DonatasNoreika/Python-pamokos/wiki/Preki%C5%B3-u%C5%BEsakymo-programa) 
 
 ### Kursinio info
 [Kursinis info](https://github.com/robotautas/kursas/wiki/Savo-programos-k%C5%ABrimas) 
