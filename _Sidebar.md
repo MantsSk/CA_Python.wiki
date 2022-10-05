@@ -100,8 +100,6 @@
 [Projekto sutvarkymas, naudojant paketus](https://github.com/DonatasNoreika/Python-pamokos/wiki/Projekto-sutvarkymas,-naudojant-paketus) \
 [Prekių užsakymo programa](https://github.com/DonatasNoreika/Python-pamokos/wiki/Preki%C5%B3-u%C5%BEsakymo-programa) \ 
 [Flask skirtingos struktūros](https://github.com/MantasSkara/CA_Python/tree/master/70-Flask-Struktura) \ 
-[Flask užduotis - užduotis](https://codeacademylt.sharepoint.com/:t:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/UZDUOTIS.txt?csf=1&web=1&e=gskJXJ) \ 
-[Flask užduotis - pradinis kodas](https://codeacademylt.sharepoint.com/:u:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/flask-uzduotis.zip?csf=1&web=1&e=G7v0pZ) 
 
 ### Kursinio info
 [Kursinis info](https://github.com/robotautas/kursas/wiki/Savo-programos-k%C5%ABrimas) 
