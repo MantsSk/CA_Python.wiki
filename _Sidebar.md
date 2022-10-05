@@ -95,4 +95,19 @@
 [Flask one2many, many2many](https://github.com/MantasSkara/CA_Python/wiki/Flask-DB-ry%C5%A1iai-%E2%80%93-One-to-many,-Many-to-many) \
 [Flask relationships - tasks](https://github.com/MantasSkara/CA_Python/tree/master/65-Flask-Relationships) \
 [Flask vartotojų registravimas ir prisijungimas](https://github.com/DonatasNoreika/Python-pamokos/wiki/Flask:--vartotoj%C5%B3-registravimas-ir-prisijungimas) \
-[Flask nuotraukos/admin/puslapiavimas](https://github.com/DonatasNoreika/Python-pamokos/wiki/Flask:-nuotraukos-prid%C4%97jimas,-admin-puslapis,-puslapiavimas)
+[Flask nuotraukos/admin/puslapiavimas](https://github.com/DonatasNoreika/Python-pamokos/wiki/Flask:-nuotraukos-prid%C4%97jimas,-admin-puslapis,-puslapiavimas) \
+[Flask: slaptažodžio keitimas, error puslapiai](https://github.com/DonatasNoreika/Python-pamokos/wiki/Flask:-slapta%C5%BEod%C5%BEio-keitimas,-error-puslapiai) \
+[Prekių užsakymo programa - Konsultacija](https://github.com/DonatasNoreika/Python-pamokos/wiki/Preki%C5%B3-u%C5%BEsakymo-programa) \ 
+[Flask skirtingos struktūros](https://github.com/MantasSkara/CA_Python/tree/master/70-Flask-Struktura) \ 
+[Flask užduotis - užduotis](https://codeacademylt.sharepoint.com/:t:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/UZDUOTIS.txt?csf=1&web=1&e=gskJXJ) \ 
+[Flask užduotis - pradinis kodas](https://codeacademylt.sharepoint.com/:u:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/flask-uzduotis.zip?csf=1&web=1&e=G7v0pZ) 
+
+### Kursinio info
+[Kursinis info](https://github.com/robotautas/kursas/wiki/Savo-programos-k%C5%ABrimas) 
+
+### Django
+[Django intro](https://github.com/robotautas/kursas/blob/master/Django/MDs1/django1.md)  \
+[Django modeliai](https://github.com/robotautas/kursas/blob/master/Django/MDs2/django2.md)  \
+[Django admin](https://github.com/robotautas/kursas/blob/master/Django/MDs3/django3.md) \
+[Django templates](https://github.com/robotautas/kursas/blob/master/Django/MDs4/django4.md) \
+[Django views](https://github.com/robotautas/kursas/blob/master/Django/MDs5/django5.md)
