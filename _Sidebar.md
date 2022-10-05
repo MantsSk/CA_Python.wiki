@@ -97,7 +97,7 @@
 [Flask vartotojų registravimas ir prisijungimas](https://github.com/DonatasNoreika/Python-pamokos/wiki/Flask:--vartotoj%C5%B3-registravimas-ir-prisijungimas) \
 [Flask nuotraukos/admin/puslapiavimas](https://github.com/DonatasNoreika/Python-pamokos/wiki/Flask:-nuotraukos-prid%C4%97jimas,-admin-puslapis,-puslapiavimas) \
 [Flask: slaptažodžio keitimas, error puslapiai](https://github.com/DonatasNoreika/Python-pamokos/wiki/Flask:-slapta%C5%BEod%C5%BEio-keitimas,-error-puslapiai) \
-[Prekių užsakymo programa - Konsultacija](https://github.com/DonatasNoreika/Python-pamokos/wiki/Preki%C5%B3-u%C5%BEsakymo-programa) \ 
+[Prekių užsakymo programa](https://github.com/DonatasNoreika/Python-pamokos/wiki/Preki%C5%B3-u%C5%BEsakymo-programa) \ 
 [Flask skirtingos struktūros](https://github.com/MantasSkara/CA_Python/tree/master/70-Flask-Struktura) \ 
 [Flask užduotis - užduotis](https://codeacademylt.sharepoint.com/:t:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/UZDUOTIS.txt?csf=1&web=1&e=gskJXJ) \ 
 [Flask užduotis - pradinis kodas](https://codeacademylt.sharepoint.com/:u:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/flask-uzduotis.zip?csf=1&web=1&e=G7v0pZ) 
