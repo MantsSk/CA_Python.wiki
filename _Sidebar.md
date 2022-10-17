@@ -109,4 +109,8 @@
 [Django modeliai](https://github.com/robotautas/kursas/blob/master/Django/MDs2/django2.md)  \
 [Django admin](https://github.com/robotautas/kursas/blob/master/Django/MDs3/django3.md) \
 [Django templates](https://github.com/robotautas/kursas/blob/master/Django/MDs4/django4.md) \
-[Django views](https://github.com/robotautas/kursas/blob/master/Django/MDs5/django5.md)
+[Django views](https://github.com/robotautas/kursas/blob/master/Django/MDs5/django5.md) \
+[Puslapiavimas/Paieška](https://github.com/robotautas/kursas/blob/master/Django/MDs6/django6.md) \
+[Sesijos/Login](https://github.com/robotautas/kursas/blob/master/Django/MDs7/django7.md) \
+[Vartotojai - autorizuotas turinys](https://github.com/robotautas/kursas/blob/master/Django/MDs8/django8.md) \
+[Formos ir registracija](https://github.com/robotautas/kursas/blob/master/Django/MDs9/django9.md) 
