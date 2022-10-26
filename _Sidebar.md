@@ -113,4 +113,11 @@
 [Puslapiavimas/Paieška](https://github.com/robotautas/kursas/blob/master/Django/MDs6/django6.md) \
 [Sesijos/Login](https://github.com/robotautas/kursas/blob/master/Django/MDs7/django7.md) \
 [Vartotojai - autorizuotas turinys](https://github.com/robotautas/kursas/blob/master/Django/MDs8/django8.md) \
-[Formos ir registracija](https://github.com/robotautas/kursas/blob/master/Django/MDs9/django9.md) 
+[Formos ir registracija](https://github.com/robotautas/kursas/blob/master/Django/MDs9/django9.md) \
+[Profilis](https://github.com/robotautas/kursas/wiki/Django:-Vartotojo-profilio-puslapis) \
+[Create,Update,Delete view klasės](https://github.com/robotautas/kursas/wiki/Django:-Create,-Update,-Delete-rodini%C5%B3-klas%C4%97s)
+
+### Linux
+[Linux1](https://github.com/robotautas/kursas/blob/master/linux_terminalas/linux1.md) \
+[Linux Užduotys](https://github.com/krother/bash_tutorial) \
+[Linux Užduotys2](https://github.com/MantasSkara/CA_Python/blob/master/81-Linux/Uzduotys.md) 
