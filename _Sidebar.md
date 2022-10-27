@@ -115,7 +115,8 @@
 [Vartotojai - autorizuotas turinys](https://github.com/robotautas/kursas/blob/master/Django/MDs8/django8.md) \
 [Formos ir registracija](https://github.com/robotautas/kursas/blob/master/Django/MDs9/django9.md) \
 [Profilis](https://github.com/robotautas/kursas/wiki/Django:-Vartotojo-profilio-puslapis) \
-[Create,Update,Delete view klasės](https://github.com/robotautas/kursas/wiki/Django:-Create,-Update,-Delete-rodini%C5%B3-klas%C4%97s)
+[Create,Update,Delete view klasės](https://github.com/robotautas/kursas/wiki/Django:-Create,-Update,-Delete-rodini%C5%B3-klas%C4%97s) \
+[Django vertimai](https://github.com/MantasSkara/CA_Python/wiki/Django:-vertimai)
 
 ### Linux
 [Linux1](https://github.com/robotautas/kursas/blob/master/linux_terminalas/linux1.md) \
