@@ -150,7 +150,11 @@ class PostsCommentList(generics.ListCreateAPIView):
         serializer.save(user=self.request.user, post=post)
 ```
 
-CommentList view klasę palikome tik komentarų skaitymui. 
+CommentList view klasę palikome tik komentarų skaitymui. Nepamirškite paredaguoti urls.py:
+```
+    path('comments', CommentList.as_view()),
+    path('posts/<int:pk>/comments', PostsCommentList.as_view())
+```
 
 Išlieka dar viena problema - iš konkretaus straipsnio komentarų puslapio galima komentuoti visus straipsnius. Pakoreguokime *perform_create* metodą:
 
