@@ -105,6 +105,53 @@ pakoreguokime *urls.py*:
 path('posts/<int:pk>/comments', CommentList.as_view()),
 ```
 
+Tačiau dabar nebeveiks /comments end-pointas :) Sutvarkyti galime arba filtruodami args'us ir ieškodami ar yra pk:
+```
+class CommentList(generics.ListCreateAPIView):
+    queryset = Comment.objects.all()
+    serializer_class = CommentSerializer
+    permission_classes = [permissions.IsAuthenticatedOrReadOnly]
+    
+    def perform_create(self, serializer):
+        serializer.save(user=self.request.user)
+
+    def get_queryset(self):
+        if 'pk' in self.kwargs:
+            print('hey')
+            post = Post.objects.get(pk=self.kwargs['pk'])
+            return Comment.objects.filter(post=post)
+        else:
+            return Comment.objects.all()
+```
+
+Arba tiesiog sukurti dvi view klases. Pastarąjį variantą ir išmėginkime:
+
+```
+class CommentList(generics.ListAPIView):
+    queryset = Comment.objects.all()
+    serializer_class = CommentSerializer
+    permission_classes = [permissions.IsAuthenticatedOrReadOnly]
+
+    def perform_create(self, serializer):
+        serializer.save(user=self.request.user)
+
+
+class PostsCommentList(generics.ListCreateAPIView):
+    queryset = Comment.objects.all()
+    serializer_class = CommentSerializer
+    permission_classes = [permissions.IsAuthenticatedOrReadOnly]
+
+    def get_queryset(self):
+        post = Post.objects.get(pk=self.kwargs['pk'])
+        return Comment.objects.filter(post=post)
+
+    def perform_create(self, serializer):
+        post = Post.objects.get(pk=self.kwargs['pk'])
+        serializer.save(user=self.request.user, post=post)
+```
+
+CommentList view klasę palikome tik komentarų skaitymui. 
+
 Išlieka dar viena problema - iš konkretaus straipsnio komentarų puslapio galima komentuoti visus straipsnius. Pakoreguokime *perform_create* metodą:
 
 ```python
@@ -212,9 +259,5 @@ class PostSerializer(serializers.ModelSerializer):
 kai norime turėti lauką, kurio rezultatą grąžina funkcija, reikia naudoti *SerializerMethodField()*. Iš jo susikuriame objektą, o žemiau metodą, kuris vadinasi atititinkamai (comment_count --> get_comment_count()). Šiuo atveju nurodėme, kad grąžintų sumą *Comment* klasėje esančių objektų, kuriuose modelio post laukas sutampa su iteruojamu Post objektu.
 
 ![image](https://user-images.githubusercontent.com/22573801/201176540-ae40c942-138c-4623-a9fd-c92d541403d2.png)
-
-
-
-
 
 
