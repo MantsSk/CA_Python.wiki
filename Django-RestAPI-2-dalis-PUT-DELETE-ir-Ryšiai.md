@@ -234,7 +234,21 @@ class PostSerializer(serializers.ModelSerializer):
 ![image](https://user-images.githubusercontent.com/22573801/201176473-ab8891a1-4e74-4e4f-8e88-dc548df61306.png)
 
 Taip pat galime rodyti tai, ką grąžina *Comments* klasės __str__ metodas.
-Tam mums reikės sukurti __str__ metodą, bei pakeisti kintamojo reikšmę Serializatoriuje taip:
+Tam mums reikės sukurti __str__ metodą:
+
+```
+class Comment(models.Model):
+    post = models.ForeignKey(
+        Post, on_delete=models.CASCADE, related_name='comments')
+    user = models.ForeignKey(User, on_delete=models.CASCADE)
+    body = models.CharField(max_length=1000)
+    created = models.DateTimeField(auto_now_add=True)
+
+    def __str__(self):
+        return self.body
+```
+
+Bei pakeisti kintamojo reikšmę Serializatoriuje taip:
 
 ```python
 comments = serializers.StringRelatedField(many=True)
