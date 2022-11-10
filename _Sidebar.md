@@ -117,7 +117,7 @@
 [Profilis](https://github.com/robotautas/kursas/wiki/Django:-Vartotojo-profilio-puslapis) \
 [Create,Update,Delete view klasės](https://github.com/robotautas/kursas/wiki/Django:-Create,-Update,-Delete-rodini%C5%B3-klas%C4%97s) \
 [Django vertimai](https://github.com/MantasSkara/CA_Python/wiki/Django:-vertimai) \
-[Django Rest API - 1](https://github.com/robotautas/kursas/blob/master/Django_REST/1dalis/1_dalis.md)
+[Django Rest API - 1](https://github.com/MantasSkara/CA_Python/wiki/Django---RestAPI---1-dalis----POST-GET)
 
 
 ### Linux
