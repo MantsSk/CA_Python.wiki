@@ -137,7 +137,7 @@ urlpatterns = [
 
 sukurkime porą post'ų per administratoriaus prieigą, išbandykime :)
 
-![](pirmas_bandymas.png)
+![image](https://user-images.githubusercontent.com/22573801/201169439-2df22dc7-045e-465b-a4ce-201d7da4e1d2.png)
 
 Turime veikiantį API su GET metodu. DRF supranta, kad į API einame per svetainę, todėl grąžina mums atsakymą su gražiu interfeisu, per kurį mes galime testuoti, kaip veikia. Duomenis galime pasiekti ir per konsolę(curl, httpie), specialius įrankius API testavimui - tokius, kaip Postman, taip pat per bet kokią programavimo kalbą (na, beveik per bet kokią :)).
 
@@ -155,7 +155,7 @@ class PostList(generics.ListCreateAPIView):
     queryset = Post.objects.all()
     serializer_class = PostSerializer
 ```
-![](post.png)
+![image](https://user-images.githubusercontent.com/22573801/201169530-e4b0c01b-5601-4644-9555-084677277c70.png)
 
 Dabar turime situaciją, kai bet koks vartotojas gali nustatyti, koks vartotojas paskelbė įrašą, tačiau norėtųsi, kad įrašai skelbtųsi tik skelbiančiojo vartotojo vardu. Turime pakoreguoti serializers.py:
 
@@ -178,13 +178,11 @@ Padarėme taip, kad vartotojo vardo per API perduoti negalėtumėm, tačiau prob
 
 šiuo atveju *overridiname* funkciją iš DRF karkaso vidaus, todėl funkcijos pavadinimas turi būti būtent toks. Paprastai ši funkcija tiesiog saugo viską kaip yra, tačiau parametruose nurodėme, kad vartotojo laukelyje automatškai būtų nurodytas vartotojas, siunčiantis užklausą.
 
-![](katinas.png)
-
+![image](https://user-images.githubusercontent.com/22573801/201169613-2c8484b8-fff9-4620-b287-81380379d958.png)
 
 Dabar, jeigu užklausą siunčia registruotas vartotojas, viskas vyksta pagal planą. Tačiau, jeigu tą daro neprisiregistravęs vartotojas, gauname klaidą. 
 
-![](error.png)
-
+![image](https://user-images.githubusercontent.com/22573801/201169650-34b339cc-0cb7-4229-b648-3bdeeb2a28a1.png)
 Tam, kad API vietoje klaidos grąžintų pranešimą, turime panaudoti *permissions* modulį:
 
 ```python
@@ -204,7 +202,7 @@ class PostList(generics.ListCreateAPIView):
 
 Nurodėme, kad tik registruoti vartotojai gali naudotis API. 
 
-![](permissions.png)
+![image](https://user-images.githubusercontent.com/22573801/201169694-9ea47076-2c8b-4192-8d82-7ffad5b6855b.png)
 
 Jeigu norime prileisti anonimus be teisės daryti pakeitimus duomenų bazėje, vietoje 
 leidimo *IsAuthenticated* turime nurodyti *IsAuthenticatedOrReadOnly*.
