@@ -135,7 +135,7 @@ urlpatterns = [
 ]
 ```
 
-sukurkime porą post'ų per administratoriaus prieigą, išbandykime :)
+sukurkime porą post'ų per administratoriaus prieigą ir išbandykime :) Prisijunkime prie http://127.0.0.1:8000/posts ir darydami GET request turėtume pamatyti: 
 
 ![image](https://user-images.githubusercontent.com/22573801/201169439-2df22dc7-045e-465b-a4ce-201d7da4e1d2.png)
 
