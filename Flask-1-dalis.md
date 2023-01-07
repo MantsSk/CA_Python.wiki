@@ -3,6 +3,7 @@ Susikurkime paprastą flask aplikaciją:
 
 app.py:
 
+```
 from flask import Flask, render_template
 # iš flask bibliotekos importuojame klasę Flask ir f-ją render_template.
 app = Flask(__name__)
@@ -17,6 +18,7 @@ def index():
 
 if __name__ == '__main__':
   app.run(host='127.0.0.1', port=8000, debug=True)
+```
 
 # patikrinę, ar programa leidžiama ne iš kito failo, leidžiame mūsų app, su parametrais. debug = True klaidos atveju mums rodys informatyvias žinutes naršyklėje. 
 Komentaruose šiek tiek informacijos, kas vyksta. Dabar mums reikės susikurti html šabloną. Flask šablonų ieško templates kataloge. :
