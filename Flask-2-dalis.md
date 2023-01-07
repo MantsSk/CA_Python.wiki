@@ -302,6 +302,8 @@ Na ir pagaliau pabandykime teisingai suvesti forma!
 
 # Užduotis
 
+
+https://github.com/robotautas/kursas/wiki/Flask-2-U%C5%BEduotis
 sukurkite flask registracijos puslapį, kuriame būtų panaudotas Bootstrap, veikianti žemiau nurodyta forma su csrf apsauga, ir sėkmės puslapis, kuriame bus išgaudytos visos laukų reikšmės. Apdėliokite formą validacijos filtrais, ir padarykite taip, kad nesėkmės atveju vartotojas matytų klaidas. Kadangi šablonai bus 2 (forma ir success puslapis), sukurkite base.httml, iš kurios jie paveldėtų titulinę dalį ir JS nuorodas.
 
 ```
