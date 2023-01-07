@@ -361,17 +361,17 @@ Pavyzdžiui, norite turėti skirtingus puslapių pavadinimus. Tai galima pasiekt
 
 ````
 <title>
-    {% if title %}
-      {{ title }} | Flask
+    {% if page_title %}
+      {{ page_title }} | Flask
     {% else %}
       Flask
     {% endif%}
 </title>
 ```
 
-Bei į norimo maršruto `render_template` prasiųsti `title` kintamąjį su norimu pavadinimu:
+Bei į norimo maršruto `render_template` prasiųsti `page_title` kintamąjį su norimu pavadinimu:
 
 ```
 def index():
-    return render_template('base.html', posts=data, title="Home")
+    return render_template('base.html', posts=data, page_title="Home")
 ```
