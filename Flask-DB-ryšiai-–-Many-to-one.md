@@ -151,7 +151,7 @@ def new_parent():
 
 **PILNAS KODAS**
 
-[KODAS](https://github.com/MantasSkara/CA_Python/tree/master/65-Flask-Relationships/many2one)
+[KODAS](https://github.com/MantasSka/CA_Python/tree/master/65-Flask-Relationships/many2one-with-delete-and-update)
 
 **Užduotis**
 
