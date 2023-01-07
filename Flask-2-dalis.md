@@ -267,7 +267,7 @@ Paspaudus 'Submit' mygtuką, mes niekur nenukreipiami, nes forma nepraėjo valid
       {{ form.name(class="form-control") }}
       {% if form.name.errors %}
         {% for error in form.name.errors %}
-          <small>{{ error }}</small>
+          <small><font color="red">{{ error }}</font></small>
         {% endfor %}
       {% endif %}
       </div>
@@ -276,7 +276,7 @@ Paspaudus 'Submit' mygtuką, mes niekur nenukreipiami, nes forma nepraėjo valid
       {{ form.email(class="form-control") }}
       {% if form.email.errors %}
         {% for error in form.email.errors %}
-          <small>{{ error }}</small>
+          <small><font color="red">{{ error }}</font></small>
         {% endfor %}
       {% endif %}
       </div>
@@ -285,7 +285,7 @@ Paspaudus 'Submit' mygtuką, mes niekur nenukreipiami, nes forma nepraėjo valid
       {{ form.content(class="form-control", rows="5") }}
       {% if form.content.errors %}
         {% for error in form.content.errors %}
-          <small>{{ error }}</small>
+          <small><font color="red">{{ error }}</font></small>
         {% endfor %}
       {% endif %}
       </div>
@@ -298,5 +298,264 @@ Paspaudus 'Submit' mygtuką, mes niekur nenukreipiami, nes forma nepraėjo valid
 Atrodo painiai :) Tai tik po kiekvienu lauku nurodyta sąlyga, kad jeigu tam laukui yra kažkokios klaidos, praiteruojame jas, ir parašome, kas tai per klaida.
 
 
-
 Na ir pagaliau pabandykime teisingai suvesti forma!
+
+# Užduotis
+
+sukurkite flask registracijos puslapį, kuriame būtų panaudotas Bootstrap, veikianti žemiau nurodyta forma su csrf apsauga, ir sėkmės puslapis, kuriame bus išgaudytos visos laukų reikšmės. Apdėliokite formą validacijos filtrais, ir padarykite taip, kad nesėkmės atveju vartotojas matytų klaidas. Kadangi šablonai bus 2 (forma ir success puslapis), sukurkite base.httml, iš kurios jie paveldėtų titulinę dalį ir JS nuorodas.
+
+```
+<form>
+  <div class="form-row">
+    <div class="form-group col-md-6">
+      <label for="inputEmail4">Email</label>
+      <input type="email" class="form-control" id="inputEmail4">
+    </div>
+    <div class="form-group col-md-6">
+      <label for="inputPassword4">Password</label>
+      <input type="password" class="form-control" id="inputPassword4">
+    </div>
+  </div>
+  <div class="form-group">
+    <label for="inputAddress">Address</label>
+    <input type="text" class="form-control" id="inputAddress" placeholder="1234 Main St">
+  </div>
+  <div class="form-group">
+    <label for="inputAddress2">Address 2</label>
+    <input type="text" class="form-control" id="inputAddress2" placeholder="Apartment, studio, or floor">
+  </div>
+  <div class="form-row">
+    <div class="form-group col-md-6">
+      <label for="inputCity">City</label>
+      <input type="text" class="form-control" id="inputCity">
+    </div>
+    <div class="form-group col-md-4">
+      <label for="inputState">State</label>
+      <select id="inputState" class="form-control">
+        <option selected>Choose...</option>
+        <option>...</option>
+      </select>
+    </div>
+    <div class="form-group col-md-2">
+      <label for="inputZip">Zip</label>
+      <input type="text" class="form-control" id="inputZip">
+    </div>
+  </div>
+  <div class="form-group">
+    <div class="form-check">
+      <input class="form-check-input" type="checkbox" id="gridCheck">
+      <label class="form-check-label" for="gridCheck">
+        Check me out
+      </label>
+    </div>
+  </div>
+  <button type="submit" class="btn btn-primary">Sign in</button>
+</form>
+```
+
+# Atsakymas
+
+app.py:
+
+```
+from flask import Flask, render_template
+from forms import ContactForm
+import os
+
+
+app = Flask(__name__)
+app.config['SECRET_KEY'] = os.urandom(32)
+
+
+@app.route('/', methods=['GET', 'POST'])
+def form():
+    form = ContactForm()
+    if form.validate_on_submit():
+        return render_template('success.html', form=form)
+    return render_template('form.html', form=form)
+
+
+if __name__ == '__main__':
+    app.run(host='127.0.0.1', port=8000, debug=True)
+```
+
+forms.py:
+
+```
+from flask_wtf import FlaskForm
+from wtforms import StringField, PasswordField, SelectField, SubmitField, BooleanField
+from wtforms.validators import DataRequired, Length, Email
+
+
+class ContactForm(FlaskForm):
+
+    email = StringField('Email', [Email(message=(
+        'Incorrect email.')), DataRequired(message='Email is required')])
+    password = PasswordField('Password', validators=[Length(min=8, message=(
+        'Password should be at least 8 characters')), DataRequired(message='Password is required')])
+    address1 = StringField('Address (line 1)', validators=[DataRequired(
+        message=('Address is required')), Length(min=4, message=('Address should be at least 4 characters'))])
+    address2 = StringField('Address (line 2))', validators=[
+                           Length(min=4, message=('Address should be at least 4 characters'))])
+    city = StringField('City', validators=[DataRequired(
+        message='City is required'), Length(min=4, message=('City should be at least 4 characters'))])
+    state = SelectField('State', choices=[('vln', 'Vilniaus'), ('kns', 'Kauno'), (
+        'klp', 'Klaipėdos')], validators=[DataRequired(message='State is required')])
+    zip_code = StringField('Zip code', validators=[DataRequired(
+        message='Zip code is required'), Length(min=4, message=('Zip code should be at least 4 characters'))])
+    agree = BooleanField('I agree to get spam')
+    submit = SubmitField('Submit')
+```
+
+base.html:
+
+```
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="" />
+        <meta name="author" content="" />
+        <title>
+            {% if page_title %}
+                {{ page_title }} | Flask
+            {% else %}
+                Flask
+            {% endif%}
+        </title>
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    </head>
+    <body>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <a class="navbar-brand" href="#">Start Bootstrap</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" aria-current="page" href="#">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Contact us</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <div class="container">
+            {% block content %}{% endblock %}
+        </div>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    </body>
+</html>
+```
+
+form.html:
+
+```
+{% extends "base.html" %}
+{% block content %}
+
+<form method="post">
+    {{ form.csrf_token }}
+    <div class="form-row">
+      <div class="form-group col-md-6">
+        {{ form.email.label(class="form-control-label") }}
+        {{ form.email(class="form-control") }}
+        {% if form.email.errors %}
+          {% for error in form.email.errors %}
+            <small><font color="red">{{ error }}</font></small>
+          {% endfor %}
+        {% endif %}
+      </div>
+      <div class="form-group col-md-6">
+        {{ form.password.label(class="form-control-label") }}
+        {{ form.password(class="form-control") }}
+        {% if form.password.errors %}
+          {% for error in form.password.errors %}
+            <small><font color="red">{{ error }}</font></small>
+          {% endfor %}
+        {% endif %}
+      </div>
+    </div>
+    <div class="form-group">
+        {{ form.address1.label(class="form-control-label") }}
+        {{ form.address1(class="form-control") }}
+        {% if form.address1.errors %}
+          {% for error in form.address1.errors %}
+            <small><font color="red">{{ error }}</font></small>
+          {% endfor %}
+        {% endif %}
+    </div>
+    <div class="form-group">
+        {{ form.address2.label(class="form-control-label") }}
+        {{ form.address2(class="form-control") }}
+        {% if form.address2.errors %}
+          {% for error in form.address2.errors %}
+            <small><font color="red">{{ error }}</font></small>
+          {% endfor %}
+        {% endif %}
+    </div>
+    <div class="form-row">
+      <div class="form-group col-md-6">
+            {{ form.city.label(class="form-control-label") }}
+            {{ form.city(class="form-control") }}
+            {% if form.city.errors %}
+              {% for error in form.city.errors %}
+                  <small><font color="red">{{ error }}</font></small>
+              {% endfor %}
+            {% endif %}
+      </div>
+      <div class="form-group col-md-4">
+            {{ form.state.label(class="form-control-label") }}
+            {{ form.state(class="form-control") }}
+            {% if form.state.errors %}
+              {% for error in form.state.errors %}
+                  <small><font color="red">{{ error }}</font></small>
+              {% endfor %}
+            {% endif %}
+      </div>
+      <div class="form-group col-md-2">
+            {{ form.zip_code.label(class="form-control-label") }}
+            {{ form.zip_code(class="form-control") }}
+            {% if form.zip_code.errors %}
+              {% for error in form.zip_code.errors %}
+                  <small><font color="red">{{ error }}</font></small>
+              {% endfor %}
+            {% endif %}
+      </div>
+    </div>
+    <div class="form-check">
+            {{ form.agree(class="form-check-input") }}    
+            {{ form.agree.label(class="form-check-label") }}
+            {% if form.agree.errors %}
+              {% for error in form.agree.errors %}
+                  <small><font color="red">{{ error }}</font></small>
+              {% endfor %}
+            {% endif %}
+    </div>
+    <br>
+    {{ form.submit }}
+  </form>
+
+{% endblock %}
+```
+
+success.html:
+
+```
+{% extends "base.html" %}
+
+{% block content %}
+
+<h1>Form submitted!</h1>
+<p>Email: {{form.email.data}}</p>
+<p>Password: {{form.password.data}}</p>
+<p>Address:</p>
+<p>{{form.address1.data}}</p>
+<p>{{form.address2.data}}</p>
+<p>{{form.zip_code.data}} {{form.city.data}}</p>
+<p>{{form.state.data}} state</p>
+<p>{{form.agree.data}}</p>
+
+{% endblock %}
+```
