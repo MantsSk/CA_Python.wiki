@@ -240,3 +240,193 @@ for x in messages:
 ```
 
 Jeigu atkreipėte dėmesį, migracijų procesas labai panašus į GIT procesus.
+
+# Užduotis
+
+Parašykite vienos peticijos puslapį:
+
+Puslapio navigacijoje turi būti nuorodos į pagrindinį puslapį ir /about.
+Pagrindiniame puslapyje turi būti forma, kurioje reikia įvesti vardą, pavardę ir komentarą. Po ja - pasirašiusiųjų sąrašas: eil.nr, vardas pavardė, data ir komentaras
+Jeigu forma užpildyta sėkmingai, sąrašas papildomas paskutiniu įrašu, o vietoje formos atsiranda padėkos žinutė.
+Naudokite sqlite duomenų bazę įrašams saugoti.
+Jums reikės atrasti būdą, kaip prieš sugeneruojant šabloną į duomenų bazę perkelti formos duomenis
+Pavienės wtf-formos reikšmės traukiamos taip, pvz: form.name.data
+Formos validacijas palikite pabaigai, jeigu liks laiko.
+
+# Atsakymas
+
+app.py:
+
+```
+import os
+from datetime import datetime
+from flask import Flask, render_template
+from flask_migrate import Migrate
+from flask_sqlalchemy import SQLAlchemy
+from form import MessageForm
+
+
+basedir = os.path.abspath(os.path.dirname(__file__))
+app = Flask(__name__)
+app.config['SECRET_KEY'] = 'bet kokia simbolių eilutė'
+app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///' + \
+    os.path.join(basedir, 'data.sqlite')
+
+app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = False
+db = SQLAlchemy(app)
+Migrate(app, db)
+
+
+class Message(db.Model):
+    __tablename__ = 'messages'
+    id = db.Column(db.Integer, primary_key=True)
+    first_name = db.Column(db.String(80), nullable=False)
+    last_name = db.Column(db.String(80), nullable=False)
+    date = db.Column(db.String(80))
+    comment = db.Column(db.Text, nullable=False)
+
+    def __init__(self, first_name, last_name, comment, date):
+        self.first_name = first_name
+        self.last_name = last_name
+        self.comment = comment
+        self.date = date
+
+    def __repr__(self):
+        return f'{self.first_name} - {self.last_name}'
+
+
+@app.route('/', methods=['GET', 'POST'])
+def index():
+    data = Message.query.all()
+    form = MessageForm()
+    if form.validate_on_submit():
+        first_name = form.first_name.data
+        last_name = form.last_name.data
+        comment = form.comment.data
+        now = datetime.now()
+        date = now.strftime("%d/%m/%Y %H:%M:%S")
+        entry = Message(first_name=first_name,
+                        last_name=last_name, comment=comment, date=date)
+        db.session.add(entry)
+        db.session.commit()
+        data = Message.query.all()
+        stats = 10000 - len(data)
+        return render_template('index.html', form=False, data=data, stats=stats)
+    return render_template('index.html', form=form, data=data)
+
+
+@app.route('/about')
+def about():
+    return render_template('about.html')
+
+
+if __name__ == '__main__':
+    app.run(host='127.0.0.1', port=8000, debug=True)
+```
+
+form.py:
+
+```
+from flask_wtf import FlaskForm
+from wtforms import StringField, TextAreaField, SubmitField
+from wtforms.validators import DataRequired
+
+
+class MessageForm(FlaskForm):
+    first_name = StringField('First name', [DataRequired()])
+    last_name = StringField('Last name', [DataRequired()])
+    comment = TextAreaField('Comment')
+    submit = SubmitField('Submit')
+````
+
+base.html:
+
+```
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="" />
+        <meta name="author" content="" />
+        <title>
+            {% if page_title %}
+                {{ page_title }} | Flask
+            {% else %}
+                Flask
+            {% endif%}
+        </title>
+        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    </head>
+    <body>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <a class="navbar-brand" href="#">Start Bootstrap</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" aria-current="page" href="/">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/about">About</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <div class="container">
+            {% block content %}{% endblock %}
+        </div>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    </body>
+</html>
+```
+
+index.html:
+
+```
+{% extends "base.html" %}
+
+{% block content %}
+  {% if form %}
+    <h4>Peticijos pasirašymas</h4>
+    <form method="post" action="#">
+      {{ form.hidden_tag() }}
+      <div class="form-group">
+        {{ form.first_name.label(class="form-control-label") }}
+        {{ form.first_name(class="form-control") }}
+      </div>
+      <div class="form-group">
+        {{ form.last_name.label(class="form-control-label") }}
+        {{ form.last_name(class="form-control") }}
+      </div>
+      <div class="form-group">
+        {{ form.comment.label(class="form-control-label") }}
+        {{ form.comment(class="form-control", rows="5") }}
+      </div>
+      {{ form.submit }}
+    </form>
+  {% else %}
+
+    <h3>Ačiū, kad pasirašėte. Mums liko surinkti {{stats}} parašų!</h3>
+
+  {% endif %}
+  {% for i in data %}
+    <p>{{i.id}}. {{i.first_name}} {{i.last_name}}, {{i.date}}</p>
+    <p>{{i.comment}}</p>
+  {% endfor %}
+{% endblock %}
+```
+
+about.html:
+
+```
+{% extends "base.html" %}
+
+{% block content %}
+<p>
+    Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum 
+    Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum 
+    Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum 
+    Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum 
+</p>
+{% endblock %}
+```
