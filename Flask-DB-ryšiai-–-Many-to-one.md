@@ -153,6 +153,8 @@ def new_parent():
     return render_template("prideti_teva.html", form=forma)
 ```
 
+Apačioje esančiame kode jau matysite ir vaikų dalį. Pamėginkite patys pasidaryti templates ir view funkcijas vaikų funkcionalumui ir po to pamėginsime kartu. 
+
 **PILNAS KODAS**
 
 [KODAS](https://github.com/MantasSka/CA_Python/tree/master/65-Flask-Relationships/many2one-with-delete-and-update)
