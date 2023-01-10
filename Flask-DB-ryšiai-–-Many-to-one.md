@@ -153,7 +153,7 @@ def new_parent():
     return render_template("prideti_teva.html", form=forma)
 ```
 
-Apačioje esančiame kode jau matysite ir vaikų dalį. Pamėginkite patys pasidaryti templates ir view funkcijas vaikų funkcionalumui ir po to pamėginsime kartu. 
+Apačioje esančiame kode jau matysite ir vaikų dalį. Pamėginkite patys pasidaryti templates ir view funkcijas vaikų pridėjimo funkcionalumui ir po to pamėginsime kartu. 
 
 **PILNAS KODAS**
 
