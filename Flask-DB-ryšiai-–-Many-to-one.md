@@ -1,5 +1,9 @@
 # Many2One ryšio įgyvendinimas su Flask
 
+### Pasidarome Flask aplikacijos struktūra
+
+Remiantis praeitų paskaitų žiniomis, pamėginkite pasidaryti Flask aplikacija su serveriu. Front-end'ui galime naudoti kodą iš čia, tik duomenų bazių funkcionalumo nenagrinėkite, tai padarysime kartu - https://github.com/MantasSka/CA_Python/tree/master/65-Flask-Relationships/many2one-with-delete-and-update/templates
+
 ### Sqlalchemy dalis:
 
 Vienas tėvas gali turėti vieną vaiką. Vaikas gali turėti kelis tėvus. Šiam ryšiui tėvo klasėje sukuriamas vaiko id (foreign key).
