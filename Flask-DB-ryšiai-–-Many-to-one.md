@@ -41,10 +41,11 @@ from flask_wtf import FlaskForm
 from wtforms import StringField, SubmitField
 from wtforms.validators import DataRequired
 from wtforms_sqlalchemy.fields import QuerySelectField
-import app
+from app import app, Tevas, Vaikas
 
 def vaikas_query():
-    return app.Vaikas.query
+    with app.app_context():
+        return Vaikas.query.all() 
 
 class TevasForm(FlaskForm):
     vardas = StringField('Vardas', [DataRequired()])
