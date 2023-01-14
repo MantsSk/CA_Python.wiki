@@ -110,6 +110,7 @@ print(dictionary2['result'])
 
 ```
 pip3 install flask_marshmallow
+pip3 install marshmallow-sqlalchemy
 ```
 
 ```
