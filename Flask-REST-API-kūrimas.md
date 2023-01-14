@@ -17,8 +17,8 @@ def index():
 
 
 @app.route("/leap/<int:year>", methods=['GET'])
-def keliamieji(metai):
-    if isleap(metai):
+def keliamieji(year):
+    if isleap(year):
         return jsonify({'result': "Leap"})
     else:
         return jsonify({'result': "Not leap"})
@@ -52,8 +52,8 @@ class HelloWorld(Resource):
     # Parametras 'self' yra būtinas
     # metodo pavadinimas turi būti norimo requesto pavadinimas: get, post, delete, etc.
     def post(self):
-        some_json = request.get_json()
-        return {'you sent': some_json}, 201  # Galima nurodyti status kodą
+        body = request.get_json()
+        return {'you sent': body}, 200  # Galima nurodyti status kodą
 
 
 class Leap(Resource):
@@ -73,8 +73,6 @@ api.add_resource(Leap, '/leap/<int:year>')
 
 if __name__ == '__main__':
     app.run(port=8000, debug=True)
-
-
 ```
 
 ## Sukurto REST API panaudojimo kodas
@@ -87,23 +85,24 @@ pip3 install requests
 import requests
 import json
 
-payload = {'vardas': 'Donatas', 'pavarde': 'Noreika', 'amzius': 2000}
-r = requests.post('http://127.0.0.1:5000/', json=payload)
+r = requests.get('http://127.0.0.1:8000/leap/2028')
 dictionary = json.loads(r.text)
-print(dictionary)
+print(dictionary['result'])
 
-# {'you sent': {'amzius': 2000, 'pavarde': 'Noreika', 'vardas': 'Donatas'}}
+
 ```
 
 ```
 import requests
 import json
 
-r2 = requests.get('http://127.0.0.1:5000/keliamieji/2100')
-dictionary2 = json.loads(r2.text)
-print(dictionary2['result'])
+payload = {'name': 'Jonas', 'surname': 'Petras', 'age': 2000}
+r = requests.post('http://127.0.0.1:8000/', json=payload)
+dictionary = json.loads(r.text)
+print(dictionary)
 
-# NE Keliamieji
+# {'you sent': {'name': 'Jonas', 'surname': 'Petras', 'age': 2000}}
+
 ```
 
 # REST API su duomenų baze kūrimas
@@ -120,72 +119,81 @@ from flask_marshmallow import Marshmallow
 import os
 
 basedir = os.path.abspath(os.path.dirname(__file__))
+
 app = Flask(__name__)
-app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///' + os.path.join(basedir, 'to_do.db')
-app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = False
+
+app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///' + \
+    os.path.join(basedir, 'sqlite.db')
+
 db = SQLAlchemy(app)
 ma = Marshmallow(app)
 
-# DB objektas
-class Uzduotis(db.Model):
-    __tablename__ = 'uzduotis'
+
+class Task(db.Model):
+    __tablename__ = 'tasks'
     id = db.Column(db.Integer, primary_key=True)
-    pavadinimas = db.Column("Pavadinimas", db.String)
-    atlikta = db.Column("Atlikta", db.Boolean)
+    title = db.Column('title', db.String)
+    done = db.Column('done', db.Boolean)
+
 
 # Užduoties schema
-class UzduotisSchema(ma.Schema):
+class TaskSchema(ma.Schema):
     class Meta:
-        fields = ('id', 'pavadinimas', 'atlikta')
+        fields = ('id', 'title', 'done')
 
-uzduotis_schema = UzduotisSchema()
-uzduotys_schema = UzduotisSchema(many=True)
+
+task_schema = TaskSchema()
+tasks_schema = TaskSchema(many=True)
 
 
 # Crud
-@app.route('/uzduotis', methods=['POST'])
-def prideti_uzduoti():
+@app.route('/task/new', methods=['POST'])
+def add_task():
     db.create_all()
-    pavadinimas = request.json['pavadinimas']
-    atlikta = request.json['atlikta']
-    nauja_uzduotis = Uzduotis(pavadinimas=pavadinimas, atlikta=atlikta)
-    db.session.add(nauja_uzduotis)
+    title = request.json['title']
+    done = request.json['done']
+    new_task = Task(title=title, done=done)
+    db.session.add(new_task)
     db.session.commit()
-    return uzduotis_schema.jsonify(nauja_uzduotis)
+    return task_schema.jsonify(new_task)
+
 
 # cRud
-@app.route('/uzduotis', methods=['GET'])
-def gauti_visas_uzduotis():
-    visos_uzduotys = Uzduotis.query.all()
-    rezultatas = uzduotys_schema.dump(visos_uzduotys)
-    return jsonify(rezultatas)
+@app.route('/tasks', methods=['GET'])
+def all_tasks():
+    all_tasks = Task.query.all()
+    return tasks_schema.jsonify(all_tasks)
+
 
 # cRud
-@app.route('/uzduotis/<id>', methods=['GET'])
-def gauti_uzduoti(id):
-    uzduotis = Uzduotis.query.get(id)
-    return uzduotis_schema.jsonify(uzduotis)
+@app.route('/task/<id>', methods=['GET'])
+def get_task(id):
+    task = Task.query.get(id)
+    return task_schema.jsonify(task)
+
 
 # crUd
-@app.route('/uzduotis/<id>', methods=['PUT'])
-def pakeisti_uzduoti(id):
-    uzduotis = Uzduotis.query.get(id)
-    uzduotis.pavadinimas = request.json['pavadinimas']
-    uzduotis.atlikta = request.json['atlikta']
+@app.route('/task/<id>', methods=['PUT'])
+def edit_task(id):
+    task = Task.query.get(id)
+    task.title = request.json['title']
+    task.done = request.json['done']
     db.session.commit()
-    return uzduotis_schema.jsonify(uzduotis)
+    return task_schema.jsonify(task)
+
 
 # cruD
-@app.route('/uzduotis/<id>', methods=['DELETE'])
-def istrinti_uzduoti(id):
-    uzduotis = Uzduotis.query.get(id)
-    db.session.delete(uzduotis)
+@app.route('/task/<id>', methods=['DELETE'])
+def delete_task(id):
+    task = Task.query.get(id)
+    db.session.delete(task)
     db.session.commit()
-    return uzduotis_schema.jsonify(uzduotis)
+    return task_schema.jsonify(task)
+
 
 if __name__ == '__main__':
     app.run(host='127.0.0.1', port=8000, debug=True)
-    db.create_all()
+
 ```
 
 ## Traukiame duomenis iš API su DB
@@ -194,25 +202,25 @@ if __name__ == '__main__':
 
 ```
 nauja_uzduotis = {
-    "pavadinimas": "Išplauti indus",
-    "atlikta": False
+    "title": "Išplauti indus",
+    "done": False
 }
 
-r = requests.post('http://127.0.0.1:8000/uzduotis', json=nauja_uzduotis)
+r = requests.post('http://127.0.0.1:8000/task/new', json=new_task)
 print(json.loads(r.text))
 ```
 
 Nuskaitome visas užduotis:
 
 ```
-r = requests.get('http://127.0.0.1:8000/uzduotis')
+r = requests.get('http://127.0.0.1:8000/tasks')
 print(json.loads(r.text))
 ```
 
 Nuskaitome vieną užduotį:
 
 ```
-r = requests.get('http://127.0.0.1:8000/uzduotis/2')
+r = requests.get('http://127.0.0.1:8000/task/1')
 print(json.loads(r.text))
 ```
 
@@ -220,18 +228,18 @@ Pakeičiame vieną užduotį:
 
 ```
 nauja_uzduotis = {
-    "pavadinimas": "Išplauti grindis",
-    "atlikta": False
+    "title": "Išplauti grindis",
+    "done": False
 }
 
-r = requests.put('http://127.0.0.1:8000/uzduotis/2', json=nauja_uzduotis)
+r = requests.put('http://127.0.0.1:8000/task/8', json=new_task)
 print(json.loads(r.text))
 ```
 
 Ištriname užduotį:
 
 ```
-r = requests.delete('http://127.0.0.1:8000/uzduotis/1')
+r = requests.delete('http://127.0.0.1:8000/task/7')
 print(json.loads(r.text))
 ```
 
