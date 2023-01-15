@@ -407,6 +407,40 @@ Ji tiesiog nukelia į irasai.html puslapį. Atkreipkite dėmesį, kad ant funkci
 
 Atvaizduojame puslapį, kuris gali būti rodomas tik vartotojui prisijungus. Jame, per current_user, galime pasiekti būtent prisijungusio vartotojo duomenis. Iteruojame visus įrašus.
 
+## Sukuriame vartotojo įrašų pridėjimo funkciją
+```
+@app.route("/naujas_irasas", methods=["GET", "POST"])
+def new_record():
+    db.create_all()
+    forma = forms.IrasasForm()
+    if forma.validate_on_submit():
+        naujas_irasas = Irasas(irasas=forma.irasas.data,
+                               vartotojas_id=current_user.id)
+        db.session.add(naujas_irasas)
+        db.session.commit()
+        flash(f"Įrašas sukurtas", 'success')
+        return redirect(url_for('records'))
+    return render_template("prideti_irasa.html", form=forma)
+```
+
+Įrašo pridėjimo HTML:
+
+```
+{% extends "base.html" %}
+
+{% block content %}
+
+<form method="post" action="#">
+    {{ form.hidden_tag() }}
+    <div class="form-group">
+        {{ form.irasas.label(class="form-control-label") }}
+        {{ form.irasas(class="form-control") }}
+    </div>
+    <br>
+    {{ form.submit }}
+</form>
+{% endblock %}
+```
 **Paskaitos kodas**: https://github.com/MantasSka/CA_Python/tree/master/67-Flask-Naudotojai
 
 ## Užduotis:
