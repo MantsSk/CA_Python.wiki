@@ -94,7 +94,7 @@
 [Flask many2one](https://github.com/MantasSkara/CA_Python/wiki/Flask-DB-ry%C5%A1iai-%E2%80%93-Many-to-one)  \
 [Flask one2many, many2many](https://github.com/MantasSkara/CA_Python/wiki/Flask-DB-ry%C5%A1iai-%E2%80%93-One-to-many,-Many-to-many) \
 [Flask relationships - tasks](https://github.com/MantasSkara/CA_Python/tree/master/65-Flask-Relationships) \
-[Flask vartotojų registravimas ir prisijungimas](https://github.com/DonatasNoreika/Python-pamokos/wiki/Flask:--vartotoj%C5%B3-registravimas-ir-prisijungimas) \
+[Flask vartotojų registravimas ir prisijungimas](https://github.com/MantasSka/CA_Python/wiki/6.-Flask-vartotoj%C5%B3-registravimas-ir-prisijungimas) \
 [Flask nuotraukos/admin/puslapiavimas](https://github.com/DonatasNoreika/Python-pamokos/wiki/Flask:-nuotraukos-prid%C4%97jimas,-admin-puslapis,-puslapiavimas) \
 [Flask: slaptažodžio keitimas, error puslapiai](https://github.com/DonatasNoreika/Python-pamokos/wiki/Flask:-slapta%C5%BEod%C5%BEio-keitimas,-error-puslapiai) \
 [Projekto sutvarkymas, naudojant paketus](https://github.com/DonatasNoreika/Python-pamokos/wiki/Projekto-sutvarkymas,-naudojant-paketus) \
