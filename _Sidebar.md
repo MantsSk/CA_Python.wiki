@@ -88,7 +88,7 @@
 [Flask 3 dalis](https://github.com/MantasSka/CA_Python/wiki/3.-Flask-3-dalis)  \
 [Flask - konsultacija](https://github.com/MantasSkara/CA_Python/tree/master/63-Flask-Konsultacija)  \
 [Flask REST API](https://github.com/DonatasNoreika/Python-pamokos/wiki/REST-API-k%C5%ABrimas)  \
-[Flask many2one](https://github.com/MantasSkara/CA_Python/wiki/Flask-DB-ry%C5%A1iai-%E2%80%93-Many-to-one)  \
+[Flask many2one](https://github.com/MantasSka/CA_Python/wiki/4.-Flask-DB-ry%C5%A1iai-%E2%80%93-Many-to-one)  \
 [Flask one2many, many2many](https://github.com/MantasSkara/CA_Python/wiki/Flask-DB-ry%C5%A1iai-%E2%80%93-One-to-many,-Many-to-many) \
 [Flask relationships - tasks](https://github.com/MantasSkara/CA_Python/tree/master/65-Flask-Relationships) \
 [Flask vartotojų registravimas ir prisijungimas](https://github.com/MantasSka/CA_Python/wiki/6.-Flask-vartotoj%C5%B3-registravimas-ir-prisijungimas) \
