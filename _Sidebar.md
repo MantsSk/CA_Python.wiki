@@ -102,13 +102,13 @@
 [Kursinis info](https://github.com/robotautas/kursas/wiki/Savo-programos-k%C5%ABrimas) 
 
 ### Django
-[Django intro](https://github.com/robotautas/kursas/blob/master/Django/MDs1/django1.md)  \
-[Django modeliai](https://github.com/robotautas/kursas/blob/master/Django/MDs2/django2.md)  \
-[Django admin](https://github.com/robotautas/kursas/blob/master/Django/MDs3/django3.md) \
-[Django templates](https://github.com/robotautas/kursas/blob/master/Django/MDs4/django4.md) \
-[Django views](https://github.com/robotautas/kursas/blob/master/Django/MDs5/django5.md) \
-[Puslapiavimas/Paieška](https://github.com/robotautas/kursas/blob/master/Django/MDs6/django6.md) \
-[Sesijos/Login](https://github.com/robotautas/kursas/blob/master/Django/MDs7/django7.md) \
+[Django intro](https://github.com/MantsSk/CA_Python/wiki/1.-Django-Intro)  \
+[Django modeliai](https://github.com/MantsSk/CA_Python/wiki/2.-Django-Modeliai)  \
+[Django admin](https://github.com/MantsSk/CA_Python/wiki/3.-Django-Administratoriaus-Sveitain%C4%97) \
+[Django templates](https://github.com/MantsSk/CA_Python/wiki/4.-Django-%C5%A0ablonai) \
+[Django views](https://github.com/MantsSk/CA_Python/wiki/5.-Django-Views) \
+[Puslapiavimas/Paieška](https://github.com/MantsSk/CA_Python/wiki/6.-Django-Puslapiavimas,-paie%C5%A1ka,-nuotraukos) \
+[Sesijos/Login](https://github.com/MantsSk/CA_Python/wiki/7.-Django-autentikacija-ir-slapta%C5%BEod%C5%BEio-keitimas) \
 [Vartotojai - autorizuotas turinys](https://github.com/robotautas/kursas/blob/master/Django/MDs8/django8.md) \
 [Formos ir registracija](https://github.com/robotautas/kursas/blob/master/Django/MDs9/django9.md) \
 [Profilis](https://github.com/robotautas/kursas/wiki/Django:-Vartotojo-profilio-puslapis) \
