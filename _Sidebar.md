@@ -38,7 +38,7 @@
 
 [HTML I Teorija ir Užduotys](https://github.com/MantasSkara/Canaria) \
 [HTML I Atsakymai](https://github.com/MantasSkara/CA_Python/tree/master/42-HTML) \
-[CSS Teorija](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/02.%20CSS%20Pagrindai.pptx?d=w143c404afcbc47a19bd943f32ee76da4&csf=1&web=1&e=2wU7EI) \ 
+[CSS Teorija](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/02.%20CSS%20Pagrindai.pptx?d=w143c404afcbc47a19bd943f32ee76da4&csf=1&web=1&e=2wU7EI) \
 [CSS Užduotys](https://github.com/MantasSkara/CA_Python/tree/master/43-CSS) \
 [CSS niuansai](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/04.%20CSS%20niuansai.pptx?d=wf581f6839fe6420dbce3558a3f83da64&csf=1&web=1&e=awldgM) \
 [CSS niuansai - Užduotys](https://github.com/MantasSkara/CA_Python/tree/master/45-CSS-Specificity) \
