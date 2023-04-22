@@ -1,4 +1,5 @@
 **Python intro**
+
 [Kintamieji/Sąlygos](https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/EeHc76-63Q1GlOdv7GieDZ4Bg9IqubFB11CRXR1RLz9h9Q?e=ZSlcCn) \
 [Masyvai/Ciklai](https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/EUxq_y2i15pJk1se_-Ag0O8BCwy_31RNtRVf2lxTiqFfFA?e=N8TEhH) \
 [Boolean/data/laikas/išimtys](https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/EVcmqOEX3K9MgUyrkVixca8BGEoWtcsbQu-etEKOVqibBw?e=YUFVB0) \
@@ -19,6 +20,7 @@
 [Konsultacija](https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/EaHPiuo5oZFEo9fUX4a3PvQBUNdP0Inaar9BXNU1xPXrdw?e=l9ny4h) \
 
 **Python level 2 medžiaga**
+
 [Dekoratoriai I](https://github.com/robotautas/kursas/wiki/Dekoratoriai-I) \
 [Dekoratoriai II](https://github.com/robotautas/kursas/wiki/Dekoratoriai-II) \
 [Generatoriai](https://github.com/robotautas/kursas/wiki/Generatoriai) \
@@ -33,6 +35,7 @@
 [Seaborn - Teorija ir Užduotys](https://github.com/MantasSkara/CA_Python/blob/master/DataVisualisation/Seaborn) \
 
 **Front-End (HTML,CSS,JS)**
+
 [HTML I Teorija ir Užduotys](https://github.com/MantasSkara/Canaria) \
 [HTML I Atsakymai](https://github.com/MantasSkara/CA_Python/tree/master/42-HTML) \
 [CSS Teorija](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/02.%20CSS%20Pagrindai.pptx?d=w143c404afcbc47a19bd943f32ee76da4&csf=1&web=1&e=2wU7EI) \ 
@@ -60,6 +63,7 @@
 [DOM ir Formų užduotys](https://github.com/MantasSkara/CA_Python/tree/master/55-56-JSDOMFormos) \
 
 **DB - SQL - SQLite - Python**
+
 [SQL1](https://github.com/robotautas/kursas/blob/master/DB/db1/db1.md) \
 [SQL1 - Užduotys](https://github.com/DonatasNoreika/Python-pamokos/wiki/SQL-1-u%C5%BEduotys) \
 [SQL1 - Atsakymai](https://github.com/DonatasNoreika/Python-pamokos/wiki/SQL-1-atsakymai) \
@@ -80,6 +84,7 @@
 [SQLAlchemy II](https://github.com/DonatasNoreika/Python-pamokos/wiki/ORM-(sqlalchemy)-II-dalis) \
 
 **Flask**
+
 [Flask 1 dalis](https://github.com/MantasSka/CA_Python/wiki/1.-Flask-1-dalis) \
 [Flask 2 dalis](https://github.com/MantasSka/CA_Python/wiki/2.-Flask-2-dalis) \
 [Flask 3 dalis](https://github.com/MantasSka/CA_Python/wiki/3.-Flask-3-dalis) \
@@ -96,6 +101,7 @@
 [Prekių užsakymo programa](https://github.com/DonatasNoreika/Python-pamokos/wiki/Preki%C5%B3-u%C5%BEsakymo-programa) \
 
 **Django**
+
 [Django intro](https://github.com/MantsSk/CA_Python/wiki/1.-Django-Intro) \
 [Django modeliai](https://github.com/MantsSk/CA_Python/wiki/2.-Django-Modeliai) \
 [Django admin](https://github.com/MantsSk/CA_Python/wiki/3.-Django-Administratoriaus-Sveitain%C4%97) \
@@ -112,9 +118,11 @@
 [Django Rest API - 2](https://github.com/MantasSkara/CA_Python/wiki/Django-RestAPI-2-dalis-PUT-DELETE-ir-Ry%C5%A1iai) \
 
 **Linux**
+
 [Linux1](https://github.com/robotautas/kursas/blob/master/linux_terminalas/linux1.md) \
 [Linux Užduotys](https://github.com/krother/bash_tutorial) \
 [Linux Užduotys2](https://github.com/MantasSkara/CA_Python/blob/master/81-Linux/Uzduotys.md) \
 
 **Kursinio info**
+
 [Kursinis info](https://github.com/robotautas/kursas/wiki/Savo-programos-k%C5%ABrimas) \
