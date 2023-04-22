@@ -1,5 +1,6 @@
 **Python intro**
 
+[Intro/Setup](https://docs.google.com/presentation/d/10GCgySbTtiWKaS9nWUfXgKGZzwdPpo5MTpqYzwRsTQY/edit#slide=id.g238a74db262_0_27) \
 [Kintamieji/Sąlygos](https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/EeHc76-63Q1GlOdv7GieDZ4Bg9IqubFB11CRXR1RLz9h9Q?e=ZSlcCn) \
 [Masyvai/Ciklai](https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/EUxq_y2i15pJk1se_-Ag0O8BCwy_31RNtRVf2lxTiqFfFA?e=N8TEhH) \
 [Boolean/data/laikas/išimtys](https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/EVcmqOEX3K9MgUyrkVixca8BGEoWtcsbQu-etEKOVqibBw?e=YUFVB0) \
