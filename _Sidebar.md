@@ -17,7 +17,7 @@
 [Triukai su sąrašais](https://github.com/DonatasNoreika/python1lygis/wiki/Triukai-su-s%C4%85ra%C5%A1ais) \
 [Tkinter](https://github.com/DonatasNoreika/python1lygis/wiki/Triukai-su-s%C4%85ra%C5%A1ais)
 [Logginimas](https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/EY8VzHAggk1Cp3jKby5Lc7wBeREY_frkXIp0OVR-eq7Tww?e=M8NMgU) \
-[Konsultacija](https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/EaHPiuo5oZFEo9fUX4a3PvQBUNdP0Inaar9BXNU1xPXrdw?e=l9ny4h) \
+[Konsultacija](https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/EaHPiuo5oZFEo9fUX4a3PvQBUNdP0Inaar9BXNU1xPXrdw?e=l9ny4h) 
 
 **Python level 2 medžiaga**
 
@@ -32,7 +32,7 @@
 [NumPy](https://github.com/robotautas/kursas/blob/master/NumPy) \
 [Pandas - Teorija ir Užduotys](https://github.com/robotautas/kursas/tree/master/Pandas) \
 [Matplotlib - Teorija ir Užduotys](https://github.com/MantasSkara/CA_Python/blob/master/DataVisualisation/Matplotlib) \
-[Seaborn - Teorija ir Užduotys](https://github.com/MantasSkara/CA_Python/blob/master/DataVisualisation/Seaborn) \
+[Seaborn - Teorija ir Užduotys](https://github.com/MantasSkara/CA_Python/blob/master/DataVisualisation/Seaborn) 
 
 **Front-End (HTML,CSS,JS)**
 
@@ -60,7 +60,7 @@
 [DOM Pagrindai](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/05%20-%20DOM-Atnaujinta.pptx?d=wd505b4974d2443b48a8c38f43665611b&csf=1&web=1&e=6W17mj) \
 [DOM Pagrindų užduotys](https://github.com/MantasSkara/CA_Python/tree/master/54-JSDOM) \
 [DOM ir Formų teorija](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/06%20-%20JS%20Formos.pptx?d=wc120c54d300e42fdb0614421a3d5ad0e&csf=1&web=1&e=ardEuo) \
-[DOM ir Formų užduotys](https://github.com/MantasSkara/CA_Python/tree/master/55-56-JSDOMFormos) \
+[DOM ir Formų užduotys](https://github.com/MantasSkara/CA_Python/tree/master/55-56-JSDOMFormos) 
 
 **DB - SQL - SQLite - Python**
 
@@ -81,7 +81,7 @@
 [SQL4 - Atsakymas (DB)](https://github.com/MantasSkara/CA_Python/blob/master/39-SQL4/Teorija/uzduotis.db) \
 [SQLAlchemy - Kartojimas](https://github.com/MantasSkara/CA_Python/wiki/SQLAlchemyI) \
 [SQLAlchemy - Kartojimo Atsakymai](https://github.com/MantasSkara/CA_Python/tree/master/40-SQLAlchemy1) \
-[SQLAlchemy II](https://github.com/DonatasNoreika/Python-pamokos/wiki/ORM-(sqlalchemy)-II-dalis) \
+[SQLAlchemy II](https://github.com/DonatasNoreika/Python-pamokos/wiki/ORM-(sqlalchemy)-II-dalis) 
 
 **Flask**
 
@@ -98,7 +98,7 @@
 [Flask: slaptažodžio keitimas, error puslapiai](https://github.com/DonatasNoreika/Python-pamokos/wiki/Flask:-slapta%C5%BEod%C5%BEio-keitimas,-error-puslapiai) \
 [Projekto sutvarkymas, naudojant paketus](https://github.com/DonatasNoreika/Python-pamokos/wiki/Projekto-sutvarkymas,-naudojant-paketus) \
 [Flask skirtingos struktūros](https://github.com/MantasSkara/CA_Python/tree/master/70-Flask-Struktura) \
-[Prekių užsakymo programa](https://github.com/DonatasNoreika/Python-pamokos/wiki/Preki%C5%B3-u%C5%BEsakymo-programa) \
+[Prekių užsakymo programa](https://github.com/DonatasNoreika/Python-pamokos/wiki/Preki%C5%B3-u%C5%BEsakymo-programa) 
 
 **Django**
 
@@ -115,14 +115,14 @@
 [Create,Update,Delete view klasės](https://github.com/robotautas/kursas/wiki/Django:-Create,-Update,-Delete-rodini%C5%B3-klas%C4%97s) \
 [Django vertimai](https://github.com/MantasSkara/CA_Python/wiki/Django:-vertimai) \
 [Django Rest API - 1](https://github.com/MantasSkara/CA_Python/wiki/Django---RestAPI---1-dalis----POST-GET) \
-[Django Rest API - 2](https://github.com/MantasSkara/CA_Python/wiki/Django-RestAPI-2-dalis-PUT-DELETE-ir-Ry%C5%A1iai) \
+[Django Rest API - 2](https://github.com/MantasSkara/CA_Python/wiki/Django-RestAPI-2-dalis-PUT-DELETE-ir-Ry%C5%A1iai) 
 
 **Linux**
 
 [Linux1](https://github.com/robotautas/kursas/blob/master/linux_terminalas/linux1.md) \
 [Linux Užduotys](https://github.com/krother/bash_tutorial) \
-[Linux Užduotys2](https://github.com/MantasSkara/CA_Python/blob/master/81-Linux/Uzduotys.md) \
+[Linux Užduotys2](https://github.com/MantasSkara/CA_Python/blob/master/81-Linux/Uzduotys.md) 
 
 **Kursinio info**
 
-[Kursinis info](https://github.com/robotautas/kursas/wiki/Savo-programos-k%C5%ABrimas) \
+[Kursinis info](https://github.com/robotautas/kursas/wiki/Savo-programos-k%C5%ABrimas) 
