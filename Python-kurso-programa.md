@@ -32,26 +32,6 @@
 [Matplotlib - Teorija ir Užduotys](https://github.com/MantasSkara/CA_Python/blob/master/DataVisualisation/Matplotlib) \
 [Seaborn - Teorija ir Užduotys](https://github.com/MantasSkara/CA_Python/blob/master/DataVisualisation/Seaborn) 
 
-### DB - SQL - SQLite - Python 
-[SQL1](https://github.com/robotautas/kursas/blob/master/DB/db1/db1.md) \
-[SQL1 - Užduotys](https://github.com/DonatasNoreika/Python-pamokos/wiki/SQL-1-u%C5%BEduotys) \
-[SQL1 - Atsakymai](https://github.com/DonatasNoreika/Python-pamokos/wiki/SQL-1-atsakymai) \
-[SQL2](https://github.com/robotautas/kursas/blob/master/DB/db2/db2.md) \
-[SQL2 - Užduotys](https://github.com/DonatasNoreika/Python-pamokos/wiki/SQL-2-u%C5%BEduotys) \
-[SQL2 - Atsakymai](https://github.com/DonatasNoreika/Python-pamokos/wiki/SQL-2-atsakymai) \
-[SQL per Python](https://github.com/robotautas/kursas/blob/master/DB/db_python/db.md) \
-[SQL per Python užduotis - Mašinos](https://github.com/robotautas/kursas/wiki/DB-Python-u%C5%BEduotys) \
-[SQL per Python užduotis - Citatų žaidimas](https://github.com/MantasSkara/CA_Python/wiki/Citat%C5%B3-%C5%BEaidimas) \
-[SQL3](https://github.com/MantasSkara/CA_Python/blob/master/38-SQL3/Teorija/db3.md) \
-[SQL3 - Užduotys](https://github.com/MantasSkara/CA_Python/wiki/SQL3-U%C5%BEduotys) \
-[SQL3 - Atsakymai](https://github.com/MantasSkara/CA_Python/wiki/SQL3-Atsakymai) \
-[SQL4](https://github.com/MantasSkara/CA_Python/blob/master/39-SQL4/Teorija/db4.md) \
-[SQL4 - Užduotis](https://github.com/MantasSkara/CA_Python/wiki/SQL4-U%C5%BEduotys) \
-[SQL4 - Atsakymas (DB)](https://github.com/MantasSkara/CA_Python/blob/master/39-SQL4/Teorija/uzduotis.db) \
-[SQLAlchemy - Kartojimas](https://github.com/MantasSkara/CA_Python/wiki/SQLAlchemyI) \
-[SQLAlchemy - Kartojimo Atsakymai](https://github.com/MantasSkara/CA_Python/tree/master/40-SQLAlchemy1) \
-[SQLAlchemy II](https://github.com/DonatasNoreika/Python-pamokos/wiki/ORM-(sqlalchemy)-II-dalis) 
-
 
 ### Front-End (HTML,CSS,JS)
 [HTML I Teorija ir Užduotys](https://github.com/MantasSkara/Canaria) \
@@ -80,6 +60,26 @@
 [DOM ir Formų teorija](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/06%20-%20JS%20Formos.pptx?d=wc120c54d300e42fdb0614421a3d5ad0e&csf=1&web=1&e=ardEuo) \
 [DOM ir Formų užduotys](https://github.com/MantasSkara/CA_Python/tree/master/55-56-JSDOMFormos)
 
+### DB - SQL - SQLite - Python 
+[SQL1](https://github.com/robotautas/kursas/blob/master/DB/db1/db1.md) \
+[SQL1 - Užduotys](https://github.com/DonatasNoreika/Python-pamokos/wiki/SQL-1-u%C5%BEduotys) \
+[SQL1 - Atsakymai](https://github.com/DonatasNoreika/Python-pamokos/wiki/SQL-1-atsakymai) \
+[SQL2](https://github.com/robotautas/kursas/blob/master/DB/db2/db2.md) \
+[SQL2 - Užduotys](https://github.com/DonatasNoreika/Python-pamokos/wiki/SQL-2-u%C5%BEduotys) \
+[SQL2 - Atsakymai](https://github.com/DonatasNoreika/Python-pamokos/wiki/SQL-2-atsakymai) \
+[SQL per Python](https://github.com/robotautas/kursas/blob/master/DB/db_python/db.md) \
+[SQL per Python užduotis - Mašinos](https://github.com/robotautas/kursas/wiki/DB-Python-u%C5%BEduotys) \
+[SQL per Python užduotis - Citatų žaidimas](https://github.com/MantasSkara/CA_Python/wiki/Citat%C5%B3-%C5%BEaidimas) \
+[SQL3](https://github.com/MantasSkara/CA_Python/blob/master/38-SQL3/Teorija/db3.md) \
+[SQL3 - Užduotys](https://github.com/MantasSkara/CA_Python/wiki/SQL3-U%C5%BEduotys) \
+[SQL3 - Atsakymai](https://github.com/MantasSkara/CA_Python/wiki/SQL3-Atsakymai) \
+[SQL4](https://github.com/MantasSkara/CA_Python/blob/master/39-SQL4/Teorija/db4.md) \
+[SQL4 - Užduotis](https://github.com/MantasSkara/CA_Python/wiki/SQL4-U%C5%BEduotys) \
+[SQL4 - Atsakymas (DB)](https://github.com/MantasSkara/CA_Python/blob/master/39-SQL4/Teorija/uzduotis.db) \
+[SQLAlchemy - Kartojimas](https://github.com/MantasSkara/CA_Python/wiki/SQLAlchemyI) \
+[SQLAlchemy - Kartojimo Atsakymai](https://github.com/MantasSkara/CA_Python/tree/master/40-SQLAlchemy1) \
+[SQLAlchemy II](https://github.com/DonatasNoreika/Python-pamokos/wiki/ORM-(sqlalchemy)-II-dalis) 
+
 ### Flask
 [Flask 1 dalis](https://github.com/MantasSka/CA_Python/wiki/1.-Flask-1-dalis)  \
 [Flask 2 dalis](https://github.com/MantasSka/CA_Python/wiki/2.-Flask-2-dalis)  \
@@ -95,9 +95,6 @@
 [Projekto sutvarkymas, naudojant paketus](https://github.com/DonatasNoreika/Python-pamokos/wiki/Projekto-sutvarkymas,-naudojant-paketus) \
 [Flask skirtingos struktūros](https://github.com/MantasSkara/CA_Python/tree/master/70-Flask-Struktura) \
 [Prekių užsakymo programa](https://github.com/DonatasNoreika/Python-pamokos/wiki/Preki%C5%B3-u%C5%BEsakymo-programa) 
-
-### Kursinio info
-[Kursinis info](https://github.com/robotautas/kursas/wiki/Savo-programos-k%C5%ABrimas) 
 
 ### Django
 [Django intro](https://github.com/MantsSk/CA_Python/wiki/1.-Django-Intro)  \
@@ -120,3 +117,6 @@
 [Linux1](https://github.com/robotautas/kursas/blob/master/linux_terminalas/linux1.md) \
 [Linux Užduotys](https://github.com/krother/bash_tutorial) \
 [Linux Užduotys2](https://github.com/MantasSkara/CA_Python/blob/master/81-Linux/Uzduotys.md) 
+
+### Kursinio info
+[Kursinis info](https://github.com/robotautas/kursas/wiki/Savo-programos-k%C5%ABrimas) 
