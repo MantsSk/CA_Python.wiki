@@ -46,7 +46,7 @@
 [CSS - Box Model - Užduotys](https://github.com/MantasSkara/CA_Python/tree/master/46-CSS-BoxModel) \
 [HTML Lentelės](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/07.%20HTML%20Lentele%CC%87s.pptx?d=w8d4be87b2598497bbcf122a22dc1c0f1&csf=1&web=1&e=yYx43Q) \
 [HTML Lentelės - Užduotys](https://github.com/MantasSkara/CA_Python/tree/master/47-Table) \
-[CSS pseudo klasės ir pseudo elementai] (https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/08.%20CSS%20pseudo%20klas%C4%97s%20ir%20pseudo%20elementai.pptx?d=w090ee41afe7f4c7cadce5885314d3452&csf=1&web=1&e=V7jLSv) \
+[CSS pseudo klasės ir pseudo elementai](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/08.%20CSS%20pseudo%20klas%C4%97s%20ir%20pseudo%20elementai.pptx?d=w090ee41afe7f4c7cadce5885314d3452&csf=1&web=1&e=V7jLSv) \
 [HTML Formos](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/09.%20HTML%20Formos.pptx?d=w2a8880822cd44147a619b04dd24717c2&csf=1&web=1&e=iMwucK) \
 [CSS user-action pseudo klasės](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/10.%20CSS%20user-action%20pseudo%20klas%C4%97s.pptx?d=w353af36f5d8f4e989f9f936a96f360f3&csf=1&web=1&e=FJxnu6) \
 [Flexbox ir Responsive-Design](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/11.%20Flexbox-Responsive.pptx?d=w5b53a7bc8c7342858bccca02b273d4fd&csf=1&web=1&e=dSHZ0f) \
