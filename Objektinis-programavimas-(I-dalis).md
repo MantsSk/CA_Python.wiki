@@ -307,14 +307,14 @@ while True:
 
 Parašyti klasę Sakinys, kuri turi savybę tekstas ir metodus, kurie:
 
-Gražina tekstą atbulai /n 
-Gražina tekstą mažosiomis raidėmis /n
-Gražina tekstą didžiosiomis raidėmis /n 
-Gražina žodį pagal nurodytą eilės numerį /n 
-Gražina, kiek tekste yra nurodytų simbolių arba žodžių /n 
-Gražina tekstą su pakeistu nurodytu žodžiu arba simboliu /n
-Atspausdina, kiek sakinyje yra žodžių, skaičių, didžiųjų ir mažųjų raidžių /n 
-Susikurti kelis klasės objektus ir išbandyti visus metodus /n
+* Gražina tekstą atbulai 
+* Gražina tekstą mažosiomis raidėmis 
+* Gražina tekstą didžiosiomis raidėmis 
+* Gražina žodį pagal nurodytą eilės numerį 
+* Gražina, kiek tekste yra nurodytų simbolių arba žodžių 
+* Gražina tekstą su pakeistu nurodytu žodžiu arba simboliu 
+* Atspausdina, kiek sakinyje yra žodžių, skaičių, didžiųjų ir mažųjų raidžių 
+* Susikurti kelis klasės objektus ir išbandyti visus metodus 
 
 Pvz:
 mano_sakinys = Sakinys("Mano tekstas yra toks")
