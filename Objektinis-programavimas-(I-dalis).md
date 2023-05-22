@@ -83,6 +83,8 @@ kate1.miaukseti()
 
 **Abstrakcija** (Abstraction) – galimybė naudotis objektais, nesigilinant į tai, kaip jie veikia. Supaprastina objektų naudojimą, sumažina pakeitimų poveikį likusiams kodui
 
+Geras pavyzdys - https://www.pythontutorial.net/python-oop/python-private-attributes/ę
+
 **Kiti du - **paveldimumas** ir **polimorfizmas**, kitoje paskaitoje**
 
 ```
