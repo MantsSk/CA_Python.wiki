@@ -324,10 +324,10 @@ print(mano_sakinys.atbulai()) # skot ary satsket onaM
 
 Sukurti klasę Sukaktis, kuri turėtų savybę data (galima atskirai įvesti metus, mėnesius ir kt.) ir metodus, kurie:
 
-Atspausdina, kiek nuo įvestos sukakties praėjo metų, savaičių, dienų, valandų, minučių, sekundžių
-Gražina, ar nurodytos sukakties metai buvo keliamieji
-Atima iš nurodytos datos nurodytą kiekį dienų ir gražina naują datą
-Prideda prie nurodytos datos nurodytą kiekį dienų ir gražina naują datą
+* Atspausdina, kiek nuo įvestos sukakties praėjo metų, savaičių, dienų, valandų, minučių, sekundžių
+* Gražina, ar nurodytos sukakties metai buvo keliamieji
+* Atima iš nurodytos datos nurodytą kiekį dienų ir gražina naują datą
+* Prideda prie nurodytos datos nurodytą kiekį dienų ir gražina naują datą
 
 Pvz:
 data1 = Sukaktis(2000, 1, 1, 12, 12)
