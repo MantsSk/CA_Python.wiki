@@ -342,7 +342,7 @@ Kurso klasė turi turėti atributus pavadinimas, studentai (sąrašas Studento o
 
 # 5 užduotis:
 
-Padaryti minibiudžeto programą, kuri:
+Padaryti minibiudžeto programą remiantis OOP principais, kuri:
 
 * Leistų vartotojui įvesti pajamas
 * Leistų vartotojui įvesti išlaidas
