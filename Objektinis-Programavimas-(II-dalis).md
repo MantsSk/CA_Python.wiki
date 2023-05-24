@@ -165,7 +165,7 @@ for x in biudzetas:
 * Make: Toyota
 * Model: Camry
 * Year: 2022
-* Number of doors: 
+* Number of doors: 4
 
 ### 2 užduotis
 * Sukurkite bazinę klasę pavadinimu "Figūra" su metodu pavadinimu "plotas()". 
