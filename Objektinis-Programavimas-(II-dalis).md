@@ -53,7 +53,7 @@ suo1.loti()
 
 ```
 
-4. **Polimorfizmas** (Polymorphism) – galimybė operacijas (metodus) vykdyti skirtingai, priklausomai nuo konkrečios klasės (ar duomenų tipo) realizacijos, metodo kvietėjui nežinant apie tuos skirtumus. Tai pasiekiama perrašant tam tikrus metodus vaikinėse klasėse.
+Polimorfizmas** (Polymorphism) – galimybė operacijas (metodus) vykdyti skirtingai, priklausomai nuo konkrečios klasės (ar duomenų tipo) realizacijos, metodo kvietėjui nežinant apie tuos skirtumus. Tai pasiekiama perrašant tam tikrus metodus vaikinėse klasėse.
 
 ### Metodo (funkcijos) perrašymas (Overriding):
 
