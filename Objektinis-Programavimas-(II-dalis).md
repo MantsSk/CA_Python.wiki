@@ -176,7 +176,7 @@ class Shape:
         pass
 ```
 
-* Sukurkite dvi po klasę pavadinimu "Stačiakampis" ir "Apskritimas", kurios paveldi nuo "Figūros" ir perrašo "plotas()" metodą, kad skaičiuotų ir grąžintų stačiakampio ir apskritimo plotą atitinkamai. 
+* Sukurkite dvi po klasę pavadinimu "Stačiakampis" ir "Skritulys", kurios paveldi nuo "Figūros" ir perrašo "plotas()" metodą, kad skaičiuotų ir grąžintų stačiakampio ir skritulio plotą atitinkamai. 
 * Sukurkite abiejų klasių egzempliorius ir kvieskite "plotas()" metodą.
 **Pvz:**
 Area of rectangle: 15
