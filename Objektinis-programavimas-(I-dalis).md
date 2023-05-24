@@ -344,10 +344,10 @@ Kurso klasė turi turėti atributus pavadinimas, studentai (sąrašas Studento o
 
 Padaryti minibiudžeto programą, kuri:
 
-Leistų vartotojui įvesti pajamas
-Leistų vartotojui įvesti išlaidas
-Leistų vartotojui parodyti pajamų/išlaidų balansą
-Leistų vartotojui parodyti biudžeto ataskaitą (visus pajamų ir išlaidų įrašus su sumomis)
-Leistų vartotojui išeiti iš programos
+* Leistų vartotojui įvesti pajamas
+* Leistų vartotojui įvesti išlaidas
+* Leistų vartotojui parodyti pajamų/išlaidų balansą
+* Leistų vartotojui parodyti biudžeto ataskaitą (visus pajamų ir išlaidų įrašus su sumomis)
+* Leistų vartotojui išeiti iš programos
 
 
