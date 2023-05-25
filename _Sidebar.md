@@ -7,7 +7,7 @@
 [Funkcijos](https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/Ef5LL1EWbuREhvOvZjsCSnMBSRoBPcdg3JZoqNPAgtVp2g) \
 [Darbas su failais](https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/EZGBAchSI2pAgARFNxcbnxwB80dq1Oogoj9rxozwml6B-A?e=ZCec9m) \
 [Objektinis Programavimas](https://github.com/MantsSk/CA_Python/wiki/Objektinis-programavimas-(I-dalis)) \
-[Objektinis Programavimas 2](https://github.com/MantasSkara/CA_Python/blob/master/Skaidres-Medziaga/07_paskaita%20(Objektinis%20programavimas.%202%20dalis).pptx) \
+[Objektinis Programavimas 2](https://github.com/MantsSk/CA_Python/wiki/Objektinis-Programavimas-(II-dalis)) \
 [Debugger/Import](https://github.com/MantasSkara/CA_Python/blob/master/Skaidres-Medziaga/08_paskaita%20(debugger%20ir%20import).pptx) \
 [Properties](https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/EaISLEFfyG5Hl-C3JjgMM4gBanWAAR8UZHVhegXjqOEmeg?e=0lkiQE) \
 [UNIT Tests](https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/Eduw4y0Us45ApbS4N-cgASkBxn_jkNFFx-jBVGwOFn-_FA?e=1vJ41z) \
