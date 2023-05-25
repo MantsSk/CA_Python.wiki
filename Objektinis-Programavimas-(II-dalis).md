@@ -214,7 +214,7 @@ Sukurti programą, kuri:
 
 Patobulinti objektinio programavimo 1 pamokos biudžeto programą:
 
-* Sukurti tėvinę klasę Irasas, kurioje būtų savybės suma , iš kurios klasės PajamuIrasas ir IslaiduIrasas paveldėtų visas savybes.
+* Sukurti tėvinę klasę Irasas, kurioje būtų savybė suma ,o klasės PajamuIrasas ir IslaiduIrasas paveldėtų šitą savybę.
 * Į klasę PajamuIrasas papildomai pridėti savybes siuntejas ir papildoma_informacija, kurias vartotojas galėtų įrašyti.
 * Į klasę IslaiduIrasas papildomai pridėti savybes atsiskaitymo_budas ir isigyta_preke_paslauga, kurias vartotojas galėtų įrašyti.
 * Atitinkamai perdaryti klasės Biudzetas metodus gauti_balansa ir parodyti_ataskaita kad pasiėmus įrašą iš žurnalo, atpažintų, ar tai yra pajamos ar išlaidos (pvz., panaudojus isinstance() metodą) ir atitinkamai atliktų veiksmus.
