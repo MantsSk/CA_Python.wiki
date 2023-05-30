@@ -1,6 +1,6 @@
 # Email
 
-Prieš atliekant įvairius bandymus su laiškų siuntimu python'e, rekomenduotina susikurti tam skirtą pašto dėžutę (gmail veikia visai neblogai). Susikūrus dėžutę, leisti prie jos jungtis 'nelabai saugioms programoms. Tam reikia padaryti kelis dalykus:
+Prieš atliekant įvairius bandymus su laiškų siuntimu python'e, rekomenduotina susikurti tam skirtą pašto dėžutę (gmail veikia visai neblogai). Susikūrus dėžutę, reikia susikurti programų slaptažodį. Tam reikia padaryti kelis dalykus:
 
 1. Įjungti dviejų veiksmų autentikacija ir spustelti šį mygtuką 
 <img width="859" alt="image" src="https://github.com/MantsSk/CA_Python/assets/22573801/bdb838c6-cc34-42b6-bbea-28869856f57f">
