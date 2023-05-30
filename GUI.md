@@ -455,6 +455,8 @@ Perdaryti bet kurią ankstesnėse pamokose sukurtą arba savo programą, kurioje
 
 ## 6 užduotis
 Perdaryti biudžeto programą (pvz. su pickle), pridedant tkinter grafinę sąsają.
+<img width="680" alt="image" src="https://github.com/MantsSk/CA_Python/assets/47259306/a931f735-9888-453c-82c2-34bdbe487976">
+
 
 ## 7 užduotis
 
