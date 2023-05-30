@@ -11,8 +11,11 @@ Prieš atliekant įvairius bandymus su laiškų siuntimu python'e, rekomenduotin
 3. Spustelkite generuoti slaptažodį:
 <img width="863" alt="image" src="https://github.com/MantsSk/CA_Python/assets/22573801/45b7bde3-6169-42d8-922f-ea4775235f44">
 
-Jums turėtų būt išmestas slaptažodis. 
+Jums turėtų būt išmestas slaptažodis kurį galėsite naudoti Python programoje.
 
+
+
+```
 import smtplib # biblioteka susikalbėjimui su pašto serveriu
 from email.message import EmailMessage
 from slaptazodis import password # importuoju slaptažodį, 
@@ -31,6 +34,7 @@ with smtplib.SMTP(host='smtp.gmail.com', port=587) as smtp:
     smtp.starttls() # inicijuojame šifruotą kanalą
     smtp.login('testavimui2020@gmail.com', password) # nurodome prisijungimo duomenis
     smtp.send_message(email) # išsiunčiame žinutę
+```
 
 Čia yra paprasta programėlė, kurioje matosi visas laiškų siuntimo mechanizmas. Komentaruose matome šiek tiek detalių.
 
