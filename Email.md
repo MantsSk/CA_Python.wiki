@@ -43,7 +43,8 @@ with smtplib.SMTP(host='smtp.gmail.com', port=587) as smtp:
 ### 1 užduotis
 
 Susikurkite bandomąją pašto dėžutę. Išsiųskite iš jos sau paprastą laišką.
---------------------------------------------------------------------------
+
+
 
 ## HTML laiškų siuntimas
 
