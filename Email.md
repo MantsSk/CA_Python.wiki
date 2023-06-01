@@ -2,16 +2,16 @@
 
 Prieš atliekant įvairius bandymus su laiškų siuntimu python'e, rekomenduotina susikurti tam skirtą pašto dėžutę (gmail veikia visai neblogai). Susikūrus dėžutę, reikia susikurti programų slaptažodį. Tam reikia padaryti kelis dalykus:
 
-1. Įjungti dviejų veiksmų autentikacija ir spustelti šį mygtuką 
+1. Įjungti dviejų veiksmų autentikacija ir spustelti šį mygtuką (dešinėje trikampėlį): 
 <img width="859" alt="image" src="https://github.com/MantsSk/CA_Python/assets/22573801/bdb838c6-cc34-42b6-bbea-28869856f57f">
 
-2. Nuvažiuoti apačioje ir pasirinkti "Programų slaptažodžiai", spustelti ant mygtuko
+2. Nuvažiuoti apačioje ir pasirinkti "Programų slaptažodžiai", spustelti ant mygtuko:
 <img width="749" alt="image" src="https://github.com/MantsSk/CA_Python/assets/22573801/717676c3-57fd-48dd-b359-c4e7fe67c958">
 
 3. Spustelkite generuoti slaptažodį:
 <img width="863" alt="image" src="https://github.com/MantsSk/CA_Python/assets/22573801/45b7bde3-6169-42d8-922f-ea4775235f44">
 
-Jums turėtų būt išmestas slaptažodis kurį galėsite naudoti Python programoje.
+Jums turėtų būt išmestas slaptažodis kurį galėsite naudoti Python programoje. Nesidalinkite juo su kažkienuo kitu ir nesaugokite į viešai prieinamas vietas (pvz public github repozitorija)
 
 
 
