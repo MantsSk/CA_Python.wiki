@@ -13,7 +13,7 @@ Prieš atliekant įvairius bandymus su laiškų siuntimu python'e, rekomenduotin
 
 Jums turėtų būt išmestas slaptažodis kurį galėsite naudoti Python programoje. Nesidalinkite juo su kažkienuo kitu ir nesaugokite į viešai prieinamas vietas (pvz public github repozitorija)
 
-
+### Pavyzdys:
 
 ```
 import smtplib # biblioteka susikalbėjimui su pašto serveriu
