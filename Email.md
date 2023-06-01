@@ -36,14 +36,14 @@ with smtplib.SMTP(host='smtp.gmail.com', port=587) as smtp:
     smtp.send_message(email) # išsiunčiame žinutę
 ```
 
+![image](https://github.com/MantsSk/CA_Python/assets/22573801/6339e8da-5c43-4f38-a69c-58497a46678d)
+
 Čia yra paprasta programėlė, kurioje matosi visas laiškų siuntimo mechanizmas. Komentaruose matome šiek tiek detalių.
 
 ### 1 užduotis
 
 Susikurkite bandomąją pašto dėžutę. Išsiųskite iš jos sau paprastą laišką.
-
-
-![image](https://github.com/MantsSk/CA_Python/assets/22573801/6339e8da-5c43-4f38-a69c-58497a46678d)
+--------------------------------------------------------------------------
 
 ## HTML laiškų siuntimas
 
