@@ -175,3 +175,10 @@ def trys_kartai(func):
 ```
 
 Praktikoje savo dekoratorių rašymas menkai tikėtinas, tačiau jie labai paplitę pvz. backend'o framework'uose, tokiuose, kaip Django arba Flask.
+
+## Užduotis
+
+Sukurti dekoratorių, kuris atspausdintų į funkciją paduotus parametrus ir grąžinamą reikšmę
+
+Pavyzdžiui:
+* Susikuriate funkciją `daugyba(a, b)`, kuri grąžina 2 skaičių sandauga, tai jeigu prie tokios funkcijos pridėtumėte savo sukurtą dekoratorių - turėtų būti išspausdinami skaičiai a ir b, bei tų skaičių sandauga.
