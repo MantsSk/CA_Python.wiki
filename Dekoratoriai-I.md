@@ -172,6 +172,6 @@ def trys_kartai(func):
         func(*args, **kwargs)
         return func(*args, **kwargs)
     return apvalkalas_trys_kartai
-``
+```
 
 Praktikoje savo dekoratorių rašymas menkai tikėtinas, tačiau jie labai paplitę pvz. backend'o framework'uose, tokiuose, kaip Django arba Flask.
