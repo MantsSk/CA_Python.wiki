@@ -1,5 +1,3 @@
-prieš tai nagrinėtas dekoratorius (grąžinantis ALL CAPS) turėjo trūkumą - jis priėmė funkcijas tik su fiksuotu kiekiu argumentų(1). Galima rašyti lankstesnius dekoratorius. Tarkime, turime funkcijas, grąžinančias integer reikšmes:
-
 ```python
 def give_me_10():
     return 10
@@ -53,7 +51,17 @@ print(sum_all(10, 3, 7, 8))
 # (28, 'lyginis!')
 ```
 
-Tai yra standartinis universalaus dekoratoriaus rašymo būdas.
+Tai yra standartinis universalaus dekoratoriaus rašymo būdas:
+
+```python
+def decorator(func):
+    def wrapper_decorator(*args, **kwargs):
+        # Do something before
+        value = func(*args, **kwargs)
+        # Do something after
+        return value
+    return wrapper_decorator
+```
 
 Dekoratorių elgsenoje nėra numatytas funkcijos metaduomenų išsaugojimas. Metaduomenų Python'as ieško ne funkcijoje, kurią iškviečiame, o pačiame warapper'yje. Pvz, jeigu modifikuotumėm mūsų dekoratorių tokiu būdu:
 
