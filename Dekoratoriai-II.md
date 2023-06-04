@@ -51,6 +51,8 @@ print(sum_all(10, 3, 7, 8))
 # (28, 'lyginis!')
 ```
 
+Tai yra paprastos funkcijos, galime jose daryti ką norime (ar tai būtų tikrinti argumentų skaičių, tipą ir t.t.)
+
 Tai yra standartinis universalaus dekoratoriaus rašymo būdas:
 
 ```python
@@ -182,3 +184,15 @@ sumavimas(50, 30, 20, 15)
 ```
 
 Dabar ant funkcijos sumavimas uždėjome du dekoratorius – uzvelavimas (jis užvėlina programos paleidimą 3 sekundėmis) ir args_counter (jis suskaičiuoja funkcijai paduotus argumentus). Paleidus šią funkciją, ji pereina ir per abu dekoratorius ir padaro atitinkamą veiksmą.
+
+## Užduotys
+
+### 1 užduotis
+
+Parašykite dekoratorių kuris riboja parametrų kiekį (tarkime, ne daugiau negu 2 parametrai funkcijai). Jei yra daugiau - tiesiog grąžinti kokį nors tekstą
+
+### 2 užduotis
+
+Parašykite dekoratorių, kuris leidžia į funkciją įrašyti tik string tipo parametrus. Jeigu yra kitokio tipo parametrų - tiesiog grąžinti kokį nors tekstą.
+
+## Užduotis 3
