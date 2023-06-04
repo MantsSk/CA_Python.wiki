@@ -80,7 +80,7 @@ pasisveikinti()
 
 Kaip tai atrodytų naudojant @ sintaksę:
 
-````
+```python
 def mano_dekoratorius(func):
     def apvalkalas():
         print("Pradzia")
