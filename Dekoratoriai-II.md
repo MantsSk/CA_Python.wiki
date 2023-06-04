@@ -196,3 +196,7 @@ Parašykite dekoratorių kuris riboja parametrų kiekį (tarkime, ne daugiau neg
 Parašykite dekoratorių, kuris leidžia į funkciją įrašyti tik string tipo parametrus. Jeigu yra kitokio tipo parametrų - tiesiog grąžinti kokį nors tekstą.
 
 ## Užduotis 3
+
+Parašykite dekoratorių:
+* Dekoratorius turi priimti parametrą - kiek kartų turi būti kviečiama funkcija, kuriai uždedamas dekoratorius
+* Dekoratorius turi iškviesti funkciją, kuriai uždedamas yra sukurtas dekoratorius, nurodytą kiekį kartų 
