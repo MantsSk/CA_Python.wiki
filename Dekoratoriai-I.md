@@ -1,93 +1,177 @@
-Dekoratoriai priima funkcijas, prie tų funkcijų prideda papildomą funkcionalumą, ir grąžina rezultatą. Dekoratorius yra šiek tiek sudėtinga perprasti, ir galbūt praktikoje patiems niekada neprireiks rašyti savo dekoratoriaus. Tačiau jų veikimo principą suprasti reikia todėl, kad su jais nuolat susidursime įvairiuose Python framework'uose. Tam, kad lengviau suprasti dekoratorius, pravartu susipažinti su higher order functions (aukštesnio rango funkcijos?)
+Dekoratoriai priima funkcijas, prie tų funkcijų prideda papildomą funkcionalumą, ir grąžina rezultatą. Dekoratorius yra šiek tiek sudėtinga perprasti, ir galbūt praktikoje patiems niekada neprireiks rašyti savo dekoratoriaus. Tačiau jų veikimo principą suprasti reikia todėl, kad su jais nuolat susidursime įvairiuose Python framework'uose. 
 
-Primityvus pavyzdys:
-
-Turime funkciją, kuri grąžina tekstą:
+Funkcijos: 
 
 ```python
-def returns_string(some_string):
-    return some_string
+def prideti(skaicius):
+    return skaicius + 1
+
+prideti(2)
 ```
 
-Taip pat naudojame f-ją, kuri į parametrus priima kažkokį tekstą ir šalia jo funkciją:
+Funkcijos perduodamos kaip parametrai:
 
 ```python
-def returns_upper_string(text, func):
-    if type(text) != str:
-        return 'input must be a type of string'
-    some_text = func(text)
-    return some_text.upper()
+def labas(vardas):
+    return f"Labas {vardas}"
+
+def sokti(vardas):
+    return f"{vardas}, pasokim"
+
+def sutikti(func):
+    return func("Jonas")
+
+print(sutikti(labas))
+print(sutikti(sokti))
 ```
 
-f-ja patikrina, ar gautas parametras yra string tipo ir grąžina rezultatą visomis didžiosiomis raidėmis.
+Funkcijų kūrimas funkcijose
 
 ```python
-print(returns_upper_string('higher order functions!', returns_string))
+def tevas():
+    print("Tevo funkcija")
 
-# HIGHER ORDER FUNCTIONS!
+    def vaikas_1():
+        print("Vaikas 1 funkcija")
+
+    def vaikas_2():
+        print("Vaikas 2 funkcija")
+
+    vaikas_2()
+    vaikas_1()
 ```
 
-Tai yra vadinamoji higher order function, jai kaip antras parametras tinka bet kokia funkcija, kuri grąžina tekstą. Pvz.:
+Grąžinti funkciją kaip funkcijos rezultatą:
 
 ```python
-def returns_reversed_string(string):
-    return string[::-1]
+def tevas(skaicius):
+    def vaikas_1():
+        return "Pirmas vaikas"
 
-print(returns_upper_string('higher order functions!', returns_reversed_string))
+    def vaikas_2():
+        return "Antras vaikas"
 
-# !SNOITCNUF REDRO REHGIH
+    if skaicius == 1:
+        return vaikas_1
+    else:
+        return vaikas_2
+
+print(tevas(1)())
+print(tevas(2)())
 ```
 
-Šiuo atveju sukūrėme dar vieną funkciją, kuri veikia analogiškai pirmąjai, tik tekstą grąžina atvirkščiai. Pasiūlius ją aukštesnio rango funkcijai, ji ją puikiai priėmė, bei nuo savęs pridėjo papildomo funkcionalumo - ALL CAPS :)
-
-Dabar pamėginsime analogišką rezultatą išgauti rašant dekoratorių:
+Paprastas dekoratorius:
 
 ```python
-def upper_decorator(func):
-    def wrapper(our_text):
-        if type(our_text) != str:
-            return 'input must be a type of string'
-        some_text = func(our_text)
-        return some_text.upper()
-    return wrapper
+def mano_dekoratorius(func):
+    def apvalkalas():
+        print("Pradzia")
+        func()
+        print("Pabaiga")
+    return apvalkalas
+
+def pasisveikinti():
+    print("labas")
+
+pasisveikinti = mano_dekoratorius(pasisveikinti)
+
+pasisveikinti()
 ```
 
-Kaip matome, dekoratorius rašomas labai panašiai, kaip ir mūsų aukštesnio rango funkcija, tik jos turinys "suvyniojamas" į apvalkalą (wrapper). Į dekoratoriaus parametrus dedame funkciją, kurią jis "apgaubs". Wrapper parametruose - tos funkcijos parametrai.
+Kaip tai atrodytų naudojant @ sintaksę:
 
-Parašius dekoratorių, python mums leidžia "apvilkti" savo funkcijas naudojant tokią sintaksę:
+````
+def mano_dekoratorius(func):
+    def apvalkalas():
+        print("Pradzia")
+        func()
+        print("Pabaiga")
+    return apvalkalas
+
+@mano_dekoratorius
+def pasisveikinti():
+    print("labas")
+
+pasisveikinti()
+```
+
+Dekoratorius tai iš esmės yra paprasta funkcija, tad ją galima sukurti kitame faile, importuoti kur norim. Funkcionalumas taip pat, toks, kokio norite patys.
+
+Sukurti failą `dekoratoriai.py` ir įdėti šitą kodą:
 
 ```python
-@upper_decorator
-def returns_string(some_string):
-    return some_string
-
-@upper_decorator
-def returns_reversed_string(string):
-    return string[::-1]
+def trys_kartai(func):
+    def apvalkalas_trys_kartai():
+        func()
+        func()
+        func()
+    return apvalkalas_trys_kartai
 ```
-
-ir paskui ją labai paprastai iškviesti:
+Tada pagrindiniame faile importuoti ir panaudoti:
 
 ```python
-print(returns_string('Decorator!'))
-print(returns_reversed_string('Decorator!'))
+from dekoratoriai import trys_kartai
 
-# DECORATOR!
-# !ROTAROCED
+@trys_kartai
+def pasisveikinti():
+    print("Labas!")
+
+pasisveikinti()
 ```
 
-Praktikoje savo dekoratorių rašymas menkai tikėtinas, tačiau jie labai paplitę pvz. backend'o framework'uose, tokiuose, kaip Django arba Flask. Pvz.:
+Jei sukurtume pasisiveikinimo funkciją, kuri turi parametrą - mums mes errorą, kadangi parametras yra, bet dekoratoriaus apvalkalo funkcija parametrų neturi:
 
 ```python
-from flask import Flask
-app = Flask(__name__)
+from dekoratoriai import trys_kartai
 
-@app.route('/')
-def hello_world():
-    return 'Hello, World!'
 
-if __name__ == "__main__":
-    app.run()
+@trys_kartai
+def pasisveikinti():
+    print("Labas!")
+
+@trys_kartai
+def pasisveikinti_2(vardas):
+    print(f"Labas, {vardas}")
+
+pasisveikinti()
+
+pasisveikinti_2("Petras")
 ```
 
-Šiuo atveju nepasimesime ir suprasime, kad mūsų funkciją hello_world gaubia Flask'o modulyje įrašytas dekoratorius route.
+Galima pridėti parametrą dekoratoriaus apvalkalo funkcijai, tačiau tada neveiks dekoratorius su funkcijomis, kurios neturi parametrų arba turi daugiau nei 1
+
+Tam ištaisyti, galima tiesiog naudoti args ir kwargs, kad nurodytumėm, kad funkcija gali turėti viena ar kelis ar iš viso neturėti parametrų. Dekoratorius veiks visais atvejais:
+
+```python
+def trys_kartai(func):
+    def apvalkalas_trys_kartai(*args, **kwargs):
+        func(*args, **kwargs)
+        func(*args, **kwargs)
+        func(*args, **kwargs)
+    return apvalkalas_trys_kartai
+```
+
+Jei funkcija kažką turi grąžinti, mums šiuo metu nebegrąžins nieko:
+
+```python
+@trys_kartai
+def pasisveikinti_3(vardas):
+    print(f"Labas, {vardas}!")
+    return vardas
+
+
+print(pasisveikinti_3("Jonas"))
+```
+
+Mums grąžinimą reikia nurodyti dekoratoriuje:
+
+```python
+def trys_kartai(func):
+    def apvalkalas_trys_kartai(*args, **kwargs):
+        func(*args, **kwargs)
+        func(*args, **kwargs)
+        return func(*args, **kwargs)
+    return apvalkalas_trys_kartai
+``
+
+Praktikoje savo dekoratorių rašymas menkai tikėtinas, tačiau jie labai paplitę pvz. backend'o framework'uose, tokiuose, kaip Django arba Flask.
