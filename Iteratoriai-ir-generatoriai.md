@@ -161,8 +161,11 @@ Beje, generatorius galima paversti į list'us:
 sarasas = list(counter)
 print(sarasas)
 # [1, 2, 3]
+```
+
 Ir juos iteruoti su paprastais for ciklais:
 
+```python
 for i in counter:
     print(i)
 
