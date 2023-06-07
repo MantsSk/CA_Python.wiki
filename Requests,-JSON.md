@@ -7,6 +7,11 @@ Norint pradėti darbą, reikia importuoti requests:
 import requests
 ```
 
+Irasymas:
+```
+pip3 install requests
+```
+
 Dabar susikurkime objektą, kuris bus atsakas į mūsų užklausą:
 
 ```
