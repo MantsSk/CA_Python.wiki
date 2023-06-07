@@ -156,7 +156,7 @@ print(r.text)
 # }
 ```
 
-Grąžina mums mūsų IP adresą, JSON formate (JSON plačiau panagrinėsime kitose temose).
+Grąžina mums mūsų IP adresą, JSON formate (JSON plačiau panagrinėsime žemiau).
 
 Panagrinėkime, kaip dirbti su post metodu:
 
