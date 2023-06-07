@@ -28,7 +28,7 @@
 [Generatoriai](https://github.com/robotautas/kursas/wiki/Generatoriai) \
 [RegEx](https://github.com/robotautas/kursas/wiki/Regex-I) \
 [Pillow](https://github.com/robotautas/kursas/wiki/Pillow) \
-[Requests](https://github.com/robotautas/kursas/wiki/Requests-u%C5%BEduotys) \
+[Requests, JSON](https://github.com/MantsSk/CA_Python/wiki/Requests,-JSON) \
 [Beautiful-Soup](https://github.com/robotautas/kursas/wiki/Beautiful-Soup) \
 [Email](https://github.com/robotautas/kursas/wiki/Email) \
 [NumPy](https://github.com/robotautas/kursas/blob/master/NumPy) \
