@@ -320,3 +320,73 @@ print(res)
 # hi
 ```
 
+## Gauname HTML su Requests
+
+Kol kas nagrinėjome tiesiog paprastą HTML, kuris buvo įrašytas mūsų stringe. Padarykime kažką praktiškesnio, galime išsitraukti orus iš 15min puslapio :) 
+
+```
+import requests
+from bs4 import BeautifulSoup
+
+r = requests.get('https://orai.15min.lt/prognozes') # kreipiamės į svetainę
+html = r.text # išsaugome gautą html į kintamajį 'html'
+
+soup = BeautifulSoup(html, "html.parser") # o tada su beautiful soup išsitraukiame temperatūrą bei miestus :) 
+temperature_list = soup.find_all(class_="item full clearfix")
+
+for temperature in temperature_list:
+    temp = temperature.select(".temperature")[0].get_text().strip()
+    city = temperature.select('.city')[0].get_text().strip()
+
+    print(f"{city} has {temp} temperature")
+```
+
+Užduotys:
+
+### 1
+
+**Ištraukite tekstą iš apačioje esančio html string:**
+
+html = '''
+<html>
+<body>
+<h1>Sveiki atvykę į mano tinklalapį</h1>
+<p>Ši yra pastraipa.</p>
+</body>
+</html>
+'''
+
+Turėtumėt išgaut žodį iš čia: "Ši yra pastraipa"
+
+### 2
+
+Ištraukite visas nuorodas esančias HTML kode. Būtų gerai, kad jei būtų pridedamas papildoma nuoroda į HTML, tai kad ta nuoroda irgi būtų atspausdinta. 
+
+html = '''
+<html>
+<body>
+<a href="https://www.example.com">Nuoroda 1</a>
+<a href="https://www.google.com">Nuoroda 2</a>
+<a href="https://www.github.com">Nuoroda 3</a>
+</body>
+</html>
+'''
+
+Rezultatas:
+https://www.example.com
+https://www.google.com
+https://www.github.com
+
+### 3
+
+Parašykite programą, kuri nuskaitytų delfi antraštes, patikrintų, ar jos turi dvitaškį. Dalį iki dvitaškio sudėtų į vieną sarašą, dalį po dvitaškio į kitą. Antrą sarašą išmaišykite (google). Tuomet atspausdinkite pirmas dalis iš pirmo sarašo, prie jų prijunkite antras dalis iš antro sąrašo. Turėtume gauti panašių variantų:
+
+Orai : už 9 šlakius teks sumokėti 26 tūkstančius eurų
+Antradienio vakare kauniečius išgąsdino termofikacijos elektrinė : ar bus naujagimių bumas?
+
+Sukurkite blogų žodžių sąrašą, pagal kurį išsifiltruoja pranešimai apie COVID, mirtis ir t.t. Išfiltruokite ankstyvoje stadijoje, kol dar antraštės neperskirtos.
+
+
+### 4 (Papildomai) 
+
+Parašykite žaidimą, kuris iš svetainės http://quotes.toscrape.com/ pateiks citatas, o žaidėjui reikės atspėti autorių. Žaidėjui neatspėjus, reikės pasufleruoti autoriaus inicialus, dar kartą neatspėjus - gimimo datą ir vietą. Jeigu žaidėjas neatspėja iš 3 kartų, jam atspausdinamas teisingas atsakymas ir paklausiama, ar nori tęsti.
