@@ -341,27 +341,28 @@ for temperature in temperature_list:
     print(f"{city} has {temp} temperature")
 ```
 
-Užduotys:
+## Užduotys:
 
 ### 1
 
-**Ištraukite tekstą iš apačioje esančio html string:**
-
-html = '''
+**Ištraukite paragrafo tekstą iš apačioje esančio html string:**
+```
+html = """
 <html>
 <body>
 <h1>Sveiki atvykę į mano tinklalapį</h1>
 <p>Ši yra pastraipa.</p>
 </body>
 </html>
-'''
-
-Turėtumėt išgaut žodį iš čia: "Ši yra pastraipa"
+"""
+```
+Rezultatas:
+"Ši yra pastraipa"
 
 ### 2
 
 Ištraukite visas nuorodas esančias HTML kode. Būtų gerai, kad jei būtų pridedamas papildoma nuoroda į HTML, tai kad ta nuoroda irgi būtų atspausdinta. 
-
+```
 html = '''
 <html>
 <body>
@@ -371,6 +372,7 @@ html = '''
 </body>
 </html>
 '''
+```
 
 Rezultatas:
 https://www.example.com
