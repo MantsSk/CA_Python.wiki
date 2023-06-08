@@ -357,11 +357,11 @@ html = """
 """
 ```
 Rezultatas:
-"Ši yra pastraipa"
+"Ši yra pastraipa."
 
 ### 2
 
-Ištraukite visas nuorodas esančias HTML kode. Būtų gerai, kad jei būtų pridedamas papildoma nuoroda į HTML, tai kad ta nuoroda irgi būtų atspausdinta. 
+Ištraukite visas nuorodas esančias HTML kode. Būtų gerai, kad jei būtų pridedama papildoma nuoroda į HTML, tai kad ta nuoroda irgi būtų atspausdinta. 
 ```
 html = '''
 <html>
