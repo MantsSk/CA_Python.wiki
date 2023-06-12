@@ -219,7 +219,7 @@ print("Image with contrast adjustment saved successfully.")
 
 # Jupyter Notebook
 
-Įsirašome su **pip3 install notebook**. Įrašinėkite ne per pycharm terminalą, o per savo pagrindinį kompiuterio terminalą. 
+Įsirašome su **pip3 install jupyter**. Įrašinėkite ne per pycharm terminalą, o per savo pagrindinį kompiuterio terminalą. 
 
 Išbandome parašydami terminale: **jupyter notebook**
 
