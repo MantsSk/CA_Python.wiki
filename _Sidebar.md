@@ -41,7 +41,7 @@
 
 **Front-End (HTML,CSS,JS)**
 
-[HTML I Teorija ir Užduotys](https://github.com/MantasSkara/Canaria) \
+[HTML I Teorija ir Užduotys](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/_layouts/15/Doc.aspx?action=edit&sourcedoc=%7B0da69128-2035-4a0f-bb43-84dfce3ebeb9%7D&wdOrigin=TEAMS-ELECTRON.teams.chiclet&wdExp=TEAMS-CONTROL&web=1) \
 [HTML I Atsakymai](https://github.com/MantasSkara/CA_Python/tree/master/42-HTML) \
 [CSS Teorija](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/02.%20CSS%20Pagrindai.pptx?d=w143c404afcbc47a19bd943f32ee76da4&csf=1&web=1&e=2wU7EI) \
 [CSS Užduotys](https://github.com/MantasSkara/CA_Python/tree/master/43-CSS) \
