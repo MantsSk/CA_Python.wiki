@@ -35,9 +35,6 @@
 [Pandas - Teorija ir Užduotys](https://github.com/robotautas/kursas/tree/master/Pandas) \
 [Matplotlib - Teorija ir Užduotys](https://github.com/MantasSkara/CA_Python/blob/master/DataVisualisation/Matplotlib) \
 [Seaborn - Teorija ir Užduotys](https://github.com/MantasSkara/CA_Python/blob/master/DataVisualisation/Seaborn) \
-[Mašininis mokymas - intro](https://github.com/MantasSkara/CA_Python/blob/master/DataVisualisation/Seaborn) \
-[Mašininis mokymas - užduotys](https://github.com/MantasSkara/CA_Python/blob/master/DataVisualisation/Seaborn) 
-
 
 **Front-End (HTML,CSS,JS)**
 
