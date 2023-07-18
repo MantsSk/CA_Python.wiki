@@ -127,3 +127,5 @@
 [Linux Užduotys](https://github.com/krother/bash_tutorial) \
 [Linux Užduotys2](https://github.com/MantasSkara/CA_Python/blob/master/81-Linux/Uzduotys.md) 
 
+**Machine Learning**
+[TO-DO]
