@@ -91,6 +91,7 @@
 [Flask 2 dalis](https://github.com/MantasSka/CA_Python/wiki/2.-Flask-2-dalis) \
 [Flask 3 dalis](https://github.com/MantasSka/CA_Python/wiki/3.-Flask-3-dalis) \
 [Flask 4 dalis - Migracijos](https://github.com/MantsSk/CA_Python/wiki/Flask-4-dalis-%E2%80%90-Migracijos)  \
+[Relationships pavyzdžiai SQL](https://github.com/MantsSk/CA_Python/wiki/Loginiai-ry%C5%A1iai-Intro-%E2%80%90-One-to-Many,-One-to-One,-Many-to-Many)
 [Flask many2one](https://github.com/MantasSka/CA_Python/wiki/4.-Flask-DB-ry%C5%A1iai-%E2%80%93-Many-to-one) \
 [Flask one2many, many2many](https://github.com/MantasSka/CA_Python/wiki/5.-Flask-DB-ry%C5%A1iai-%E2%80%93-One-to-many,-Many-to-many) \
 [Flask relationships - tasks](https://github.com/MantasSkara/CA_Python/tree/master/65-Flask-Relationships) \
