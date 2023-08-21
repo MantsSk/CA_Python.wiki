@@ -100,8 +100,6 @@
 [Flask: slaptažodžio keitimas, error puslapiai](https://github.com/MantsSk/CA_Python/wiki/9.-Flask---Slapta%C5%BEod%C5%BEio-keitimas) \
 [Flask REST API](https://github.com/DonatasNoreika/Python-pamokos/wiki/REST-API-k%C5%ABrimas) \
 [Projekto sutvarkymas, naudojant paketus](https://github.com/DonatasNoreika/Python-pamokos/wiki/Projekto-sutvarkymas,-naudojant-paketus) \
-[Flask skirtingos struktūros](https://github.com/MantasSkara/CA_Python/tree/master/70-Flask-Struktura) \
-[Prekių užsakymo programa](https://github.com/DonatasNoreika/Python-pamokos/wiki/Preki%C5%B3-u%C5%BEsakymo-programa) 
 
 **Django**
 
@@ -116,15 +114,19 @@
 [Formos ir registracija](https://github.com/robotautas/kursas/blob/master/Django/MDs9/django9.md) \
 [Profilis](https://github.com/robotautas/kursas/wiki/Django:-Vartotojo-profilio-puslapis) \
 [Create,Update,Delete view klasės](https://github.com/robotautas/kursas/wiki/Django:-Create,-Update,-Delete-rodini%C5%B3-klas%C4%97s) \
-[Django vertimai](https://github.com/MantasSkara/CA_Python/wiki/Django:-vertimai) \
 [Django Rest API - 1](https://github.com/MantasSkara/CA_Python/wiki/Django---RestAPI---1-dalis----POST-GET) \
 [Django Rest API - 2](https://github.com/MantasSkara/CA_Python/wiki/Django-RestAPI-2-dalis-PUT-DELETE-ir-Ry%C5%A1iai) 
+[Django vertimai - PAPILDOMAI](https://github.com/MantasSkara/CA_Python/wiki/Django:-vertimai) \
 
-**Linux**
 
+**Flask ir Django epilogas** 
+[Flask skirtingos struktūros (Blueprints panašu į Django)](https://github.com/MantasSkara/CA_Python/tree/master/70-Flask-Struktura) \
 [Linux1](https://github.com/robotautas/kursas/blob/master/linux_terminalas/linux1.md) \
 [Linux Užduotys](https://github.com/krother/bash_tutorial) \
-[Linux Užduotys2](https://github.com/MantasSkara/CA_Python/blob/master/81-Linux/Uzduotys.md) 
+[Linux Užduotys2](https://github.com/MantasSkara/CA_Python/blob/master/81-Linux/Uzduotys.md) \
+[Flask deplyoment į Linux - Bus pridėta] \
+[Django deployment į Linux - Bus pridėta] \
+
 
 **Machine Learning**
-[TO-DO]
+[Bus pridėta]
