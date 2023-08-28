@@ -40,6 +40,8 @@ Sukurtą programą reikės pristatyti paskutinėje šio kurso paskaitoje. Joje d
 
 **UI/UX dizainas** (naudojimo patogumas, aiškumas). Svetainės dizainas (išvaizda) nevertinamas, nes tai nėra šio kurso akcentas. Tačiau vertinamas programos naudojimo patogumas ir aiškumas. Vartotojas turi nesunkiai suprasti, kaip dirbti programa.
 
+### Vertinimo mažinimas
+
 Į kiekvieną vertinimą ateiname su noru studentui rašyti 10. Pažymys gali būti mažinamas tokiu atveju jeigu:
 - Programoje yra neveikiančių dalykų. Jei neveikia, reikia paaiškinti kodėl.
 - Nesugebama paaiškinti esamo kodo
