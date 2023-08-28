@@ -22,6 +22,12 @@ Geriau jau sukurti paprastesnę, galbūt neišbaigtą programą, bet suprasti ka
 
 Sukurtą programą reikės pristatyti paskutinėje šio kurso paskaitoje. Joje dalyvaus visi kurso studentai, galbūt kažkas iš CodeAcademy administracijos, vertins kurso dėstytojaI. Pristatymas vyksta prisijungus savo kompiuterį ir pasidalinant ekrano vaizdu. Nereikia ilgo pristatymo (paprastai jis užtrunka iki 5/7 minučių). Pristatymo metu dėstytojas, dalyvaujantys CodeAcademy darbuotojai, kolegos studentai gali klausti klausimų apie programą.
 
+### Klausimai, kuriuos reikėtų atsakyti pristatant programą:
+
+* Kodėl pasirinkote kurti būtent šią programą?
+* Kuo naudinga ši programa? 
+* Įdomiausio/sudėtingiausio kodo demonstracija
+
 ### Vertinimo kriterijai:
 
 **Aktualumas:**. Idealiu atveju, programa turi būti kažkuo naudinga sau ir/arba kitiems žmonėms. 
@@ -40,7 +46,7 @@ Sukurtą programą reikės pristatyti paskutinėje šio kurso paskaitoje. Joje d
 
 **UI/UX dizainas** (naudojimo patogumas, aiškumas). Svetainės dizainas (išvaizda) nevertinamas, nes tai nėra šio kurso akcentas. Tačiau vertinamas programos naudojimo patogumas ir aiškumas. Vartotojas turi nesunkiai suprasti, kaip dirbti programa.
 
-### Vertinimo mažinimas
+### Vertinimas
 
 Į kiekvieną vertinimą ateiname su noru studentui rašyti 10. Pažymys gali būti mažinamas tokiu atveju jeigu:
 - Programoje yra neveikiančių dalykų. Jei neveikia, reikia paaiškinti kodėl.
