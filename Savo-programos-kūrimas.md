@@ -6,7 +6,7 @@
 * Programą (svetainę) su Django karkasu.
 * REST API programą (pvz. su klientu) su bet kuriuo iš anksčiau aprašytų karkasų.
 * Žaidimą (pvz. su PyGame, Kivy)
-* Duomenų ištraukimo ir/ar apdorojimo, analizės programą (panaudojant Numpy, Pandas, API, Web Scraping, Machine Learning, Matplotlib, Seaborn). Dar geriau, jei tie duomenys bus atvaizduojami svetainėje (pvz. panaudojant vieną iš išmoktų karkasų ar HTML/CSS/JS)
+* Duomenų ištraukimo ir/ar apdorojimo, analizės programą (panaudojant kažką iš Numpy, Pandas, API, Web Scraping, Machine Learning, Matplotlib, Seaborn). Dar geriau, jei tie duomenys bus atvaizduojami svetainėje (pvz. panaudojant vieną iš išmoktų karkasų ar HTML/CSS/JS)
 
 Programoje rekomenduojama naudoti šiame kurse išmoktą medžiagą (bent dalis). Bet gali būti panaudota ir tai, ko nesimokėme. Svarbu, kad būtų Python. 
 
@@ -50,3 +50,12 @@ Sukurtą programą reikės pristatyti paskutinėje šio kurso paskaitoje. Joje d
 
 Ir svarbiausia. Programa neturėtų būti kurso metu darytų dalykų kopija. Beabejo tai nereiškia, kad negalite išmoktais dalykais remtis. Tai net rekomenduotina. Svarbiausia, kad tai nebūtų visiška kopija. 
 
+# Pavyzdžiai (bus papildoma iki 09.18):
+
+### Django
+
+### Flask
+
+### Duomenų analizė 
+
+### Pygame
