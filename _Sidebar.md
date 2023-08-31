@@ -16,7 +16,7 @@
 [Duomenų bazės ORM (SQLAlchemy)](https://github.com/DonatasNoreika/python1lygis/wiki/Duomen%C5%B3-baz%C4%97s-2) \
 [Flask](https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/EfgzpTuPekJMngjjVNdjok0BIK6_PrJuns5XX5J1F5WwLw?e=LZedc7) \
 [GIT](https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/EUcl8I2EjExMgmQtUMsarJsBWiO9qCXBSodY2r3Cbhyx1g?e=OFwTte) \
-[Logginimas](https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/EY8VzHAggk1Cp3jKby5Lc7wBeREY_frkXIp0OVR-eq7Tww?e=M8NMgU) \
+[Logginimas](https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/EY8VzHAggk1Cp3jKby5Lc7wBeREY_frkXIp0OVR-eq7Tww?e=M8NMgU) 
 
 **Python level 2 medžiaga**
 
