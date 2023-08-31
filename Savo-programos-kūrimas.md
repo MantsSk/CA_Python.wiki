@@ -56,9 +56,10 @@ Sukurtą programą reikės pristatyti paskutinėje šio kurso paskaitoje. Joje d
 
 Ir svarbiausia. Programa neturėtų būti kurso metu darytų dalykų kopija. Beabejo tai nereiškia, kad negalite išmoktais dalykais remtis. Tai net rekomenduotina. Svarbiausia, kad tai nebūtų visiška kopija. 
 
-# Pavyzdžiai (bus papildoma iki 09.18):
+# Geri Pavyzdžiai (bus papildoma iki 09.18):
 
 ### Django
+[https://github.com/lukmalone/Python_project](https://github.com/lukmalone/Python_project)
 
 ### Flask
 
