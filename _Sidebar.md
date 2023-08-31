@@ -56,9 +56,9 @@
 [JS Masyvao](https://codeacademylt.sharepoint.com/:p:/s/PTU5gr/EeD40w4c9W9MloBf2aWHgLgB97HliUuo-ls1b9hLWPsUjg?e=KOG9IH) \
 [JS Ciklai, masyvai užduotys](https://github.com/MantasSkara/CA_Python/tree/master/52-JS/Loops) \
 [JS Funkcijos](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/4th%20Lesson.pptx?d=w650e9dcd2949439f937244cbd9725cac&csf=1&web=1&e=OaLmJN) \
-[JS Funkcijos užduotys](https://github.com/MantasSkara/CA_Python/tree/master/53-JS-funkcijos-eventai)
+[JS Funkcijos užduotys](https://github.com/MantasSkara/CA_Python/tree/master/53-JS-funkcijos-eventai) \
 [DOM Pagrindai](https://codeacademylt.sharepoint.com/:p:/s/PTU5gr/EQj85La45bFAtIzqaf7Uw8QBRHhN5CTr0fEwN6ghaPmu3w?e=X7c8g8) \
-[DOM Pagrindų užduotys](https://github.com/MantasSkara/CA_Python/tree/master/54-JSDOM) \
+[DOM Pagrindų užduotys](https://github.com/MantasSkara/CA_Python/tree/master/54-JSDOM) 
 
 **DB - SQL - SQLite - Python**
 
