@@ -36,7 +36,7 @@
 **Front-End (HTML,CSS,JS)**
 
 [HTML Teorija](https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/ESiRpg01IA9Ku0OE384-vrkBxNBql2sjtkH0-NLnFTuiEg?e=l5Q5wh&isSPOFile=1) \
-[HTML Užduotys(https://github.com/MantasSkara/CA_Python/tree/master/42-HTML) \
+[HTML Užduotys](https://github.com/MantasSkara/CA_Python/tree/master/42-HTML) \
 [CSS Teorija](https://codeacademylt.sharepoint.com/:p:/s/PTU5gr/Eb94YMWX8yVCv2inaD0_HQQBW-V9nyekxRvw-Amm4HdRyg?e=urqmRZ) \
 [CSS Užduotys](https://github.com/MantasSkara/CA_Python/tree/master/43-CSS) \
 [CSS niuansai](https://codeacademylt-my.sharepoint.com/:p:/g/personal/mantas_skara_codeacademylt_onmicrosoft_com/ETXl2SJqT1ZJoHFeILwYbwEB1C1J30H8g_iYSgDN0Oiq7w?e=HvgT0I) \
