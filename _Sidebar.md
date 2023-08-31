@@ -30,8 +30,8 @@
 [Email](https://github.com/robotautas/kursas/wiki/Email) \
 [NumPy](https://github.com/robotautas/kursas/blob/master/NumPy) \
 [Pandas - Teorija ir Užduotys](https://github.com/robotautas/kursas/tree/master/Pandas) \
-[Matplotlib - Teorija ir Užduotys](https://github.com/MantasSkara/CA_Python/blob/master/DataVisualisation/Matplotlib) \
-[Seaborn - Teorija ir Užduotys](https://github.com/MantasSkara/CA_Python/blob/master/DataVisualisation/Seaborn) \
+[Matplotlib - Teorija ir Užduotys](https://github.com/MantasSkara/CA_Python/blob/master/DataVisualisation-32/Matplotlib) \
+[Seaborn - Teorija ir Užduotys](https://github.com/MantasSkara/CA_Python/blob/master/DataVisualisation-32/Seaborn) \
 
 **Front-End (HTML,CSS,JS)**
 
