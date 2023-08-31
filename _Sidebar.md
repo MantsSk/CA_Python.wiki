@@ -31,35 +31,34 @@
 [NumPy](https://github.com/robotautas/kursas/blob/master/NumPy) \
 [Pandas - Teorija ir Užduotys](https://github.com/robotautas/kursas/tree/master/Pandas) \
 [Matplotlib - Teorija ir Užduotys](https://github.com/MantasSkara/CA_Python/blob/master/32-DataVisualisation/Matplotlib) \
-[Seaborn - Teorija ir Užduotys](https://github.com/MantasSkara/CA_Python/blob/master/32-DataVisualisation/Seaborn) \
+[Seaborn - Teorija ir Užduotys](https://github.com/MantasSkara/CA_Python/blob/master/32-DataVisualisation/Seaborn) 
 
 **Front-End (HTML,CSS,JS)**
 
-[HTML I Teorija ir Užduotys](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/_layouts/15/Doc.aspx?action=edit&sourcedoc=%7B0da69128-2035-4a0f-bb43-84dfce3ebeb9%7D&wdOrigin=TEAMS-ELECTRON.teams.chiclet&wdExp=TEAMS-CONTROL&web=1) \
-[HTML I Atsakymai](https://github.com/MantasSkara/CA_Python/tree/master/42-HTML) \
-[CSS Teorija](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/02.%20CSS%20Pagrindai.pptx?d=w143c404afcbc47a19bd943f32ee76da4&csf=1&web=1&e=2wU7EI) \
+[HTML Teorija](https://codeacademylt.sharepoint.com/:p:/s/PythonCAPT3/ESiRpg01IA9Ku0OE384-vrkBxNBql2sjtkH0-NLnFTuiEg?e=l5Q5wh&isSPOFile=1) \
+[HTML Užduotys(https://github.com/MantasSkara/CA_Python/tree/master/42-HTML) \
+[CSS Teorija](https://codeacademylt.sharepoint.com/:p:/s/PTU5gr/Eb94YMWX8yVCv2inaD0_HQQBW-V9nyekxRvw-Amm4HdRyg?e=urqmRZ) \
 [CSS Užduotys](https://github.com/MantasSkara/CA_Python/tree/master/43-CSS) \
-[CSS niuansai](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/04.%20CSS%20niuansai.pptx?d=wf581f6839fe6420dbce3558a3f83da64&csf=1&web=1&e=awldgM) \
+[CSS niuansai](https://codeacademylt-my.sharepoint.com/:p:/g/personal/mantas_skara_codeacademylt_onmicrosoft_com/ETXl2SJqT1ZJoHFeILwYbwEB1C1J30H8g_iYSgDN0Oiq7w?e=HvgT0I) \
 [CSS niuansai - Užduotys](https://github.com/MantasSkara/CA_Python/tree/master/45-CSS-Specificity) \
-[CSS - Box Model](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/05.%20Box%20Model.pptx?d=w8e365350cd03427c8d1c65eafb54a6ea&csf=1&web=1&e=XsinbN) \
+[CSS - Box Model](https://codeacademylt-my.sharepoint.com/:p:/g/personal/mantas_skara_codeacademylt_onmicrosoft_com/EVUbDmw1lZBJmMfkWIfIO0gBDrT_P59ibfn4qyOgTAD_mA?e=RbULUl) \
 [CSS - Box Model - Užduotys](https://github.com/MantasSkara/CA_Python/tree/master/46-CSS-BoxModel) \
-[HTML Lentelės](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/07.%20HTML%20Lentele%CC%87s.pptx?d=w8d4be87b2598497bbcf122a22dc1c0f1&csf=1&web=1&e=yYx43Q) \
+[HTML Lentelės](https://codeacademylt.sharepoint.com/:p:/s/PTU5gr/EeYkRCC62kNKuovkQv6S580BHAGTPNJGkWcgncvrUO0yjg?e=lBtYmD) \
 [HTML Lentelės - Užduotys](https://github.com/MantasSkara/CA_Python/tree/master/47-Table) \
 [CSS pseudo klasės ir pseudo elementai](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/08.%20CSS%20pseudo%20klas%C4%97s%20ir%20pseudo%20elementai.pptx?d=w090ee41afe7f4c7cadce5885314d3452&csf=1&web=1&e=V7jLSv) \
 [HTML Formos](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/09.%20HTML%20Formos.pptx?d=w2a8880822cd44147a619b04dd24717c2&csf=1&web=1&e=iMwucK) \
-[CSS user-action pseudo klasės](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/10.%20CSS%20user-action%20pseudo%20klas%C4%97s.pptx?d=w353af36f5d8f4e989f9f936a96f360f3&csf=1&web=1&e=FJxnu6) \
-[Flexbox ir Responsive-Design](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/11.%20Flexbox-Responsive.pptx?d=w5b53a7bc8c7342858bccca02b273d4fd&csf=1&web=1&e=dSHZ0f) \
+[CSS user-action pseudo klasės](https://codeacademylt.sharepoint.com/:p:/s/PTU5gr/EREmTCH0YmJFoZRyPHswkL8BYgl3eTWUofd0zqIHd_DP2A?e=V807mn) \
+[Flexbox ir Responsive-Design](https://codeacademylt.sharepoint.com/:p:/s/PTU5gr/ETbU16WBF4RBrNmZZoMn3eYBCU0Odef-yE4GkfrC485OCw?e=MwgWf7) \
 [Flexbox ir Responsive-Design atsakymai](https://github.com/MantasSkara/CA_Python/tree/master/50-Flexbox-Responsive) \
-[JS Kintamieji, sąlygos](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/JS%20kintamieji,%20operatoriai,%20sa%CC%A8lygos.pptx?d=w986ff60b1c5a47489865108e3fa6e9e1&csf=1&web=1&e=p9jtHk) \
+[JS Kintamieji, sąlygos](https://codeacademylt.sharepoint.com/:p:/s/PTU5gr/EfqDGXeOGtZKnGoMjsLijWUBd41AEC2aNNSEuG1lsL8X5w?e=CBB8Ei) \
 [JS Kintamieji, sąlygos užduotys](https://github.com/MantasSkara/CA_Python/tree/master/51-JSIntro) \
-[JS Ciklai, masyvai](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/02-JS-Ciklai,%20Masyvai.pptx?d=w89ad9eb46f8a4ce4a2d15614155d27e6&csf=1&web=1&e=l5jiOa) \
+[JS Ciklai](https://codeacademylt.sharepoint.com/:p:/s/PTU5gr/EfblcGNRFkBGvt3WiPz-ajEBrOvQ4UhHoi-W1MQ0534Zvg?e=xcCqPD) \
+[JS Masyvao](https://codeacademylt.sharepoint.com/:p:/s/PTU5gr/EeD40w4c9W9MloBf2aWHgLgB97HliUuo-ls1b9hLWPsUjg?e=KOG9IH) \
 [JS Ciklai, masyvai užduotys](https://github.com/MantasSkara/CA_Python/tree/master/52-JS/Loops) \
 [JS Funkcijos](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/4th%20Lesson.pptx?d=w650e9dcd2949439f937244cbd9725cac&csf=1&web=1&e=OaLmJN) \
 [JS Funkcijos užduotys](https://github.com/MantasSkara/CA_Python/tree/master/53-JS-funkcijos-eventai)
-[DOM Pagrindai](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/05%20-%20DOM-Atnaujinta.pptx?d=wd505b4974d2443b48a8c38f43665611b&csf=1&web=1&e=6W17mj) \
+[DOM Pagrindai](https://codeacademylt.sharepoint.com/:p:/s/PTU5gr/EQj85La45bFAtIzqaf7Uw8QBRHhN5CTr0fEwN6ghaPmu3w?e=X7c8g8) \
 [DOM Pagrindų užduotys](https://github.com/MantasSkara/CA_Python/tree/master/54-JSDOM) \
-[DOM ir Formų teorija - CAPT3](https://codeacademylt.sharepoint.com/:p:/r/sites/PythonCAPT3/Shared%20Documents/Nuorodos/06%20-%20JS%20Formos.pptx?d=wc120c54d300e42fdb0614421a3d5ad0e&csf=1&web=1&e=ardEuo) \
-[DOM ir Formų užduotys - CAPT3](https://github.com/MantasSkara/CA_Python/tree/master/55-56-JSDOMFormos) 
 
 **DB - SQL - SQLite - Python**
 
