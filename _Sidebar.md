@@ -123,7 +123,9 @@
 [Django deployment į Linux - Bus pridėta]() 
 
 **Machine Learning**
+
 [Bus pridėta]
 
 **Kursinis**
+
 [Kursinio info](https://github.com/MantsSk/CA_Python/wiki/Savo-programos-k%C5%ABrimas)
