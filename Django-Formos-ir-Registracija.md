@@ -41,7 +41,8 @@ Pradėkime nuo šablono register.html sukūrimo:
         <p>Already have an account? <a href="{% url 'login' %}"><strong>Log in.</strong></a></p>
     </div>
 
-{% endblock %}`
+{% endblock %}
+```
 
 ```
 from django.shortcuts import redirect
