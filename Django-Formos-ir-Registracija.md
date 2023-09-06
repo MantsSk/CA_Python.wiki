@@ -4,7 +4,8 @@ Sukurkime naujo vartotojo registracijos formą.
 
 Pradėkime nuo šablono register.html sukūrimo:
 
-`{% extends "base.html" %}
+```
+{% extends "base.html" %}
 
 {% block content %}
 
