@@ -122,3 +122,120 @@ Turėsime tokį rezultatą:
 ![image](https://github.com/MantsSk/CA_Python/assets/22573801/066705ac-aa28-47ba-8da7-2fb2ac2c355f)
 
 Taip pat neveikia slaptažodžio sudėtingumo tikrinimas, savo projekte pamėginkite tikrinti slaptažodį pagal regex šabloną. Taipogi galima sėkmingos registracijos atveju nukreipti vartotoją į prisijungimo puslapį su sėkmės žinute, kad registracija pavyko ir kviečiame prisijungti.
+
+### Dedame atsiliepimus prie knygos
+
+Pabandykime padaryti taip, kad užsiregistravęs skaitytojas galėtų palikti atiliepimą apie knygą. Pirmiausiai sukurkime atsiliepimų modelį:
+
+```
+class BookReview(models.Model):
+    book = models.ForeignKey('Book', on_delete=models.SET_NULL, null=True, blank=True)
+    reviewer = models.ForeignKey(User, on_delete=models.SET_NULL, null=True, blank=True)
+    date_created = models.DateTimeField(auto_now_add=True)
+    content = models.TextField('Atsiliepimas', max_length=2000)
+    
+    class Meta:
+        verbose_name = "Atsiliepimas"
+        verbose_name_plural = 'Atsiliepimai'
+        ordering = ['-date_created']
+```
+
+Dėmesio! Užtikrinkite, kad prie ryšinių laukų (book ir reviewer) būtų parametrai null=True ir blank=True. Kitaip formos negalės validuoti prieš priskiriant book ir reviewer.
+
+pridėkime į administratoriaus svetainę:
+
+```
+class BookReviewAdmin(admin.ModelAdmin):
+    list_display = ('book', 'date_created', 'reviewer', 'content')
+
+admin.site.register(BookReview, BookReviewAdmin)
+```
+
+padarykime atsiliepimus matomus šablone book_detail.html po knygos aprašymu:
+
+```
+</br>
+  <h4>Atsiliepimai:</h4>
+  {% if book.bookreview_set.all %}
+    {% for review in book.bookreview_set.all %}
+      <hr>
+      <strong>{{ review.reviewer }}</strong>, <em>{{ review.date_created}}</em>
+      <p>{{ review.content }}</p>
+    {% endfor %}
+  {% else %}
+    <p>Knyga neturi atsiliepimų</p>
+  {% endif %}
+```
+
+susimuliuokime atsiliepimą per administratoriaus svetainę:
+
+![image](https://github.com/MantsSk/CA_Python/assets/22573801/cbd44a72-fcc5-40f8-992c-5810abedfa04)
+
+dabar sukursime paprastą formą atsiliepimui. Naudosimės django integruotu būdu formoms kurti. Pirmiausia susikurkime naują failą forms.py:
+
+```
+from .models import BookReview
+from django import forms
+
+class BookReviewForm(forms.ModelForm):
+    class Meta:
+        model = BookReview
+        fields = ('content', 'book', 'reviewer',)
+        widgets = {'book': forms.HiddenInput(), 'reviewer': forms.HiddenInput()}
+```
+
+Kadangi komentuoti galės tik prisijungęs vartotojas, o knyga visuomet bus ta, po kuria komentuojamama, book ir reviewer laukus paslėpėme.
+
+Dabar perrašykime BookDetailView view'są taip:
+
+```
+from django.shortcuts import render, reverse, get_object_or_404, reverse
+from .forms import BookReviewForm
+
+# Importuojame FormMixin, kurį naudosime BookDetailView klasėje
+from django.views.generic.edit import FormMixin
+
+class BookDetailView(FormMixin, generic.DetailView):
+    model = Book
+    template_name = 'book_detail.html'
+    form_class = BookReviewForm
+
+    # nurodome, kur atsidursime komentaro sėkmės atveju.
+    def get_success_url(self):
+        return reverse('book-detail', kwargs={'pk': self.object.id})
+
+    # standartinis post metodo perrašymas, naudojant FormMixin, galite kopijuoti tiesiai į savo projektą.
+    def post(self, request, *args, **kwargs):
+        self.object = self.get_object()
+        form = self.get_form()
+        if form.is_valid():
+            return self.form_valid(form)
+        else:
+            return self.form_invalid(form)
+
+    # štai čia nurodome, kad knyga bus būtent ta, po kuria komentuojame, o vartotojas bus tas, kuris yra prisijungęs.
+    def form_valid(self, form):
+        form.instance.book = self.object
+        form.instance.reviewer = self.request.user
+        form.save()
+        return super(BookDetailView, self).form_valid(form)
+```
+
+čia iš karto susiduriame su situacija, kai CBV (class based views) parodo mažiau gražią savo pusę - view'sas tapo griozdiškas ir sunkiai suprantamas. Mes override'iname keletą funkcijų, ir turime žinoti, kaip ir kokias iš jų perrašyti. Na ir paskutiniai pakeitimai bus book_detail.html šablone:
+
+```
+  {% if user.is_authenticated %}
+  <div class="fieldWrapper">
+    <hr><br/>
+    <h4>Palikite atsiliepimą:</h4>
+    <form action="" method="post">
+      {% csrf_token %}
+      {{ form.content }}</br>
+      <input type="submit" value="Išsaugoti">
+    </form>
+  </div>
+  {% endif %}
+```
+rezultatas:
+
+![image](https://github.com/MantsSk/CA_Python/assets/22573801/7e8c9ac5-a115-46d2-8715-db0a39664041)
