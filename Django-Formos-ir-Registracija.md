@@ -117,5 +117,8 @@ Nors su formomis dar nebaigėme, dabar geras metas panagrinėti django pranešim
     {% endfor %}
 {% endif %}
 ```
+Turėsime tokį rezultatą:
+
 ![image](https://github.com/MantsSk/CA_Python/assets/22573801/066705ac-aa28-47ba-8da7-2fb2ac2c355f)
 
+Taip pat neveikia slaptažodžio sudėtingumo tikrinimas, savo projekte pamėginkite tikrinti slaptažodį pagal regex šabloną. Taipogi galima sėkmingos registracijos atveju nukreipti vartotoją į prisijungimo puslapį su sėkmės žinute, kad registracija pavyko ir kviečiame prisijungti.
