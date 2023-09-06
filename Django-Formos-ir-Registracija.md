@@ -1,0 +1,121 @@
+### Registracija 
+
+Sukurkime naujo vartotojo registracijos formą.
+
+Pradėkime nuo šablono register.html sukūrimo:
+
+`{% extends "base.html" %}
+
+{% block content %}
+
+    <div class="container register">
+        <h3>Register</h3><br/>
+        <form method="post">
+            {% csrf_token %}
+            <div class="form-group">
+                <label for="username">Nickname</label>
+                <input name="username" type="text" class="form-control" id="username" aria-describedby="usernameHelp">
+                <small id="usernameHelp" class="form-text text-muted">Up to 150 characters.</small>
+            </div>
+            <div class="form-group">
+                <label for="exampleInputEmail1">Email</label>
+                <input name="email" type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+                <small id="emailHelp" class="form-text text-muted">
+                    Email will be used only for sending you your password
+                </small>
+            </div>
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input name="password" type="password" class="form-control" id="password" aria-describedby="pwdHelp">
+                <small id="pwdHelp" class="form-text text-muted">
+                    Minimum 8 characters. At least 1 letter and 1 number
+                </small>
+            </div>
+            <div class="form-group">
+                <label for="password2">Repeat password</label>
+                <input name="password2" type="password" class="form-control" id="password2" aria-describedby="pwd2Help">
+            </div>
+            <button type="submit" class="btn btn-primary register-button">Register</button>
+        </form>
+        <p>Already have an account? <a href="{% url 'login' %}"><strong>Log in.</strong></a></p>
+    </div>
+
+{% endblock %}`
+
+```
+from django.shortcuts import redirect
+from django.contrib.auth.forms import User
+from django.views.decorators.csrf import csrf_protect
+from django.contrib import messages
+```
+
+Ir dabar pačią registracijos funkciją:
+
+```
+@csrf_protect
+def register(request):
+    if request.method == "POST":
+        # pasiimame reikšmes iš registracijos formos
+        username = request.POST['username']
+        email = request.POST['email']
+        password = request.POST['password']
+        password2 = request.POST['password2']
+        # tikriname, ar sutampa slaptažodžiai
+        if password == password2:
+            # tikriname, ar neužimtas username
+            if User.objects.filter(username=username).exists():
+                messages.error(request, f'Vartotojo vardas {username} užimtas!')
+                return redirect('register')
+            else:
+                # tikriname, ar nėra tokio pat email
+                if User.objects.filter(email=email).exists():
+                    messages.error(request, f'Vartotojas su el. paštu {email} jau užregistruotas!')
+                    return redirect('register')
+                else:
+                    # jeigu viskas tvarkoje, sukuriame naują vartotoją
+                    User.objects.create_user(username=username, email=email, password=password)
+                    messages.info(request, f'Vartotojas {username} užregistruotas!')
+                    return redirect('login')
+        else:
+            messages.error(request, 'Slaptažodžiai nesutampa!')
+            return redirect('register')
+    return render(request, 'register.html')
+```
+
+Šiek tiek paaiškinimų rasite kodo komentaruose.
+
+Užregistruokime endpoint'ą urls.py:
+
+```
+path('register/', views.register, name='register')
+```
+
+Taip pat, base.html, reikės nuorodos į registracijos formą. Iš karto po navigacijos meniu punkto "prisijungti" įterpkime:
+
+```
+{% if not user.is_authenticated %}
+    <li class="nav-item"><a class="nav-link" href="{% url 'register'%}">Registruotis</a></li>
+{% endif %}
+```
+
+Jeigu viskas pasisekė, turėsime štai tokią formą:
+
+![image](https://github.com/MantsSk/CA_Python/assets/22573801/af874910-1912-4244-961a-b0b75160ae64)
+
+Pagrindinės (ne visos!) registracijos funkcijos veikia:
+
+![image](https://github.com/MantsSk/CA_Python/assets/22573801/33533e0b-c7b1-442b-8a4d-131c3a7b4dcd)
+
+Nors su formomis dar nebaigėme, dabar geras metas panagrinėti django pranešimų sistemą. Jeigu pamenate, views.py jau importavome messages ir į registracijos view'są įterpėme šiek tiek logikos su pranešimais. Bet jie neveikia - todėl, kad jų nenurodėme šablone. Pamėginkime sutvarkyti base.html:
+
+```
+{% if messages %}
+    {% for message in messages %}
+        <div class="alert alert-{% if message.tags == 'error' %}danger{% elif message.tags == 'info' %}success{% endif %}" role="alert">
+                {{ message }}
+        </div>
+    {% endfor %}
+{% endif %}
+```
+![image](https://github.com/MantsSk/CA_Python/assets/22573801/066705ac-aa28-47ba-8da7-2fb2ac2c355f)
+
