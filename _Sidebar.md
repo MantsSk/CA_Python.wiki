@@ -109,7 +109,7 @@
 [Vartotojai - autorizuotas turinys](https://github.com/robotautas/kursas/blob/master/Django/MDs8/django8.md) \
 [Formos ir registracija](https://github.com/robotautas/kursas/blob/master/Django/MDs9/django9.md) \
 [Profilis](https://github.com/robotautas/kursas/wiki/Django:-Vartotojo-profilio-puslapis) \
-[Create,Update,Delete view klasės](https://github.com/robotautas/kursas/wiki/Django:-Create,-Update,-Delete-rodini%C5%B3-klas%C4%97s) \
+[Create,Update,Delete view klasės](https://github.com/MantsSk/CA_Python/wiki/12.-Django:-class-based-views'ai---ListView,-DetailView,-CreateView,-DeleteView) \
 [Django Rest API - 1](https://github.com/MantasSkara/CA_Python/wiki/Django---RestAPI---1-dalis----POST-GET) \
 [Django Rest API - 2](https://github.com/MantasSkara/CA_Python/wiki/Django-RestAPI-2-dalis-PUT-DELETE-ir-Ry%C5%A1iai) 
 
