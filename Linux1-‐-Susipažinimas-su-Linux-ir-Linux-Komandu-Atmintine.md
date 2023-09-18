@@ -36,14 +36,6 @@ failų ir katalogų struktūra linukse yra tokio pobūdžio:
 */katalogas/subkatalogas/failas.txt*
 
 reikštų, kad failas *failas.txt* yra subkataloge, kuris yra kataloge. Pvz. /usr/bin/python3 yra paleidžiamasis pythono failas, esantis bin kataloge, kuris yra usr kataloge, kuris jau yra hierarchijos viršuje, ir aukščiau katalogų nėra ir negali būti, t.y. */usr/bin/python3* yra pilnas kelias (path). 
-Kai kūrėme vartotoją *vartotojas*, minėjome, kad kataloge *home* jam bus sukurtas atskiras katalogas. Tad užeikime į jį ir prisijunkime kaip vartotojas:
-
-```bash
-root@j4sq:~# cd /home/vartotojas
-root@j4sq:/home/vartotojas# su vartotojas
-$ bash
-vartotojas@j4sq:~$ 
-```
 
 su komada cd galime naviguoti per katalogus, t.y. po cd nurodome kelią iki katalogo, kuriame norime atsidurti, šiuo atveju /home/vartotojas/. 
 
