@@ -113,15 +113,14 @@
 [Django Rest API - 1](https://github.com/MantasSkara/CA_Python/wiki/Django---RestAPI---1-dalis----POST-GET) \
 [Django Rest API - 2](https://github.com/MantasSkara/CA_Python/wiki/Django-RestAPI-2-dalis-PUT-DELETE-ir-Ry%C5%A1iai) 
 
-**Flask ir Django epilogas** 
+**Linux** 
 [Linux1](https://github.com/robotautas/kursas/blob/master/linux_terminalas/linux1.md) \
 [Linux Užduotys](https://github.com/krother/bash_tutorial) \
 [Linux Užduotys2](https://github.com/MantasSkara/CA_Python/blob/master/81-Linux/Uzduotys.md) \
-[Flask deplyoment į Linux - Bus pridėta]() \
 [Django deployment į Linux - Bus pridėta]() 
 
 **Machine Learning**
-[Bus pridėta]
+[Machine Learning Intro](https://github.com/robotautas/kursas/blob/master/Machine%20Learning/linear_regression.ipynb)
 
 **Kursinis**
 
