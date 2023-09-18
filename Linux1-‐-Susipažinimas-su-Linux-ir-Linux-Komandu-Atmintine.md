@@ -14,35 +14,6 @@ Kol kas naudosim paprastą Ubuntu, kad susipažinti su Linux ir vėlesnis darbas
 
 ## Linux Ubuntu instaliacija
 
-Pasibandymui galime naudoti Parallels free trial, kuris leis mums įsirašyti Linux Ubuntu VM'a. Galite naudoti ir kitą variantą ar lokalų kompiuterį su Linux. Svarbu tiesiog turėti priėimą prie Linux. Galite naudoti ir kitą distribucija, mes renkamės Ubuntu dėl jo paprastumo. 
-
-Instaliacijos istrukcijos (ant Mac):
-1. Parsisiųskite [Parallels](https://www.parallels.com/eu/) ir instaliuokite
-2. Paleiskite Parallels ir pamatysite tokį langą:
-
-<img width="857" alt="image" src="https://github.com/MantsSk/CA_Python/assets/22573801/7071a507-9aef-4dd4-948b-0c20262c285b">
-
-3. Paspauskite Other Options
-4. Pamatysite tokį langą:
-
-<img width="865" alt="image" src="https://github.com/MantsSk/CA_Python/assets/22573801/7a3fc46b-8cad-4936-ac81-23164a94c2ab">
-
-5. Pasirinkite "Download Ubuntu Linux" ir spauskite "Continue"
-6. Kitame lange spauskite "Download"
-7. Įrašius matysite "parallels" userį, paspauskite ant jo ir susikurkite naują slaptažodį:
-
-<img width="528" alt="image" src="https://github.com/MantsSk/CA_Python/assets/22573801/f9880304-6fb2-46cb-bef7-8aaeab20e76b">
-<img width="612" alt="image" src="https://github.com/MantsSk/CA_Python/assets/22573801/61e84b3e-163b-406a-bd30-92eb558fe233">
-
-8. Dar suinstaliuokite Parallel Tools suvedę slaptažodį ir paspaude "ok"
-
-<img width="413" alt="image" src="https://github.com/MantsSk/CA_Python/assets/22573801/a9622b7d-afb3-440f-9434-74f7695f9417">
-
-9. Restartuokite VM'a, surašykite updeitus jei yra tokių rekomendacijų :)
-
-<img width="413" alt="image" src="https://github.com/MantsSk/CA_Python/assets/22573801/3372c7cf-3124-4ab8-9335-68988b2e0615">
-
-10. Galite naudotis Linux VM'u!
 
 ## Failų ir katalogų hierarchija, navigacija.
 
