@@ -114,8 +114,6 @@
 [Django Rest API - 2](https://github.com/MantasSkara/CA_Python/wiki/Django-RestAPI-2-dalis-PUT-DELETE-ir-Ry%C5%A1iai) 
 
 **Flask ir Django epilogas** 
-
-[Flask skirtingos struktūros (Blueprints panašu į Django)](https://github.com/MantasSkara/CA_Python/tree/master/70-Flask-Struktura) \
 [Linux1](https://github.com/robotautas/kursas/blob/master/linux_terminalas/linux1.md) \
 [Linux Užduotys](https://github.com/krother/bash_tutorial) \
 [Linux Užduotys2](https://github.com/MantasSkara/CA_Python/blob/master/81-Linux/Uzduotys.md) \
@@ -123,7 +121,6 @@
 [Django deployment į Linux - Bus pridėta]() 
 
 **Machine Learning**
-
 [Bus pridėta]
 
 **Kursinis**
