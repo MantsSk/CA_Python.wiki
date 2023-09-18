@@ -120,7 +120,7 @@
 [Django deployment į Linux - Bus pridėta]() 
 
 **Machine Learning**
-[Machine Learning Intro](https://github.com/robotautas/kursas/blob/master/Machine%20Learning/linear_regression.ipynb)
+[Machine Learning Intro](https://github.com/robotautas/kursas/blob/master/Machine%20Learning/linear_regression.ipynb) \
 
 **Kursinis**
 
