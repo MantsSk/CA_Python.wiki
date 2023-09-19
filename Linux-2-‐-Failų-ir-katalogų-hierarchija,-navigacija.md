@@ -1,6 +1,6 @@
 # Failų ir katalogų hierarchija, navigacija
 
-Komanda, norint pasitikrinti, kurioje failų sistemos vietoje esame yra jau anksčiau minėta *pwd*:
+Komanda, norint pasitikrinti, kurioje failų sistemos vietoje esame yra jau anksčiau minėta **pwd**:
 
 ```parallels@ubuntu-linux-22-04-02-desktop:~$ pwd
 /home/parallels
@@ -8,19 +8,19 @@ Komanda, norint pasitikrinti, kurioje failų sistemos vietoje esame yra jau anks
 
 failų ir katalogų struktūra linukse yra tokio pobūdžio:
 
-*/katalogas/subkatalogas/failas.txt*
+**/katalogas/subkatalogas/failas.txt**
 
 reikštų, kad failas *failas.txt* yra subkataloge, kuris yra kataloge. Pvz. /usr/bin/python3 yra paleidžiamasis pythono failas, esantis bin kataloge, kuris yra usr kataloge, kuris jau yra hierarchijos viršuje, ir aukščiau katalogų nėra ir negali būti, t.y. */usr/bin/python3* yra pilnas kelias (path). 
 
 
-Katalogo turinys peržiūrimas su komanda ls:
+Katalogo turinys peržiūrimas su komanda **ls**:
 
 ```parallels@ubuntu-linux-22-04-02-desktop:~$ ls
 Desktop    Downloads  Music     Public     Videos
 Documents  HELLO      Pictures  Templates
 ```
 
-su komada cd galime naviguoti per katalogus, t.y. po cd nurodome kelią iki katalogo, kuriame norime atsirasti pvz Desktop. 
+su komada **cd** galime naviguoti per katalogus, t.y. po cd nurodome kelią iki katalogo, kuriame norime atsirasti pvz Desktop. 
 
 ```
 parallels@ubuntu-linux-22-04-02-desktop:~$ cd Desktop
@@ -28,7 +28,7 @@ parallels@ubuntu-linux-22-04-02-desktop:~/Desktop$ ls
 'Parallels Shared Folders'
 ```
 
-Atgal į katalogą galime eiti su cd ..
+Atgal į katalogą galime eiti su **cd ..**
 
 ```
 parallels@ubuntu-linux-22-04-02-desktop:~$ cd Desktop
@@ -40,7 +40,7 @@ parallels@ubuntu-linux-22-04-02-desktop:~$ ls
 Desktop    Downloads  Music     Public     Videos
 Documents  HELLO      Pictures  Templates
 ```
-matome, kad turime kažkiek turinio. Norėdami išsamesnio vazdo, naudosime ls -l:
+matome, kad turime kažkiek turinio. Norėdami išsamesnio vazdo, naudosime **ls -l**:
 
 ```parallels@ubuntu-linux-22-04-02-desktop:~$ ls -l
 total 36
@@ -55,7 +55,7 @@ drwxr-xr-x 2 parallels parallels 4096 Sep 18 12:34 Templates
 drwxr-xr-x 2 parallels parallels 4096 Sep 18 12:34 Videos
 ```
 
-dar išsamesnį rezultatą duos ls -la:
+dar išsamesnį rezultatą duos **ls -la**:
 
 ```parallels@ubuntu-linux-22-04-02-desktop:~$ ls -la
 total 84
@@ -83,54 +83,38 @@ drwxr-xr-x  2 parallels parallels 4096 Sep 18 12:34 Templates
 drwxr-xr-x  2 parallels parallels 4096 Sep 18 12:34 Videos
 ```
 
-* Šiek tiek panagrinėkime ką matome. Pirmame stulpelyje yra leidimų eilutės (permission strings). Jas nagrinėsime paskiausiai. 
-
-* Pati pirma eilutė - total 40, rodo, kiek atminties blokų užima katalogas. Tai yra žemo lygmens (low-level) informacija, aktuali nebent sistemų programuotojui. 
-
-* Toliau turime nuorodų skaičių, iš esmės tai reiškia, kad kataloge darbai rasime iš viso 3 katalogus/subkatalogus ir/ar failus, o tarkime *skaitinai* - 5.
-
-* Sekantys 2 stulpeliai rodo katalogo savininką ir grupę, kuriai jis priklauso. Kai kūrėme vartotoją vartotojas - automatiškai sukūrėme ir grupę jam, tokiu pačiu vardu.
-
-* Toliau turime dydį nurodytą baitais. 
-
-* Data, kada sukurtas ar paskutinį kartą modifikuotas failas.
-
-* Failo ar katalogo pavadinimas. Pirmi du katalogai yra loginės nuorodos. Vienas taškas - katalogo nuoroda į patį save, du taškai - į aukščiau esantį katalogą. Jeigu darytumėm *cd ..*, atsidurtumėm kataloge home. Jeigu *cd .* - atsidurtumėm ten pat, kur ir esame. T.y. neįvyktų nieko, bet tuo pačiu ir neišmestų klaidos. Tai pat yra pavadinimų prasidedančių tašku, pvz *.supersecret* - tai paslėpti failai/katalogai (hidden). Kuomet leidome komandą ls -la, raidė a parametruose reiškė, kad norime matyti ir juos (all). 
-
-Grįžkime prie leidimų eilučių - raidės jose reiškia: 
-
-* d - directory
-* r - read
-* w - write
-* x - execute
-
-Norint suprasti prasmę, eilutes reikia skaidyti į 4 dalis, kaip pavyzdį imkime drwxrwxr-x:
-
-* d - nurodo, kad tai yra katalogas. Jeigu vietoje d būtų brūkšnelis, suprastumėm, kad turime reikalų su failu. 
-
-* rwx - pirma porcija rodo, kokius leidimus turi savininkas, šiuo atveju *vartotojas* gali skaityti, rašyti ir vykdyti.
-
-* rwx - antra porcija - rodo, kokius leidimus turi kiti tos pačios grupės, kuriai priklauso *vartotojas*, vartotojai.
-
-* r-x - trečia - nurodo kokius leidimus turi visi kiti varototojai. Šiuo atveju, rašyti kiti vartotojai negali. Tik skaityti ir vykdyti.
-
-![](777.jpg) paveikslėlyje iliustruota, kam priklauso kokia grupė simbolių. Į skaičius kol kas nekreipkite dėmesio, juos nagrinėsime vėliau.
-
 Komanda ls turi dar daugybę įvairiausių parametrų, kuriuos galima naudoti, norėdami sužinoti daugiau surinkite *ls --help*. Tai, beje, galioja ir kitoms komandoms. 
 
-Norėdami vizualiau pamatyti, kokia struktūra katalogo, kuriame esate, kaip supervartotojas įdiekite programą konsolėje suvedę *apt install tree* (išsamiau apie paketų diegimą šiek tiek vėliau). Ir paleiskite konsolėje tiesiog komandą *tree*.
+Norėdami vizualiau pamatyti, kokia struktūra katalogo, kuriame esate, kaip supervartotojas įdiekite programą konsolėje suvedę *apt install tree* (išsamiau apie paketų diegimą šiek tiek vėliau). Ir paleiskite konsolėje tiesiog komandą **tree**.
 
-![](tree.png)
+```
+parallels@ubuntu-linux-22-04-02-desktop:~$ tree
+.
+├── Desktop
+│   └── Parallels Shared Folders -> /media/psf
+├── Documents
+├── Downloads
+├── HELLO
+│   └── trecias
+├── Music
+├── Pictures
+├── Public
+├── Templates
+├── Videos
+└── skaitiniai
+```
 
 grįžkime prie navigacijos. Nuėjome į katalogą *Desktop*, pažiūrėjome kas jame. Kelias gali būti nurodomas pilnas arba sąntykinis. Tarkime, pakliūti į katalogo **HELLO** **trecias** subkatalogą, galime dviem būdais:
 
-```parallels@ubuntu-linux-22-04-02-desktop:~$ cd HELLO/trecias
+```
+parallels@ubuntu-linux-22-04-02-desktop:~$ cd HELLO/trecias
 parallels@ubuntu-linux-22-04-02-desktop:~/HELLO/trecias$ 
 ```
 
 Tai buvo būdas, nurodant sąntykinį kelią. Būdas nurodant pilną kelią atrodytų taip:
 
-```parallels@ubuntu-linux-22-04-02-desktop:~$ cd /home/parallels/HELLO/trecias
+```
+parallels@ubuntu-linux-22-04-02-desktop:~$ cd /home/parallels/HELLO/trecias
 parallels@ubuntu-linux-22-04-02-desktop:~/HELLO/trecias$
 ```
 
@@ -158,8 +142,8 @@ Documents  HELLO      Pictures  Templates  skaitiniai
 
 Komanda cat leidžia perskaityti failą tiesiog konsolėje. Tai nėra redaktorius, o tiesiog skaitytuvas. Iš pažiūros, atrodytų nepilnavertis įrankis, tačiau ji labai naudinga. Sakykime norite tiesiog užmesti akį, kas parašyta faile, be jokios rizikos jį sugadinti, darbe su serveriais toks poreikis yra kasdieniškas. Naudojimas elementarus:
 
-```bash
-vartotojas@j4sq:~$ cat skaitiniai/pirmas/geras_skaitalas.txt 
+```
+parallels@ubuntu-linux-22-04-02-desktop:~/Desktop$ cat skaitalas.txt
 Kartu su grupe kinų mokslininkų jie turėjo parengti bendrą ataskaitą apie viruso prigimtį ir apie jo plitimą 
 labiausiai apgyvendintoje pasaulio šalyje. Pirmąją kelionės dieną grupės nariai-ne kinai susilinux shellninėse ir mokslinių 
 tyrimų institucijose. Tai buvo vasario 16-oji, praėjus daugiau nei savaitei po to, kai Uhano gydytojas, kuris sul
@@ -168,34 +152,29 @@ aukė griežto papeikimo ir kaltinimų iš vietos pareigūnų, kai pamėgino įs
 socialinėje žiniasklaidoje ir sulaukusi didelio tarptautinio atgarsio. 
 ```
 
-matote visą failo geras_skaitalas.txt turinį tiesiog konsolėje. Beje, su katėmis nieko bendro komanda neturi, tai tiesiog žodžio con**cat**enate dalis :) 
+matote visą failo skaitalas.txt turinį tiesiog konsolėje. Beje, su katėmis nieko bendro komanda neturi, tai tiesiog žodžio con**cat**enate dalis :) 
 
 Komanda tail leidžia perskaityti failo pabaigą. Tarkime, kokio nors log'o paskutines eilutes. Be argumentų komanda tail rodo paskutines 10 failo eilučių:
 
-```bash
-vartotojas@j4sq:~$ tail skaiciai.txt 
-8
-9
-10
-11
-12
-13
-14
-15
-16
-
 ```
+parallels@ubuntu-linux-22-04-02-desktop:~/Desktop$ tail skaitalas.txt
+Kartu su grupe kinų mokslininkų jie turėjo parengti bendrą ataskaitą apie viruso prigimtį ir apie jo plitimą 
+labiausiai apgyvendintoje pasaulio šalyje. Pirmąją kelionės dieną grupės nariai-ne kinai susilinux shellninėse ir mokslinių 
+tyrimų institucijose. Tai buvo vasario 16-oji, praėjus daugiau nei savaitei po to, kai Uhano gydytojas, kuris sul
+aukė griežto papeikimo ir kaltinimų iš vietos pareigūnų, kai pamėgino įspėti kolegas dėl pavojingo naujojo patogeno
+, pats mirė nuo viruso. Li Wenliango mirtis buvo sensacinga žinia Kinijoje, pakursčiusi audringą pasipiktinimą 
+socialinėje žiniasklaidoje ir sulaukusi didelio tarptautinio atgarsio. ```
 
 tai pat galime nurodyti, kiek eilučių norime matyti su argumentu -n :
 
-```bash
-vartotojas@j4sq:~$ tail -n 3 skaiciai.txt 
-15
-16
-
+```
+parallels@ubuntu-linux-22-04-02-desktop:~/Desktop$ tail -n -3 skaitalas.txt
+aukė griežto papeikimo ir kaltinimų iš vietos pareigūnų, kai pamėgino įspėti kolegas dėl pavojingo naujojo patogeno
+, pats mirė nuo viruso. Li Wenliango mirtis buvo sensacinga žinia Kinijoje, pakursčiusi audringą pasipiktinimą 
+socialinėje žiniasklaidoje ir sulaukusi didelio tarptautinio atgarsio. 
 ```
 
-Komanda *head* veikia analogiškai, kaip ir tail, tik rodo ne failo pabaigą, o pradžią.
+Komanda **head** veikia analogiškai, kaip ir tail, tik rodo ne failo pabaigą, o pradžią.
 
 <hr>
 
@@ -203,54 +182,68 @@ Komanda *head* veikia analogiškai, kaip ir tail, tik rodo ne failo pabaigą, o 
 
 Paprastai katalogas sukuriamas naudojant **mkdir** komandą:
 
-sukūrėme katalogą *ataskaitos*. Sukurkime dar keletą:
-
-```bash
-vartotojas@j4sq:~$ mkdir vienas du trys keturi penki
-vartotojas@j4sq:~$ ls
-ataskaitos  darbai  du  info.txt  keturi  penki  rasiniai  skaiciai.txt  skaitiniai  trys  vienas
 ```
+parallels@ubuntu-linux-22-04-02-desktop:~/Desktop$ mkdir DARVIENAS
+parallels@ubuntu-linux-22-04-02-desktop:~/Desktop$ ls
+ DARVIENAS  'Parallels Shared Folders'  'Untitled Document 1'   skaitalas.txt
+```
+
 Gerai įgudus, linux konsolėje daugelį procesų galima atlikti greičiau, negu grafinėje aplinkoje, tai tik vienas iš pavyzdžių. Sukurkime katalogą puslapis, katalogo darbai subkataloge programos:
 
-```bash
-vartotojas@j4sq:~$ mkdir -p darbai/programos/puslapis
-vartotojas@j4sq:~$ ls darbai/programos/
-labas.py  puslapis
 ```
+parallels@ubuntu-linux-22-04-02-desktop:~/Desktop$ mkdir -p darbai/programos/puslapis
+```
+
+```
+parallels@ubuntu-linux-22-04-02-desktop:~/Desktop$ tree
+.
+├── DARVIENAS
+├── Parallels Shared Folders -> /media/psf
+├── Untitled Document 1
+├── darbai
+│   └── programos
+│       └── puslapis
+└── skaitalas.txt
+```
+
 Buvo panaudotas argumentas -p (parent). 
-Ištrinkime neseniai sukurtus katalogus:
+Ištrinkime katalogus galima su **rmdir** 
 
-```bash
-vartotojas@j4sq:~$ rmdir  vienas du trys keturi penki
-vartotojas@j4sq:~$ ls
-ataskaitos  darbai  info.txt  rasiniai  skaiciai.txt  skaitiniai
 ```
-
-pamėginkime ištrinti katalogą skaitiniai:
-
-```bash
-vartotojas@j4sq:~$ rmdir skaitiniai
-rmdir: failed to remove 'skaitiniai': Directory not empty
+parallels@ubuntu-linux-22-04-02-desktop:~/Desktop$ rmdir darbai/programos/puslapis
+parallels@ubuntu-linux-22-04-02-desktop:~/Desktop$ tree
+.
+├── DARVIENAS
+├── Parallels Shared Folders -> /media/psf
+├── Untitled Document 1
+├── darbai
+│   └── programos
+└── skaitalas.txt
 ```
 
 Netuščių katalogų trynimas vyksta šiek tiek kitaip:
 
-```bash
-vartotojas@j4sq:~$ rm -rf skaitiniai/
-vartotojas@j4sq:~$ ls
-ataskaitos  darbai  info.txt  rasiniai  skaiciai.txt
+```
+parallels@ubuntu-linux-22-04-02-desktop:~/Desktop$ rm -rf darbai
+parallels@ubuntu-linux-22-04-02-desktop:~/Desktop$ tree
+.
+├── DARVIENAS
+├── Parallels Shared Folders -> /media/psf
+├── Untitled Document 1
+└── skaitalas.txt
 ```
 
 # Failo sukūrimas, kopijavimas, perkėlimas, pervadinimas, trynimas
 
 ### Failo sukūrimas
 
-Tuščias failas linux'e sukuriamas paprastai:
+Tuščias failas linux'e sukuriamas paprastai **touch**:
 
-```bash
-vartotojas@j4sq:~$ touch naujas.txt
-vartotojas@j4sq:~$ ls
-ataskaitos  darbai  info.txt  naujas.txt  rasiniai  skaiciai.txt
+```
+parallels@ubuntu-linux-22-04-02-desktop:~/Desktop$ touch naujas.txt
+parallels@ubuntu-linux-22-04-02-desktop:~/Desktop$ ls
+ DARVIENAS                  'Untitled Document 1'   skaitalas.txt
+'Parallels Shared Folders'   naujas.txt
 ```
 
 Galime sukurti nurodant pilną kelią arba subkataloguose, pvz:
@@ -263,14 +256,16 @@ Jei norite sukurti ne tuščią failą, paprastai tai daroma prieš failo pavadi
 
 ### kopijavimas
 
-Paprastas failo kopijavimas vykdomas su komanda cp, nurodant kopijuojamą failą ir vietą, kur ketinate kopijuoti:
+Paprastas failo kopijavimas vykdomas su komanda **cp**, nurodant kopijuojamą failą ir vietą, kur ketinate kopijuoti:
 
-```bash
-vartotojas@j4sq:~$ cp darbai/programos/helloworld.py .
-vartotojas@j4sq:~$ ls
-ataskaitos  darbai  helloworld.py  info.txt  naujas.txt  rasiniai  skaiciai.txt
 ```
-šiuo atveju nukopijavome mūsų ką tik sukurtą failą helloworld.py į katalogą, kuriame esame. Tą pačią operaciją galima padaryti būnant bet kuriame failų sistemos kataloge, tarkime:
+parallels@ubuntu-linux-22-04-02-desktop:~/Desktop$ cp naujas.txt kitas.txt
+parallels@ubuntu-linux-22-04-02-desktop:~/Desktop$ ls
+ DARVIENAS                  'Untitled Document 1'   naujas.txt
+'Parallels Shared Folders'   kitas.txt              skaitalas.txt
+```
+
+šiuo atveju nukopijavome mūsų ką tik sukurtą failą **naujas.txt** į naują failą **kitas.txt**
 
 ```bash
 vartotojas@j4sq:/$ pwd
