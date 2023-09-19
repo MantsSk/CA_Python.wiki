@@ -10,24 +10,31 @@ Vėlesnėse dalyse, kai dirbsime su serveriu, mūsų naudojama distribucija bus 
 
 Absoliuti dauguma mūsų nagrinėjamų komandų bus generinės - tiks bet kokiai kitai linux distribucijai. 
 
-Kol kas naudosim paprastą Ubuntu, kad susipažinti su Linux ir vėlesnis darbas su serveriu ir Django deploymentu neatrodytų kažkokia juodoji magija :) 
+Kol kas naudosim paprastą Ubuntu, kad susipažinti su Linux ir vėlesnis darbas su serveriu ir Django deploymentu neatrodytų kažkokia juodoji magija :) Naudosime **VM'a** Linux pabandymui. Kas turite kompiuterį su Linux, galite praleisti instaliacijos sekciją apačioje :)
+
+## Kas yra VM'as? (Virtuali Mašina) 
+
+Virtuali mašina (VM) yra programinės įrangos emuliatorius, kuris atkuria fizinės kompiuterio aparatinės įrangos funkcionalumą virtualioje aplinkoje. Ji yra naudojama daugelyje skirtingų sričių, ir jos pagrindinis tikslas yra sukurti izoliuotą aplinką, kurioje galima vykdyti operacinę sistemą ir programinę įrangą, tačiau tai veikia virtualioje, o ne fizinėje kompiuterio aplinkoje. 
+
+https://www.youtube.com/watch?v=N5gworNCJuY
 
 ## Linux Ubuntu instaliacija 
 
+### Hyper-V (Kas naudoja Windows)
+
 Hyper-V galite rasti paieškoje. Kai kuriems reikės Hyper-V įjungti, nes tai nėra defaultine programa :) Šitame video galite pamatyti kaip tai padaryti (taip pat ir instaliacijos video) - https://www.youtube.com/watch?v=3I64TeJ4iNI 
 
-***
+### Paralllels (Kas naudoja Mac)
 
 Mac useriams rekomenduoju Parallels - https://www.parallels.com/eu/
 
 Instaliacija su Parallels (Mac) - https://www.youtube.com/watch?v=1vht7h3EQtc
 
-***
+### (Kas naudoja Windows arba Mac, išskyrus M1/M2)
 
 Alternatyva kas negali dirbti su Hyper-V arba Parallels būtų VirtualBox (ji tik turi ribotą Mac M1/M2 supporta) - https://www.virtualbox.org/wiki/Downloads
 
 Instaliacija - https://www.youtube.com/watch?v=ilCB9T3D_2M
-
 
 ## Failų ir katalogų hierarchija, navigacija.
 
