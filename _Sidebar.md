@@ -116,6 +116,7 @@
 **Linux** 
 
 [Linux, VM, Instaliacija](https://github.com/MantsSk/CA_Python/wiki/Linux1-%E2%80%90-Susipa%C5%BEinimas-su-Linux-ir-Instaliacija) \
+[Linux 2 - Darbas su failais ir katalogais](https://github.com/MantsSk/CA_Python/wiki/Linux-2-%E2%80%90-Darbas-su-failais-ir-katalogais) \
 [Linux Užduotys](https://github.com/krother/bash_tutorial) \
 [Linux Užduotys2](https://github.com/MantasSkara/CA_Python/blob/master/81-Linux/Uzduotys.md) \
 
