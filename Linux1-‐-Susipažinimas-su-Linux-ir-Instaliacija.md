@@ -12,7 +12,21 @@ Absoliuti dauguma mūsų nagrinėjamų komandų bus generinės - tiks bet kokiai
 
 Kol kas naudosim paprastą Ubuntu, kad susipažinti su Linux ir vėlesnis darbas su serveriu ir Django deploymentu neatrodytų kažkokia juodoji magija :) 
 
-## Linux Ubuntu instaliacija
+## Linux Ubuntu instaliacija 
+
+Hyper-V galite rasti paieškoje. Kai kuriems reikės Hyper-V įjungti, nes tai nėra defaultine programa :) Šitame video galite pamatyti kaip tai padaryti (taip pat ir instaliacijos video) - https://www.youtube.com/watch?v=3I64TeJ4iNI 
+
+***
+
+Mac useriams rekomenduoju Parallels - https://www.parallels.com/eu/
+
+Instaliacija su Parallels (Mac) - https://www.youtube.com/watch?v=1vht7h3EQtc
+
+***
+
+Alternatyva kas negali dirbti su Hyper-V arba Parallels būtų VirtualBox (ji tik turi ribotą Mac M1/M2 supporta) - https://www.virtualbox.org/wiki/Downloads
+
+Instaliacija - https://www.youtube.com/watch?v=ilCB9T3D_2M
 
 
 ## Failų ir katalogų hierarchija, navigacija.
