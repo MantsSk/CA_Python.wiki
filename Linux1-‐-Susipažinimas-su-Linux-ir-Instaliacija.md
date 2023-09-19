@@ -30,7 +30,7 @@ Mac useriams rekomenduoju Parallels - https://www.parallels.com/eu/
 
 Instaliacija su Parallels (Mac) - https://www.youtube.com/watch?v=1vht7h3EQtc
 
-### (Kas naudoja Windows arba Mac, išskyrus M1/M2)
+### VirtualBox - (Kas naudoja Windows arba Mac, išskyrus M1/M2)
 
 Alternatyva kas negali dirbti su Hyper-V arba Parallels būtų VirtualBox (ji tik turi ribotą Mac M1/M2 supporta) - https://www.virtualbox.org/wiki/Downloads
 
