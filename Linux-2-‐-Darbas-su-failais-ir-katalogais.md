@@ -163,7 +163,8 @@ labiausiai apgyvendintoje pasaulio šalyje. Pirmąją kelionės dieną grupės n
 tyrimų institucijose. Tai buvo vasario 16-oji, praėjus daugiau nei savaitei po to, kai Uhano gydytojas, kuris sul
 aukė griežto papeikimo ir kaltinimų iš vietos pareigūnų, kai pamėgino įspėti kolegas dėl pavojingo naujojo patogeno
 , pats mirė nuo viruso. Li Wenliango mirtis buvo sensacinga žinia Kinijoje, pakursčiusi audringą pasipiktinimą 
-socialinėje žiniasklaidoje ir sulaukusi didelio tarptautinio atgarsio. ```
+socialinėje žiniasklaidoje ir sulaukusi didelio tarptautinio atgarsio. 
+```
 
 tai pat galime nurodyti, kiek eilučių norime matyti su argumentu -n :
 
@@ -246,14 +247,6 @@ parallels@ubuntu-linux-22-04-02-desktop:~/Desktop$ ls
 'Parallels Shared Folders'   naujas.txt
 ```
 
-Galime sukurti nurodant pilną kelią arba subkataloguose, pvz:
-
-```bash
-vartotojas@j4sq:~$ touch darbai/programos/helloworld.py
-```
-
-Jei norite sukurti ne tuščią failą, paprastai tai daroma prieš failo pavadinimą nurodant redagavimo programos pavadinimą ir tada kelią iki naujo failo, pvz. *nano /kažkur/tekstas.txt*. Bet apie teksto redagavimą kiek vėliau.
-
 ### kopijavimas
 
 Paprastas failo kopijavimas vykdomas su komanda **cp**, nurodant kopijuojamą failą ir vietą, kur ketinate kopijuoti:
@@ -267,30 +260,25 @@ parallels@ubuntu-linux-22-04-02-desktop:~/Desktop$ ls
 
 šiuo atveju nukopijavome mūsų ką tik sukurtą failą **naujas.txt** į naują failą **kitas.txt**
 
-```bash
-vartotojas@j4sq:/$ pwd
-/
-vartotojas@j4sq:/$ cp /home/vartotojas/darbai/programos/helloworld.py /home/vartotojas/
+
+Jeigu norite kopijuoti katalogą kuris jau turi savyje failų/tūrino, naudokite **cp -r**:
+
+Galima kopijuoti ir į neegzistuojančius katalogus, tokiu atveju sistema tokį tiesiog juos sukuria:
+
 ```
-kaip matote, norint atlikti veiksmus su failais mums nereikia kažkur iki jų keliauti. 
-
-Jeigu norite kopijuoti katalogą su visu turiniu, naudosime cp -r:
-
-```bash
-vartotojas@j4sq:~$ cp -r darbai ataskaitos
-vartotojas@j4sq:~$ ls ataskaitos
-darbai
+parallels@ubuntu-linux-22-04-02-desktop:~/Desktop$ cp naujas kitas
+cp: -r not specified; omitting directory 'naujas'
+parallels@ubuntu-linux-22-04-02-desktop:~/Desktop$ ls
+ DARVIENAS                  'Untitled Document 1'   naujas       skaitalas.txt
+'Parallels Shared Folders'   kitas.txt              naujas.txt
+parallels@ubuntu-linux-22-04-02-desktop:~/Desktop$ cp DARVIENAS VISISKAINAUJAS
+cp: -r not specified; omitting directory 'DARVIENAS'
+parallels@ubuntu-linux-22-04-02-desktop:~/Desktop$ cp -r DARVIENAS VISISKAINAUJAS
+parallels@ubuntu-linux-22-04-02-desktop:~/Desktop$ ls
+ DARVIENAS                  'Untitled Document 1'   kitas.txt   naujas.txt
+'Parallels Shared Folders'   VISISKAINAUJAS         naujas      skaitalas.txt
+parallels@ubuntu-linux-22-04-02-desktop:~/Desktop$ 
 ```
-
-Galima kopijuoti ir į neegzistuojančius katalogus, tokiu atveju sistema tokį tiesiog sukuria:
-
-```bash
-vartotojas@j4sq:~$ cp -r rasiniai svarbu
-vartotojas@j4sq:~$ ls
-ataskaitos  darbai  helloworld.py  info.txt  naujas.txt  rasiniai  skaiciai.txt  svarbu
-```
-
-Taip pat galima dirbti su keletu objektų, pvz *cp naujas.txt skaiciai.txt svarbu*
 
 ### perkėlimas ir pervadinimas
 
@@ -298,34 +286,40 @@ Perkėlimas ir pervadinimas linux'e yra vienas ir tas pats veiksmas (kopijavimas
 
 Jeigu norime failą perkelti, darome taip:
 
-```bash
-vartotojas@j4sq:~$ ls
-ataskaitos  darbai  helloworld.py  info.txt  naujas.txt  rasiniai  skaiciai.txt  svarbu
-vartotojas@j4sq:~$ mv info.txt svarbu
-vartotojas@j4sq:~$ ls
-ataskaitos  darbai  helloworld.py  naujas.txt  rasiniai  skaiciai.txt  svarbu
+
+```
+parallels@ubuntu-linux-22-04-02-desktop:~/Desktop$ ls
+ DARVIENAS                  'Untitled Document 1'   kitas.txt   naujas.txt
+'Parallels Shared Folders'   VISISKAINAUJAS         naujas      skaitalas.txt
+parallels@ubuntu-linux-22-04-02-desktop:~/Desktop$ mv naujas.txt naujas
+parallels@ubuntu-linux-22-04-02-desktop:~/Desktop$ ls
+ DARVIENAS                  'Untitled Document 1'   kitas.txt   skaitalas.txt
+'Parallels Shared Folders'   VISISKAINAUJAS         naujas
+parallels@ubuntu-linux-22-04-02-desktop:~/Desktop$ tree
+.
+├── DARVIENAS
+├── Parallels Shared Folders -> /media/psf
+├── Untitled Document 1
+├── VISISKAINAUJAS
+├── kitas.txt
+├── naujas
+│   ├── hey
+│   └── naujas.txt
+└── skaitalas.txt
+
 ```
 
 Jeigu norime pervadinti failą:
 
-```bash
-vartotojas@j4sq:~$ mv helloworld.py pirmas.py
-vartotojas@j4sq:~$ ls
-ataskaitos  darbai  naujas.txt  pirmas.py  rasiniai  skaiciai.txt  svarbu
 ```
-
-Katalogai perkeliami ir pervadinami analogiškai:
-
-```bash
-vartotojas@j4sq:~$ mv darbai svarbu
-vartotojas@j4sq:~$ ls svarbu
-darbai  info.txt  ne_mano  rasinys1.txt  rasinys2.txt
-```
-pervadinimas:
-```bash
-vartotojas@j4sq:~$ mv ataskaitos ataskaita
-vartotojas@j4sq:~$ ls
-ataskaita  naujas.txt  pirmas.py  rasiniai  skaiciai.txt  svarbu
+parallels@ubuntu-linux-22-04-02-desktop:~/Desktop$ ls
+ DARVIENAS                  'Untitled Document 1'   kitas.txt   skaitalas.txt
+'Parallels Shared Folders'   VISISKAINAUJAS         naujas
+parallels@ubuntu-linux-22-04-02-desktop:~/Desktop$ mv kitas.txt kitas2.txt
+parallels@ubuntu-linux-22-04-02-desktop:~/Desktop$ ls
+ DARVIENAS                  'Untitled Document 1'   kitas2.txt   skaitalas.txt
+'Parallels Shared Folders'   VISISKAINAUJAS         naujas
+parallels@ubuntu-linux-22-04-02-desktop:~/Desktop$ 
 ```
 
 ### Trynimas
@@ -337,12 +331,14 @@ Failų (o praktiškai ir katalogų) trynimui naudojama komanda rm.
 
 Išsibandykite. Trinti taip pat galima ir po kelis failus, nurodant jų pavadinimus:
 
-```bash
-vartotojas@j4sq:~$ ls
-1.py  2.py  3.py  4.py  ataskaita  naujas.txt  pirmas.py  rasiniai  skaiciai.txt  svarbu
-vartotojas@j4sq:~$ rm 1.py 2.py 
-vartotojas@j4sq:~$ ls
-3.py  4.py  ataskaita  naujas.txt  pirmas.py  rasiniai  skaiciai.txt  svarbu
+```
+parallels@ubuntu-linux-22-04-02-desktop:~/Desktop$ ls
+ DARVIENAS                  'Untitled Document 1'   kitas2.txt   skaitalas.txt
+'Parallels Shared Folders'   VISISKAINAUJAS         naujas
+parallels@ubuntu-linux-22-04-02-desktop:~/Desktop$ rm kitas2.txt
+parallels@ubuntu-linux-22-04-02-desktop:~/Desktop$ ls
+ DARVIENAS                  'Untitled Document 1'   naujas
+'Parallels Shared Folders'   VISISKAINAUJAS         skaitalas.txt
 ```
 
 arba naudojant filtravimus, pvz ištrinti visus .py failus galima taip:
