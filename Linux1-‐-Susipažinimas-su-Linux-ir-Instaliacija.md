@@ -20,7 +20,7 @@ https://www.youtube.com/watch?v=N5gworNCJuY
 
 ## Linux Ubuntu instaliacija 
 
-### Hyper-V (Kas naudoja Windows)
+### Hyper-V (Kas naudoja Windows, išskyrus Home)
 
 Hyper-V galite rasti paieškoje. Kai kuriems reikės Hyper-V įjungti, nes tai nėra defaultine programa :) Šitame video galite pamatyti kaip tai padaryti (taip pat ir instaliacijos video) - https://www.youtube.com/watch?v=3I64TeJ4iNI 
 
