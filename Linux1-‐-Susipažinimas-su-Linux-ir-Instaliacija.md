@@ -35,3 +35,5 @@ Instaliacija su Parallels (Mac) - https://www.youtube.com/watch?v=1vht7h3EQtc
 Alternatyva kas negali dirbti su Hyper-V arba Parallels būtų VirtualBox (ji tik turi ribotą Mac M1/M2 supporta) - https://www.virtualbox.org/wiki/Downloads
 
 Instaliacija - https://www.youtube.com/watch?v=ilCB9T3D_2M
+
+Linux iso - https://ubuntu.com/download/desktop
