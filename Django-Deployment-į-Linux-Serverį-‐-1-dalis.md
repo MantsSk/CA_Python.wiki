@@ -98,4 +98,105 @@ Galime paleisti serverį klasikiniu būdu. **python3 manage.py runserver**
 Matome viskas pasileido! Bet mums lokalus serveris netinka, einame susikonfiguruosime, kad parodytume savo puslapį plačiam pasauliui :) 
 <img width="565" alt="image" src="https://github.com/MantsSk/CA_Python/assets/22573801/95aca8fd-3d05-4e36-bfee-18eb934f7f87">
 
+## Serverio deploymentas
+
+### Gunicorn
+
+Gunicorn yra HTTP serveris skirtas paleisti Django svetainę. Jis naudojamas tam, kad:
+
+Padidintų veikimo greitį: Gunicorn yra puikus sprendimas, kuris padeda tvarkyti daugybę HTTP užklausų iš klientų ir paskirstyti jas į jūsų Django programą efektyviai. Tai gerai prisideda prie svetainės greičio ir atsako įvairiomis sąlygomis.
+
+Užtikrintų stabilią ir saugią veikimą: Gunicorn yra stabilus ir saugus HTTP serveris, kuris yra optimizuotas naudoti su Django. Jis apsaugo nuo potencialių saugumo rizikų ir padeda išvengti problemų, kurios gali kilti naudojant kitus serverius.
+
+### Nginx:
+
+Nginx yra web serveris ir atviro kodo įrankis, kuris dažnai naudojamas kaip priekinis serveris (reverse proxy) šalia Gunicorn. Jis naudojamas tam, kad:
+
+Palaikytų statinį turinį: Nginx puikiai tinka prižiūrėti statinį turinį, pavyzdžiui, paveikslėlius, CSS ir JavaScript failus. Tai padidina svetainės apkrovą ir pagreitina jos veikimą.
+
+Užtikrintų saugų ryšį: Nginx yra geras pasirinkimas užtikrinant saugų ryšį tarp kliento ir serverio naudojant HTTPS protokolą. Jis taip pat gali atlikti SSL sertifikatų tikrinimą.
+
+Instaliuojame nginx:
+**sudo apt install nginx**
+
+Taip pat į savo venv įsirašome gunicorn:
+**pip3 install gunicorn**
+
+Su nano nueiname į Django projekto settings ir įdedame savo IP į **ALLOWED_HOSTS**. Mūsų atveju adresą - 139.162.128.150
+<img width="534" alt="image" src="https://github.com/MantsSk/CA_Python/assets/22573801/9957db4f-93a6-40d4-831f-6768d3dc2629">
+
+Sugursime konfiguraciją gunicorn'ui su kuriuo paleidinėsime Django serverį:
+<img width="540" alt="image" src="https://github.com/MantsSk/CA_Python/assets/22573801/dcb81808-8fd8-41f1-bfe6-5100915b95c5">
+
+Pačiame conf faile nurodysime tokius dalykus:
+
+```
+command = '/root/venv/bin/gunicorn'
+pythonpath = '/root/Django-Deploy/mysite'
+bind='139.162.128.150:8000'
+workers=3
+```
+
+Nurodome kur laikome gunicorn (savo venv faile). Tada savo python projekto pathą, tada IP ir portą, bei workers. Išaugome.
+
+Galiausiai galime paleisti naudodami:
+**gunicorn -c conf/gunicorn_config.py mysite.wsgi**
+
+Tiesiog nurodome savo config failą ir projekte esantį wsgi failą. 
+<img width="566" alt="image" src="https://github.com/MantsSk/CA_Python/assets/22573801/e89c10d5-8110-4c49-8c8e-0fdc9fd02628">
+
+Galime sustabdyti šį servisą ir tada parašyti komandą "bg". Tai leis komandai parašytai prieš tai eiti backgrounde :) 
+
+<img width="562" alt="image" src="https://github.com/MantsSk/CA_Python/assets/22573801/db4fad32-c21b-4bf3-9c6f-487e85da0fd5">
+
+Dabar einame prie nginx, kuris mums padės su statiniais failais ir t.t. Paleidžiame nginx serverį:
+**sudo service nginx start**
+
+Einame į projekto settings.py failą ir nurodome tikslų static failų vietą. Aš, kad palengvinti sau darbą terminale nuejau į static folderį ir suvedžiau **pwd** komandą. Pavyzdys apačioje:
+
+<img width="546" alt="image" src="https://github.com/MantsSk/CA_Python/assets/22573801/8eaba6cb-c4fb-487e-b54a-d54c764ee790">
+
+Gavę šitą path, su nano nueiname į projekto settings.py failą ir atnaujiname static failų vietą:
+<img width="546" alt="image" src="https://github.com/MantsSk/CA_Python/assets/22573801/065cf892-25d8-463c-aff3-c5a53699b55f">
+
+Paskutinis dalykas ką reikėtų padaryti, tai nginx duoti žinoti apie mūsų tinklapį. Tai padarysime sukurdami konfiguraciją apie mūsų mysite nginx sites_available direktorijoje.
+
+Rašome sudo nano /etc/nginx/sites-available/mysite. Įdedame konfiguraciją:
+
+```
+server {
+listen 80;
+server_name 139.162.128.150;
+
+location /static/ {
+root /root/Django-Deploy/mysite/library/static/;
+}
+
+location / {
+proxy_pass http://139.162.128.150:8000;
+}
+}
+```
+
+Nurodėme serverio vardą, kur laikomi statiniai failai bei proxy lokaciją.
+
+Paskutinis dalykas ką reikia padaryti tai mums visa šitą tinklapio konfiguraciją įjungti. 
+
+Einame į sites_enabled:
+**cd /etc/nginx/sites-enabled**
+
+Sukuriame nuorodą į mūsų projektą:
+**ln -s /etc/nginx/sites-available/mysite**
+
+Jei parašysite ls, matysite, kad sukurti du projektai:
+<img width="570" alt="image" src="https://github.com/MantsSk/CA_Python/assets/22573801/df5b0732-7101-4f22-bddc-21271b15f9e1">
+
+Restartuojame serverį:
+sudo systemctl restart nginx
+
+<img width="773" alt="image" src="https://github.com/MantsSk/CA_Python/assets/22573801/4638162d-fed6-41c1-b2fd-82253462fbf4">
+
+
+Valio, turime paleistą serverį :) Nepamirškite pakeisti DEBUG į FALSE settings.py faile.
+
 
