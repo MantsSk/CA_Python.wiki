@@ -120,6 +120,7 @@
 [Linux 3 ‐ Vartotojai, Paieška, Nano](https://github.com/MantsSk/CA_Python/wiki/Linux-3-%E2%80%90-Vartotojai,-Paie%C5%A1ka,-Nano) \
 [Linux 4 ‐ Grep, APT, Systemd](https://github.com/MantsSk/CA_Python/wiki/Linux-4-%E2%80%90-Grep,-APT,-Systemd) \
 [Django Deployment į Linux Serverį ‐ 1 dalis](https://github.com/MantsSk/CA_Python/wiki/Django-Deployment-%C4%AF-Linux-Server%C4%AF-%E2%80%90-1-dalis)
+[Django Deployment į Linux Serverį ‐ 2 dalis](https://github.com/MantsSk/CA_Python/wiki/Django-Deployment-%C4%AF-Linux-Server%C4%AF-%E2%80%90-2-dalis)
 
 **Machine Learning**
 
