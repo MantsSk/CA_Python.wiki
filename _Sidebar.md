@@ -119,9 +119,7 @@
 [Linux 2 - Darbas su failais ir katalogais](https://github.com/MantsSk/CA_Python/wiki/Linux-2-%E2%80%90-Darbas-su-failais-ir-katalogais) \
 [Linux 3 ‐ Vartotojai, Paieška, Nano](https://github.com/MantsSk/CA_Python/wiki/Linux-3-%E2%80%90-Vartotojai,-Paie%C5%A1ka,-Nano) \
 [Linux 4 ‐ Grep, APT, Systemd](https://github.com/MantsSk/CA_Python/wiki/Linux-4-%E2%80%90-Grep,-APT,-Systemd) \
-[Linux Deploymentas į Serverį - Video (bus įkelta)]() \
-[Linux Užduotys](https://github.com/krother/bash_tutorial) \
-[Linux Užduotys2](https://github.com/MantasSkara/CA_Python/blob/master/81-Linux/Uzduotys.md) 
+[Django Deployment į Linux Serverį ‐ 1 dalis](https://github.com/MantsSk/CA_Python/wiki/Django-Deployment-%C4%AF-Linux-Server%C4%AF-%E2%80%90-1-dalis)
 
 **Machine Learning**
 
