@@ -6,7 +6,7 @@ Kol kas leisdavome savo svetaine ant lokalaus serverio, ant savo kompiuterio. Su
 
 Serverius galite naudoti įvairius, taip pat ir tų serverių tiekėjų yra įvairių. Šio dokumento gale rasite keletą angliškų tutorialų. 
 
-**PASTABA - Paveikslėliuose ir video skiriasi IP adresai. Čia todėl, kad paveikslėlius anksčiau su kitu serveriu dariau :) **
+**PASTABA - Paveikslėliuose ir video skiriasi IP adresai. Čia todėl, kad paveikslėlius anksčiau su kitu serveriu dariau :)**
 
 ## Linode Serverio Sukūrimas:
 
