@@ -63,7 +63,3 @@ Galime surašyti visus modulius: :)
 Galime paleisti serverį klasikiniu būdu. **python3 manage.py runserver**
 
 Matome viskas pasileido! Bet mums lokalus serveris netinka, einame susikonfiguruosime, kad parodytume savo puslapį plačiam pasauliui :) 
-
-***
-
-<img width="565" alt="image" src="https://github.com/MantsSk/CA_Python/assets/22573801/95aca8fd-3d05-4e36-bfee-18eb934f7f87">
