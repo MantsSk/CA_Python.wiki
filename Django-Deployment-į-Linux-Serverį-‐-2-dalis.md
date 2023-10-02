@@ -1,4 +1,4 @@
-# Django Deployment į Linux Serverį #2 - Perkeliame Django Projektą į Serverį
+## Django Deployment į Linux Serverį #2 - Perkeliame Django Projektą į Serverį
 
 **Video** - https://www.youtube.com/watch?v=bc4K4L68ZCo
 
