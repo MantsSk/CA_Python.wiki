@@ -1,5 +1,3 @@
-Sukuriame Serverį su Linode
-
 ## Django Deployment į Linux Serverį #1 - Sukuriame Serverį su Linode
 
 **Video** - https://youtu.be/0Iba7bHQqvc
