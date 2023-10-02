@@ -2,7 +2,7 @@
 
 Serverius galite naudoti įvairius, taip pat ir tų serverių tiekėjų yra įvairių. Šio dokumento gale rasite keletą angliškų tutorialų. 
 
-PASTABA - Tekstiniame ir Video tutoriale naudojami skirtingi IP :) Nesusimaišykite. 
+**PASTABA - Tekstiniame ir Video tutoriale naudojami skirtingi IP :) Nesusimaišykite. **
 
 ## Linode Serverio Sukūrimas:
 
