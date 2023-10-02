@@ -38,6 +38,7 @@ Nurodėme, kad būtų perkeltas projektas į serverį į pagrindinę direktorij�
 <img width="573" alt="image" src="https://github.com/MantsSk/CA_Python/assets/22573801/1b446c22-a979-4a42-81d4-9ff4bad30e73">
 
 Jei prisijungsite į serverį ir peržiurėsite failus matysite savo projektą:
+
 <img width="485" alt="image" src="https://github.com/MantsSk/CA_Python/assets/22573801/3efeabaa-595d-4a8e-a7d9-71ed8c46ee95">
 
 Turime projektą! Paskutinis dalykas ką galime padaryti prieš einant prie serverio konfiguravimo tai įsirašyti PIP, aktyvuoti virtualią aplinką ir įsirašyti reikalingus modulius.  Tai padeda išvengti painiavos su kitais projektų komponentais ir užtikrina, kad jūsų projektas veiktų sklandžiai. Tai taip pat leidžia lengvai dalintis projektu su kitais ir išlaiko jūsų serverį tvarkingą ir saugų.
@@ -62,4 +63,5 @@ Galime surašyti visus modulius: :)
 Galime paleisti serverį klasikiniu būdu. **python3 manage.py runserver**
 
 Matome viskas pasileido! Bet mums lokalus serveris netinka, einame susikonfiguruosime, kad parodytume savo puslapį plačiam pasauliui :) 
+
 <img width="565" alt="image" src="https://github.com/MantsSk/CA_Python/assets/22573801/95aca8fd-3d05-4e36-bfee-18eb934f7f87">
