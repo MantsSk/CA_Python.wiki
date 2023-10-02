@@ -2,9 +2,7 @@
 
 **Video** - https://www.youtube.com/watch?v=bc4K4L68ZCo
 
-Galime prie serverio jungtis.
-
-## Prisijungimas prie serverio ir projekto perkėlimas į serverį
+## Video naudojamos komandos
 
 Prisijungti prie serverio galime per terminalą. Galime prisijungti per ssh. Savo serverio adresą matysite linode paskyroje. Mano atveju jis yra _172.105.247.169_. Prisijugiame su **ssh root@172.105.247.169**
 
@@ -17,7 +15,7 @@ Kad projektą persikelti galime naudoti komandą **scp**. Trumpam atsijunkime nu
 
 Perkelkime django projektą panaudodami komandą scp:
 
-scp -r /Users/mantasskara/Desktop/Django_Deployment_Project root@172.105.247.169:~/ 
+**scp -r /Users/mantasskara/Desktop/Django_Deployment_Project root@172.105.247.169:~/ **
 
 Nurodėme, kad būtų perkeltas projektas į serverį į pagrindinę direktoriją.
 
