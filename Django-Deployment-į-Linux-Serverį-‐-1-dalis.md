@@ -2,6 +2,8 @@
 
 Serverius galite naudoti įvairius, taip pat ir tų serverių tiekėjų yra įvairių. Šio dokumento gale rasite keletą angliškų tutorialų. 
 
+PASTABA - Tekstiniame ir Video tutoriale naudojami skirtingi IP :) Nesusimaišykite. 
+
 ## Linode Serverio Sukūrimas:
 
 Šį kartą naudosime Linode servisą serveriui sukurti ir naudoti - https://cloud.linode.com/linodes
