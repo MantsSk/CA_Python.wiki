@@ -4,7 +4,7 @@ Video - https://www.youtube.com/watch?v=alaUZVSI2fg
 
 Šitame video iš esmės tiesiog perkeliame projektą į var/www folderio iš root folderio, kad turėtume permissionus gražint static ir media failus :) 
 
-Serverio bash history failas
+### Serverio bash history failas (jei prireiktų kažkokios komandos)
 ```
     1  ls
     2  pwd
