@@ -6,7 +6,7 @@ Galime prie serverio jungtis.
 
 ## Prisijungimas prie serverio ir projekto perkėlimas į serverį
 
-Prisijungti prie serverio galime per terminalą. Galime prisijungti per ssh. Savo serverio adresą matysite linode paskyroje. Mano atveju jis yra _139.162.128.150_. Prisijugiame su **ssh root@139.162.128.150**
+Prisijungti prie serverio galime per terminalą. Galime prisijungti per ssh. Savo serverio adresą matysite linode paskyroje. Mano atveju jis yra _172.105.247.169_. Prisijugiame su **ssh root@172.105.247.169**
 
 ***
 <img width="558" alt="image" src="https://github.com/MantsSk/CA_Python/assets/22573801/01bf50ff-7861-4d23-a19f-0cb9669de8f3">
@@ -20,10 +20,10 @@ Dabar galime rašyti komandas kurias išmokome praeitose paskaitose. Pvz mkdir s
 ***
 
 Dabar galime persikelti Django projektą į Linux serverį kurį bandysime parodyti pasauliui :) Jūs, beabejo, galite naudoti savo projektus. 
-Naudosiu: https://github.com/MantsSk/Django-Kontrolinis-CAPT2
+Naudosiu: https://github.com/MantsSk/Django_Deployment_Project
 
 
-Pas mane projektas yra CA_Python kataloge. Kad jį persikelti galime naudoti komandą **scp**. Trumpam atsijunkime nuo serverio ir persikelkime projektą į serverį. Atsijungti iš serverio galime suvedę "**exit**"
+Kad projektą persikelti galime naudoti komandą **scp**. Trumpam atsijunkime nuo serverio ir persikelkime projektą į serverį. Atsijungti iš serverio galime suvedę "**exit**"
 
 ***
 <img width="326" alt="image" src="https://github.com/MantsSk/CA_Python/assets/22573801/80b5d006-aca1-4b3d-b56e-d07d4df83611">
@@ -31,7 +31,7 @@ Pas mane projektas yra CA_Python kataloge. Kad jį persikelti galime naudoti kom
 
 Perkelkime django projektą panaudodami komandą scp:
 
-scp -r /Users/mantasskara/Desktop/CA_Python/Django-Deploy root@139.162.128.150:~/ 
+scp -r /Users/mantasskara/Desktop/CA_Python/Django-Deploy root@172.105.247.169:~/ 
 
 Nurodėme, kad būtų perkeltas projektas į serverį į pagrindinę direktoriją.
 
