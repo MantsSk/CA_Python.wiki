@@ -1,4 +1,4 @@
-Šiandien įdėti savo Django projektą į Linux serverį. Kol kas leisdavome savo svetaine ant lokalaus serverio, ant savo kompiuterio. Su Linux pagalba galėsime savo svetaine pasidalinti su visu internetu.
+Kol kas leisdavome savo svetaine ant lokalaus serverio, ant savo kompiuterio. Su Linux pagalba galėsime savo svetaine pasidalinti su visu internetu.
 
 Serverius galite naudoti įvairius, taip pat ir tų serverių tiekėjų yra įvairių. Šio dokumento gale rasite keletą angliškų tutorialų. 
 
