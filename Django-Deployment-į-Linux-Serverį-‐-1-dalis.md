@@ -1,3 +1,7 @@
+Sukuriame Serverį su Linode
+
+## Django Deployment į Linux Serverį #1 - Sukuriame Serverį su Linode
+
 **Video** - https://youtu.be/0Iba7bHQqvc
 
 Kol kas leisdavome savo svetaine ant lokalaus serverio, ant savo kompiuterio. Su Linux pagalba galėsime savo svetaine pasidalinti su visu internetu.
