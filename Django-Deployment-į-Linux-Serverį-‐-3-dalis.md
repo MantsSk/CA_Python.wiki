@@ -21,16 +21,16 @@ Užtikrintų saugų ryšį: Nginx yra geras pasirinkimas užtikrinant saugų ry�
 Naudojant Gunicorn ir Nginx kartu, jūs gaunate naudos iš abiejų įrankių stiprybių: Gunicorn efektyviai valdo Python Django programą, o Nginx padeda ją apsaugoti, pagreitinti ir plėsti. Tai yra dažnai naudojama ir patikima konfigūracija, kuria pasinaudojus jūsų svetainė turės gerą veikimo greitį ir saugumą.
 
 ### Pagrindinės komandos
-**nano /etc/systemd/system/gunicorn.socket** - sukuriame socket failą su kuriuo galėsime vėliau paleidinėti gunicorn servisą
-**nano /etc/systemd/system/gunicorn.service** - suukuriame gunicorn service failą, kuriame aprašomos detalės, kaip leidžiamas projektas ir t.t.
-**sudo systemctl enable gunicorn.socket** - padarome, kad gunicorn.socket failas startuotų įjungus serverį
-**sudo systemctl start gunicorn.socket** - startuojame gunicorn.socket failą
-**sudo systemctl status gunicorn** - Pažiūrime gunicorn statusą
-**systemctl restart gunicorn** - Restartavome gunicorn
-**nano /etc/nginx/sites-available/gamereview** - Sukuriame failą, kuriame laikysime nginx konfiguraciją
-**sudo ln -s /etc/nginx/sites-available/gamereview /etc/nginx/sites-enabled/** - Sukuriame symlinką, kuris įjungs mūsų paruoštą nginx konfiguraciją
-**sudo systemctl restart nginx** - restartuojame nginx
-**systemctl daemon-reload** - atnaujina visus konfiguracijos failus
+* **nano /etc/systemd/system/gunicorn.socket** - sukuriame socket failą su kuriuo galėsime vėliau paleidinėti gunicorn servisą
+* **nano /etc/systemd/system/gunicorn.service** - sukuriame gunicorn service failą, kuriame aprašomos detalės, kaip leidžiamas projektas ir t.t.
+* **sudo systemctl enable gunicorn.socket** - padarome, kad gunicorn.socket failas startuotų įjungus serverį
+* **sudo systemctl start gunicorn.socket** - startuojame gunicorn.socket failą
+* **sudo systemctl status gunicorn** - Pažiūrime gunicorn statusą
+* **systemctl restart gunicorn** - Restartavome gunicorn
+* **nano /etc/nginx/sites-available/gamereview** - Sukuriame failą, kuriame laikysime nginx konfiguraciją
+* **sudo ln -s /etc/nginx/sites-available/gamereview /etc/nginx/sites-enabled/** - Sukuriame symlinką, kuris įjungs mūsų paruoštą nginx konfiguraciją
+* **sudo systemctl restart nginx** - restartuojame nginx
+* **systemctl daemon-reload** - atnaujina visus konfiguracijos failus
 
 ### Galutiniai config failai
 
@@ -45,7 +45,7 @@ ListenStream=/run/gunicorn.sock
 
 [Install]
 WantedBy=sockets.target
-
+```
 **/etc/systemd/system/gunicorn.service**
 
 ```
