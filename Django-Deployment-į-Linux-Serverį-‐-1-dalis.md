@@ -1,10 +1,8 @@
-Video - https://youtu.be/0Iba7bHQqvc
+**Video** - https://youtu.be/0Iba7bHQqvc
 
 Kol kas leisdavome savo svetaine ant lokalaus serverio, ant savo kompiuterio. Su Linux pagalba galėsime savo svetaine pasidalinti su visu internetu.
 
 Serverius galite naudoti įvairius, taip pat ir tų serverių tiekėjų yra įvairių. Šio dokumento gale rasite keletą angliškų tutorialų. 
-
-**PASTABA - Tekstiniame ir Video tutoriale naudojami skirtingi IP :) Nesusimaišykite.**
 
 ## Linode Serverio Sukūrimas:
 
