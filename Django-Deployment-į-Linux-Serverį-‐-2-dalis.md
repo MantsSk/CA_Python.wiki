@@ -15,7 +15,7 @@ Kad projektą persikelti galime naudoti komandą **scp**. Trumpam atsijunkime nu
 
 Perkelkime django projektą panaudodami komandą scp:
 
-**scp -r /Users/mantasskara/Desktop/Django_Deployment_Project root@172.105.247.169:~/ **
+**scp -r /Users/mantasskara/Desktop/Django_Deployment_Project root@172.105.247.169:~/**
 
 Nurodėme, kad būtų perkeltas projektas į serverį į pagrindinę direktoriją.
 
