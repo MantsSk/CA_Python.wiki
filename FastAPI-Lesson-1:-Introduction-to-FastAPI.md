@@ -4,9 +4,13 @@ FastAPI is a modern, fast (high-performance), web framework for building APIs wi
 ## Key Features of FastAPI:
 
 **Speed**: FastAPI is one of the fastest Python web frameworks. It’s built on Starlette for the web parts and Pydantic for the data parts.
+
 **Ease of Use**: Designed to be easy to use and intuitive, with a minimal learning curve.
+
 **Data Validation**: Automatic data validation based on Python type annotations.
+
 **Documentation**: Automatically generates interactive API documentation with Swagger UI and ReDoc.
+
 **Asynchronous Support**: Built-in support for Python’s async and await syntax.
 
 ## Setting Up Your Environment
