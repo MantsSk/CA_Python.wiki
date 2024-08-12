@@ -26,6 +26,25 @@ You can install FastAPI and Uvicorn using pip:
 pip install fastapi uvicorn
 ```
 
+## What is a GET Request?
+A GET request is one of the most common HTTP methods used by clients to request data from a server. In a RESTful API, GET requests are typically used to retrieve resources. For example, when you visit a webpage in your browser, the browser sends a GET request to the server to fetch the page’s content.
+
+## GET Endpoint in FastAPI
+A GET endpoint is a route in your FastAPI application that handles GET requests. When a client sends a GET request to a specific URL, the corresponding endpoint processes the request and returns a response, usually in JSON format.
+
+```
+from fastapi import FastAPI
+
+app = FastAPI()
+
+@app.get("/")
+def read_root():
+    return {"message": "Hello, World!"}
+```
+
+### Basic GET Example
+Here’s a simple example of a FastAPI application with a GET endpoint:
+
 ## Your First FastAPI Application
 Let's create a simple "Hello World" API using FastAPI.
 
@@ -82,8 +101,52 @@ FastAPI automatically generates interactive documentation for your API.
 
 <img width="1728" alt="image" src="https://github.com/user-attachments/assets/1e5850eb-f9f0-4ed6-8292-650489cf0219">
 
-
 These interfaces allow you to interact with your API directly from the browser.
 
+## Exercise 1: Create a Simple Endpoint to Return a Greeting Message
 
+### Task:
 
+* Extend your app.py FastAPI application.
+* Create a new endpoint /hello/ that returns a JSON response with the message "Hello, FastAPI!".
+* Run the FastAPI application and test the endpoint.
+* When you navigate to http://127.0.0.1:8000/hello/, you should see the following JSON response:
+
+```
+{
+    "message": "Hello, FastAPI!"
+}
+```
+
+## Exercise 2: Create an Endpoint that Returns a Fixed Message
+
+### Task:
+
+* Extend your app.py FastAPI application.
+* Create a new endpoint /info/ that returns a JSON response with the message "This is a FastAPI tutorial!".
+* Run the FastAPI application and test the endpoint.
+* When you navigate to http://127.0.0.1:8000/info/, you should see the following JSON response:
+
+```
+{
+    "message": "This is a FastAPI tutorial!"
+}
+```
+
+**NOTE, IN A BELOW TASK THERE IS A CONCEPT THAT WE DIDN'T LEARN YET. CAN YOU SOLVE IT YOURSELF? **
+
+## Exercise 3: Create an Endpoint with a Custom Message
+
+### Task:
+
+* Extend your app.py FastAPI application.
+* Create a new endpoint /message/{custom_message} where {custom_message} is a fixed part of the URL that the user types manually.
+* The endpoint should return a JSON response with the custom message provided by the user.
+* Run the FastAPI application and test the endpoint by changing the custom_message part of the URL.
+* When you navigate to http://127.0.0.1:8000/message/WelcomeToFastAPI, you should see the following JSON response:
+
+```
+{
+    "message": "WelcomeToFastAPI"
+}
+```
