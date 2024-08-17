@@ -103,9 +103,45 @@ FastAPI automatically generates interactive documentation for your API.
 
 These interfaces allow you to interact with your API directly from the browser.
 
-## Exercise 1: Create a Simple Endpoint to Return a Greeting Message
+## Example: Adding More GET Endpoints
 
-### Task:
+Let's extend the application by adding another GET endpoint:
+
+```
+@app.get("/greet")
+def greet():
+    return {"message": "Greetings from FastAPI!"}
+```
+
+Now, if you navigate to http://127.0.0.1:8000/greet, you will see:
+
+```
+{
+    "message": "Greetings from FastAPI!"
+}
+```
+
+## Example: Using Path Parameters
+
+You can also add path parameters to your endpoints. Here's how:
+
+```
+@app.get("/items/{item_id}")
+def read_item(item_id: int):
+    return {"item_id": item_id}
+```
+
+If you access http://127.0.0.1:8000/items/42, the response will be:
+
+```
+{
+    "item_id": 42
+}
+```
+
+## Exercises
+
+## Exercise 1: Create a Simple Endpoint to Return a Greeting Message
 
 * Extend your app.py FastAPI application.
 * Create a new endpoint /hello/ that returns a JSON response with the message "Hello, FastAPI!".
@@ -118,9 +154,7 @@ These interfaces allow you to interact with your API directly from the browser.
 }
 ```
 
-## Exercise 2: Create an Endpoint that Returns a Fixed Message
-
-### Task:
+### Exercise 2: Create an Endpoint that Returns a Fixed Message
 
 * Extend your app.py FastAPI application.
 * Create a new endpoint /info/ that returns a JSON response with the message "This is a FastAPI tutorial!".
@@ -135,9 +169,7 @@ These interfaces allow you to interact with your API directly from the browser.
 
 **NOTE, IN A BELOW TASK THERE IS A CONCEPT THAT WE DIDN'T LEARN YET. CAN YOU SOLVE IT YOURSELF? **
 
-## Exercise 3: Create an Endpoint with a Custom Message
-
-### Task:
+### Exercise 3: Create an Endpoint with a Custom Message
 
 * Extend your app.py FastAPI application.
 * Create a new endpoint /message/{custom_message} where {custom_message} is a fixed part of the URL that the user types manually.
