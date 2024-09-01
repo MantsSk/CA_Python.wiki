@@ -128,11 +128,3 @@ You should see the following JSON response:
   "description": "This is a short description."
 }
 ```
-
-## Homework
-* Create an endpoint that accepts a path parameter for a product_id and an optional query parameter detail to return more information about the product.
-* Experiment with different combinations of path and query parameters to see how they interact.
-
-## Additional Resources
-* Path Parameters - FastAPI Documentation
-* Query Parameters - FastAPI Documentation
