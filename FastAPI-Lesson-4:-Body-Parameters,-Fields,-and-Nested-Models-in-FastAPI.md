@@ -145,9 +145,6 @@ curl -X POST "http://127.0.0.1:8000/user/" -H "Content-Type: application/json" -
 
 ### Exercise 1: Create a Product Endpoint
 
-Objective:
-Create a POST endpoint that accepts a product's details.
-
 Task:
 Create a Product model with the following fields: name, price, and quantity.
 Add validation: name should be between 3 and 100 characters, price should be a positive float, and quantity should be a positive integer.
