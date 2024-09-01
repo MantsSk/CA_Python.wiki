@@ -37,6 +37,21 @@ You should see the following JSON response:
 }
 ```
 
+#### Testing with Curl
+To test the path parameter with curl, run the following command in your terminal:
+
+```
+curl -X GET "http://127.0.0.1:8000/users/42"
+```
+
+This curl command sends a GET request to your FastAPI server, using the specified path parameter (42). The expected output will be:
+
+```
+{
+  "user_id": 42
+}
+```
+
 ## Query Parameters
 
 Query parameters are optional parameters that are added to the URL after the ? symbol. They are often used to filter, sort, or paginate data.
@@ -77,6 +92,36 @@ You should see the following JSON response:
 ```
 
 If you navigate to http://127.0.0.1:8000/users/42 without the query parameter, the response will be:
+
+```
+{
+  "user_id": 42
+}
+```
+
+#### Testing with Curl
+To test the query parameter with curl, run the following command:
+
+```
+curl -X GET "http://127.0.0.1:8000/users/42?q=fastapi"
+```
+
+The expected output will be:
+
+```
+{
+  "user_id": 42,
+  "query": "fastapi"
+}
+```
+
+To test without the query parameter:
+
+```
+curl -X GET "http://127.0.0.1:8000/users/42"
+```
+
+The output will be:
 
 ```
 {
@@ -155,6 +200,21 @@ def read_item(item_id: int):
     return {"item_id": item_id}
 ```
 
+#### Testing with Curl
+To test a GET method with curl, run:
+
+```
+curl -X GET "http://127.0.0.1:8000/items/1"
+```
+
+Expected output:
+
+```
+{
+  "item_id": 1
+}
+```
+
 In this example, when you make a GET request to /items/{item_id}, it returns a JSON response with the item_id parameter.
 
 ### POST Method:
@@ -173,6 +233,21 @@ def create_item(item: dict):
 
 In this example, when you make a POST request to /items/ with a JSON payload, it returns the same data you sent in the request.
 
+### Testing with Curl
+To test a POST method with curl, run:
+
+```
+curl -X POST "http://127.0.0.1:8000/items/" -H "Content-Type: application/json" -d '{"name": "item1", "price": 20}'
+```
+
+You will get:
+```
+{
+  "name": "item1",
+  "price": 20
+}
+```
+
 ### PUT Method:
 The PUT method is used to update existing data. Here's an example:
 
@@ -187,6 +262,23 @@ def update_item(item_id: int, updated_item: dict):
     return {"item_id": item_id, "updated_item": updated_item}
 ```
 When you make a PUT request to /items/{item_id} with a JSON payload, it updates the item associated with the specified item_id.
+
+#### Testing with Curl
+To test a PUT method with curl, run:
+
+```
+curl -X PUT "http://127.0.0.1:8000/items/1" -H "Content-Type: application/json" -d '{"name": "new_item", "price": 30}'
+```
+
+```
+{
+  "item_id": 1,
+  "updated_item": {
+    "name": "new_item",
+    "price": 30
+  }
+}
+```
 
 ### DELETE Method:
 The DELETE method is used to delete data. Here's an example:
@@ -204,21 +296,90 @@ def delete_item(item_id: int):
 
 A DELETE request to /items/{item_id} deletes the item associated with the specified item_id.
 
+#### Testing with Curl
+To test a DELETE method with curl, run:
+
+```
+curl -X DELETE "http://127.0.0.1:8000/items/1"
+```
+Expected output
+
+```
+{
+  "message": "Item 1 has been deleted"
+}
+```
+
 In these examples, we've shown how to use FastAPI to handle common HTTP methods. FastAPI's automatic request and response handling, as well as its built-in data validation and documentation generation, make it a powerful tool for building web APIs that are not only easy to develop but also well-documented and efficient.
 
 ## Exercises:
-### Task Nr.1 : 
-Create a simple API client which by default greets you and returns current time in YYYY:MM:DD h:m:s
 
-### Task Nr.2: 
-Create a simple CLI program that has 3 options to choose from:
+**Sample Data**
 
-**a :** Generate a random word
+We'll use the following sample dictionary for books:
 
-**b:** Get current time in different part of the world (you can choose NYC, Paris, Honk Kong etc.)
+```
+books = {
+    1: {"title": "The Great Gatsby", "author": "F. Scott Fitzgerald", "year": 1925},
+    2: {"title": "To Kill a Mockingbird", "author": "Harper Lee", "year": 1960},
+    3: {"title": "1984", "author": "George Orwell", "year": 1949}
+}
+```
+For user profiles, use this sample dictionary:
 
-**c:** create a very secured password (https://www.bu.edu/tech/support/information-security/security-for-everyone/how-to-choose-a-strong-password/)
+```
+users = {
+    1: {"name": "Alice", "age": 30, "email": "alice@example.com"},
+    2: {"name": "Bob", "age": 25, "email": "bob@example.com"},
+    3: {"name": "Charlie", "age": 35, "email": "charlie@example.com"}
+}
+```
 
-For every option there should be a the separate endpoint to serve this data.
+### Exercise 1: Using Path Parameters
+
+Create a FastAPI endpoint that returns the details of a book using the book ID as a path parameter. Implement an endpoint /books/{book_id} that retrieves and returns the book information from the books dictionary using the provided book_id.
+
+Testing: Use the following curl command to test your endpoint:
+
+```
+curl -X GET "http://127.0.0.1:8000/books/1"
+```
+
+Expected output:
+
+```
+{
+  "title": "The Great Gatsby",
+  "author": "F. Scott Fitzgerald",
+  "year": 1925
+}
+```
+### Exercise 2: Combining Path and Query Parameters
+Task: Create an endpoint that returns details of an order using both path and query parameters (e.g., /orders/{order_id}?status=shipped).
+
+Implement an endpoint /orders/{order_id} that takes an order_id as a path parameter and an optional status query parameter. If status is provided, include it in the response.
+
+For example:
+```
+curl -X GET "http://127.0.0.1:8000/orders/1?status=shipped"
+```
+
+Expected Output:
+
+```
+{
+  "order_id": 1,
+  "status": "shipped"
+}
+```
+
+### Exercise 3: Testing Different HTTP Methods
+Task: Implement endpoints for all HTTP methods (GET, POST, PUT, DELETE) for managing user profiles.
 
 
+GET: Implement /users/{user_id} to retrieve a user profile using the users dictionary.
+POST: Implement /users/ to add a new user profile.
+PUT: Implement /users/{user_id} to update an existing user profile.
+DELETE: Implement /users/{user_id} to delete a user profile.
+
+For now, you can delete data from dictionary we provided.
