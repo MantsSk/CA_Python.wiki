@@ -377,9 +377,12 @@ Expected Output:
 Task: Implement endpoints for all HTTP methods (GET, POST, PUT, DELETE) for managing user profiles.
 
 
-GET: Implement /users/{user_id} to retrieve a user profile using the users dictionary.
-POST: Implement /users/ to add a new user profile.
-PUT: Implement /users/{user_id} to update an existing user profile.
-DELETE: Implement /users/{user_id} to delete a user profile.
+**GET**: Implement /users/{user_id} to retrieve a user profile using the users dictionary.
+
+**POST**: Implement /users/ to add a new user profile.
+
+**PUT**: Implement /users/{user_id} to update an existing user profile.
+
+**DELETE**: Implement /users/{user_id} to delete a user profile.
 
 For now, you can delete data from dictionary we provided.
