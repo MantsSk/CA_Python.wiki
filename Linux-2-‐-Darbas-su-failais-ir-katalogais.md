@@ -394,9 +394,7 @@ Trinkite atsargiai, linux'as neturi ctrl+z, recycle bin šiukšliadėžės ar pa
 * Perkelkite failą testas.txt į katalogą praktika.
 
 ### Užduotis 7: Failų pervadinimas
-
 * Pervadinkite failą informacija.txt į info.txt kataloge praktika.
-* Papildomos Užduotys: Sunkesnės Užduotys
 
 ### Užduotis 8: Failų paieška kataloguose
 
