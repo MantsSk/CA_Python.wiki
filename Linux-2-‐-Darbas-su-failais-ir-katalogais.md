@@ -359,3 +359,57 @@ naujas.txt  skaiciai.txt
 taip pamatysite, kas bus ištrinta vietoje ls panaudojus komandą rm.
 
 Trinkite atsargiai, linux'as neturi ctrl+z, recycle bin šiukšliadėžės ar panašių sugrįžimo atgal galimybių!
+
+## Užduotys:
+
+### Užduotis 1: Sukurti katalogų hierarchiją
+
+* Sukurkite katalogą pavadinimu praktika.
+* Sukurkite katalogą duomenys kaip praktika subkatalogą.
+* Sukurkite katalogą testai kaip praktika/duomenys subkatalogą.
+
+### Užduotis 2: Sukurti failus
+
+* Sukurkite tuščią failą informacija.txt kataloge praktika.
+* Sukurkite tuščią failą testas.txt kataloge praktika/duomenys/testai.
+
+### Užduotis 3: Navigacija
+
+* Eikite į katalogą praktika/duomenys/testai.
+* Patikrinkite, kurioje failų sistemos vietoje esate.
+
+### Užduotis 4: Katalogo turinio peržiūra
+
+* Grįžkite į praktika katalogą.
+* Peržiūrėkite visą praktika katalogo turinį (įskaitant paslėptus failus).
+
+### Užduotis 5: Failo skaitymas
+
+* Į failą praktika/informacija.txt įrašykite tekstą „Sveiki atvykę į praktikos užduotis“.
+* Perskaitykite failo informacija.txt turinį konsolėje.
+
+### Užduotis 6: Failų kopijavimas ir perkėlimas
+
+* Nukopijuokite failą informacija.txt į katalogą praktika/duomenys.
+* Perkelkite failą testas.txt į katalogą praktika.
+
+### Užduotis 7: Failų pervadinimas
+
+* Pervadinkite failą informacija.txt į info.txt kataloge praktika.
+* Papildomos Užduotys: Sunkesnės Užduotys
+
+### Užduotis 8: Failų paieška kataloguose
+
+* Suraskite visus .txt failus kataloge praktika ir jo subkataloguose.
+* Patikrinkite, ar yra failas su žodžiu „testas“ pavadinime.
+
+### Užduotis 9: Failų turinio analizė
+
+* Patikrinkite, kiek eilučių yra faile praktika/informacija.txt.
+* Pakeiskite faile informacija.txt visus žodžius „praktikos“ į „mokymosi“.
+
+### Užduotis 10: Katalogo dydžio analizė
+
+* Suskaičiuokite visų failų dydžius kataloge praktika ir parodykite bendrą dydį baitais.
+* Patikrinkite, kuris failas kataloge praktika yra didžiausias.
+
