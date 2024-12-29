@@ -16,7 +16,7 @@ Kol kas naudosim paprastą Ubuntu, kad susipažinti su Linux ir vėlesnis darbas
 
 Virtuali mašina (VM) yra programinės įrangos emuliatorius, kuris atkuria fizinės kompiuterio aparatinės įrangos funkcionalumą virtualioje aplinkoje. Ji yra naudojama daugelyje skirtingų sričių, ir jos pagrindinis tikslas yra sukurti izoliuotą aplinką, kurioje galima vykdyti operacinę sistemą ir programinę įrangą, tačiau tai veikia virtualioje, o ne fizinėje kompiuterio aplinkoje. 
 
-https://www.youtube.com/watch?v=N5gworNCJuY
+https://www.youtube.com/watch?v=mQP0wqNT_DI
 
 ## Linux Ubuntu instaliacija 
 
@@ -32,7 +32,7 @@ Instaliacija su Parallels (Mac) - https://www.youtube.com/watch?v=1vht7h3EQtc
 
 ### VirtualBox - (Kas naudoja Windows arba Mac, išskyrus M1/M2)
 
-Alternatyva kas negali dirbti su Hyper-V arba Parallels būtų VirtualBox (ji tik turi ribotą Mac M1/M2 supporta) - https://www.virtualbox.org/wiki/Downloads
+Alternatyva kas negali dirbti su Hyper-V arba Parallels būtų VirtualBox (ji tik turi ribotą Mac M1/M2 supporta) - https://www.oracle.com/virtualization/technologies/vm/downloads/virtualbox-downloads.html
 
 Instaliacija - https://www.youtube.com/watch?v=ilCB9T3D_2M
 
