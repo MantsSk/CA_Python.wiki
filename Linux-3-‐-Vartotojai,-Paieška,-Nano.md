@@ -261,3 +261,33 @@ userdel: antanas mail spool (/var/mail/antanas) not found
 
 Ištrynėme, informaciją apie mail spool ignoruokime. -r argumentą panaudojome tam, kad ištrintumėm ir antano namų katalogą, be šio argumento jis būtų paliktas. 
 
+### Užduotys
+
+## Užduotis 1: Naujo vartotojo sukūrimas
+
+* Prisijunkite kaip root (arba naudokite jau turimą supervartotojo prieigą).
+* Sukurkite naują vartotoją pavadinimu jonas ir, kad būtų sukurtas namų katalogas.
+* Suteikite vartotojui slaptažodį.
+
+## Užduotis 2: Naujo vartotojo sukūrimas
+
+* Įsitikinkite, kad vartotojas jonas gali naudoti komandą sudo.
+* Jei ne, atidarykite pamodifikuokite tam tikrą failą, kad sudo prieiga būtų gauta.
+
+## Užduotis 3: Failų paieška
+
+* Atsijunkite nuo root ir prisijunkite kaip jonas.
+* Savo namų kataloge (ar kitame nurodytame kataloge) suraskite visus .sh failus. Jei jų nėra, sukurkite.
+
+## Užduotis 4: Darbas su „nano“
+
+* Vis dar būdami prisijungę kaip jonas, sukurkite naują failą pasveikinimas.txt.
+* Įrašykite į failą kelias eilutes (pvz., „Sveiki! Čia jonas.“).
+* Išsaugokite pakeitimus ir uždarykite nano.
+* Patikrinkite failo turinį su cat.
+
+## Užduotis 5: Vartotojo ištrynimas
+
+* Grįžkite į supervartotojo (arba „root“) aplinką.
+* Ištrinkite vartotoją jonas bei jo namų katalogą.
+
