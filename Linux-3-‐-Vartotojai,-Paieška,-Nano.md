@@ -1,8 +1,21 @@
 # Naujo vartotojo sukūrimas
 
+Nors mūsų atveju nesate prijungtas kaip _root_ vartotojas **(ir tai yra gerai)**. Prie kai kurių serverių būsite prie root prijungti automatiškai. Pavyzdys kaip prisijungti kaip root vartotojui ir įjungti šitas teises:
+
+```
+sudo passwd root
+su
+```
+
+Nustatome slaptažodį root vartotojui ir prisijungiame. Matysite tokią ar panašią eilutę:
+
+```
+root@ubuntu-linux-2404:/home/parallels#
+```
+
 Jeigu atkreipėte dėmesį, prieš kursorių yra grotelės, jos rodo, kad esate supervartotojas, ir galite daryti absoliučiai viską, ką panorėję šioje komandinėje eilutėje. Turite leidimą viskam, galite viena trumpa komanda sunaikinti visą failų sistemą. 
 
-Nuolat dirbti tokiame režime nėra praktiška, kadangi galite padaryti brangiai kainuosiančių klaidų. Susikurkime naują vartotoją:
+Nuolat dirbti tokiame režime nėra praktiška, kadangi galite padaryti brangiai kainuosiančių klaidų. Išmokime susikurti naują vartotoją:
 
 ```bash
 root@j4sq:~# sudo useradd -m vartotojas
@@ -28,6 +41,13 @@ ir vietoje *root@j4sq:~#* matome dolerio ženkliuką, vadinasi vartotojas pakeis
 ```bash
 $ bash
 vartotojas@j4sq:/root$ 
+```
+
+Pereikime į naujai sukurto vartotojo katalogą. 
+
+```
+cd ~
+pwd
 ```
 
 # Paieška
