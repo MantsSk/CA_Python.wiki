@@ -261,4 +261,5 @@ Ir po to perkrovę puslapį, pamatysime pokyčius:
 
 ## Užduotys:
 
-### Užduotis 1: Pakeisti numatytojo nginx puslapio spalvą ir patikrinti rezultatus paleidus serverį - 127.0.0.1
+### Užduotis 1: 
+Pakeisti numatytojo nginx puslapio spalvą ir patikrinti rezultatus paleidus serverį - 127.0.0.1
