@@ -263,3 +263,25 @@ Ir po to perkrovę puslapį, pamatysime pokyčius:
 
 ### Užduotis 1: 
 Pakeisti numatytojo nginx puslapio spalvą ir patikrinti rezultatus paleidus serverį - 127.0.0.1
+
+### Papildomos užduotys
+* Peržiūrėti kas yra /lib direktorijoj
+* Išspausdinti visus failus, kurių pavadinime yra ".so"
+* Sukurti direktoriją "my_libs" savo namų direktorijoj
+* Nukopijuoti visus failus, kurių pavadinime yra ".so" iš /lib į "my_libs" direktoriją
+* Pervadinti "my_libs" direktoriją į "ubuntu_libs"
+* Išvesti "tar" komandos manualą į ".tar_manual.txt" failą
+* Pakeisti ".tar_manual.txt" prieigos teises taip, kad savininkas: skaito, rašo; grupė: paleidžia, skaito; visi kiti: skaito;
+* Peržiūrėti failo turinį
+* Peržiūrėti kiek užima failas, įsitikinti, kad jo prieigos teisės teisingos
+* Kiek kartų, paskutinėse 100-ame "tar" komandos manualo eilučių minimas žodis "archive"?
+* Suarchyvuokite "ubuntu_libs" direktoriją į failą "ubuntu_libs.tar.gz"
+* Ištrinkite direktoriją "ubuntu_libs"
+* Sukurkite direktorją "archive_contents"
+* Išskleiskite "ubuntu_libs.tar.gz" į "archive_contents"
+* Išveskite trečią savo panaudotą komandą
+* Sukurkite naują naudotoją su administratoriaus teisėmis
+* Prisijunkite kaip tas naudotojas
+* Peržiūrėkite, kiek ir kokių naudotojų yra sistemoje
+* Pabandykite ištrinti "archive_contents" direktoriją
+* Grįškite į savo naudotoją, senąjį ištrinkite
