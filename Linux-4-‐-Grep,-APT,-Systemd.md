@@ -258,3 +258,7 @@ vartotojas@j4sq:/etc/apache2$ sudo systemctl restart nginx
 Ir po to perkrovę puslapį, pamatysime pokyčius:
 
 <img width="867" alt="image" src="https://github.com/MantsSk/CA_Python/assets/22573801/06df9811-1855-44ab-84d8-2110eb48e557">
+
+## Užduotys:
+
+### Užduotis 1: Pakeisti numatytojo nginx puslapio spalvą ir patikrinti rezultatus paleidus serverį - 127.0.0.1
