@@ -107,7 +107,7 @@ cd mysite/
 
 ### Konfiguruojame Apache2 serverį:
 
-dabar reikės sukonfigūruoti apache serverį. Mūsų aplikacijai reikės sukurti konfigūracinį failą, *nano /etc/apache2/sites-enabled/django_app.conf*:
+dabar reikės sukonfigūruoti apache serverį. Mūsų aplikacijai reikės sukurti konfigūracinį failą, *nano /etc/apache2/sites-available/django_app.conf*:
 
 ```apache
 <VirtualHost *:80>
