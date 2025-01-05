@@ -156,10 +156,16 @@ dabar reikės sukonfigūruoti apache serverį. Mūsų aplikacijai reikės sukurt
 
 * likusioji dalis - nurodome, kad nurodyti katalogai ir failai bus pasiekiami be jokių apribojimų. 
 
-Šiuo metu, užėję į savo puslapį matysime standartinį apache welcome puslapį, nes :80 prievadas kraunasi iš kito failo, kuris yra greta mūsų django_app.conf. Reikia jį tiesiog pervadinti.
+Šiuo metu, užėję į savo puslapį matysime standartinį apache welcome puslapį, nes :80 prievadas kraunasi iš kito failo, kuris yra greta mūsų django_app.conf. Įjunkime mūsų puslapį, tai padarysime komanda:
 
-```bash
-mv 000-default.conf 000-default.conf.backup
+```
+sudo a2ensite django_app.conf
+```
+
+Ir išjunkime standartinį:
+
+```
+sudo a2dissite 000-default.conf
 ```
 
 perkraukime apache:
@@ -179,7 +185,7 @@ Pirmas dalykas, ką reikia pataisyti - mūsų settings.py:
 ...
 DEBUG = False
 
-ALLOWED_HOSTS = ["j4sq.l.dedikuoti.lt"]
+ALLOWED_HOSTS = ["CIA_BUS_IP_ADRESAS"]
 ...
 
 ```
