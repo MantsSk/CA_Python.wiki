@@ -2,9 +2,15 @@
 
 Čia bus diegimo į serverį instrukcija. Serveryje naudosime Ubuntu linux distribuciją, apache web serverį, mod_wsgi interfeisą (tarpininkas tarp web serverio ir python aplikacijos). 
 
-Šiame pavyzdyje diegsime Django projektą mysite, kuriame yra program myblog (mysite/myblog).
+Naudosime Linode servisą. https://cloud.linode.com/linodes
 
-[Autoserviso diegimo į serverį todo sąrašas](https://github.com/robotautas/kursas/blob/master/Django%20diegimas%20%C4%AF%20server%C4%AF_2.docx)
+Naudojau patį paprasčiausią ir pigiausią planą
+<img width="1250" alt="image" src="https://github.com/user-attachments/assets/1bae049b-2ab9-47e9-9ca6-8b5d29a93a83" />
+
+Taip pat suvedame slaptažodį ir sukursime aplinką kuriame hostinsime Django serverį.
+
+<img width="1348" alt="image" src="https://github.com/user-attachments/assets/0acd9ea7-3079-4ff6-82fc-68c61a871cdb" />
+
 
 Taigi pradėkime:
 
