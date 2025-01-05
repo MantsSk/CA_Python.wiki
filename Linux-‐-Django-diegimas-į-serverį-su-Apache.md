@@ -1,3 +1,5 @@
+Originali paskaita čia, pridėjau keletą vietų - https://github.com/robotautas/kursas/blob/master/Django/MDs10/django10.md
+
 # Diegimas į serverį
 
 Čia bus diegimo į serverį instrukcija. Serveryje naudosime Ubuntu linux distribuciją, apache web serverį, mod_wsgi interfeisą (tarpininkas tarp web serverio ir python aplikacijos). 
@@ -19,7 +21,7 @@ prisijunkime per ssh:
 ```bash
 $ ssh jūsų_vartotojas@jūsų_adresas_arba_IP
 ```
-Jei jungsitės per root vartotoją, sudo komandų niekur vesti nereikės.
+Jei jungsitės per root vartotoją, sudo komandų niekur vesti nereikės. Aišku, reikėtų prisiminti, kad rekomenduojama sukurti naują vartotoją ir pridėti prie sudoers, nes viską daryti per root access nėra itin saugu. 
 
 atnaujinkime mūsų linux paketus:
 
@@ -61,7 +63,12 @@ susikurkime katalogą (jei nėra) savo aplikacijai:
 mkdir /var/www
 ```
 
-Dabar savo priemonėmis (ftp) nukopijuokime mūsų aplikaciją į /var/www katalogą serveryje (gali tekti pakeisti teises, kad leistų kopijuoti failus į www), galutinis rezultatas bus toks:
+Dabar nukopijuokime mūsų aplikaciją į /var/www katalogą serveryje. Galime tai padaryti su scp (atsijunkite nuo serverio) bei pakeiskite path'us į sau tinkamus:
+
+```
+scp -r /Users/mantasskara/Desktop/mysite root@139.162.175.64:/var/www/mysite
+```
+
 
 ```bash
 pwd
