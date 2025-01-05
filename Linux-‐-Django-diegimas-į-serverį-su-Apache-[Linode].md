@@ -1,4 +1,4 @@
-Originali paskaita čia, pridėjau keletą vietų - https://github.com/robotautas/kursas/blob/master/Django/MDs10/django10.md
+Originali paskaita čia. Pridėjau keletą vietų ir pritaikiau, kad būtų tinkama prie Linode serviso  - https://github.com/robotautas/kursas/blob/master/Django/MDs10/django10.md
 
 # Diegimas į serverį
 
