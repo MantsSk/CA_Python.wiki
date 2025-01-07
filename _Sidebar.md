@@ -119,7 +119,7 @@
 [Linux 2 - Darbas su failais ir katalogais](https://github.com/MantsSk/CA_Python/wiki/Linux-2-%E2%80%90-Darbas-su-failais-ir-katalogais) \
 [Linux 3 ‐ Vartotojai, Paieška, Nano](https://github.com/MantsSk/CA_Python/wiki/Linux-3-%E2%80%90-Vartotojai,-Paie%C5%A1ka,-Nano) \
 [Linux 4 ‐ Grep, APT, Systemd](https://github.com/MantsSk/CA_Python/wiki/Linux-4-%E2%80%90-Grep,-APT,-Systemd) \
-[Django Deployment - Apache](Linux ‐ Django diegimas į serverį su Apache [Linode])
+[Django Deployment - Apache - Linode](https://github.com/MantsSk/CA_Python/wiki/Linux-%E2%80%90-Django-diegimas-%C4%AF-server%C4%AF-su-Apache-%5BLinode%5D) \
 [Django Deployment į Linux Serverį ‐ 1 dalis](https://github.com/MantsSk/CA_Python/wiki/Django-Deployment-%C4%AF-Linux-Server%C4%AF-%E2%80%90-1-dalis) \
 [Django Deployment į Linux Serverį ‐ 2 dalis](https://github.com/MantsSk/CA_Python/wiki/Django-Deployment-%C4%AF-Linux-Server%C4%AF-%E2%80%90-2-dalis) \
 [Django Deployment į Linux Serverį ‐ 3 dalis](https://github.com/MantsSk/CA_Python/wiki/Django-Deployment-%C4%AF-Linux-Server%C4%AF-%E2%80%90-3-dalis) \
