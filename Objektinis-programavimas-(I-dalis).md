@@ -77,15 +77,9 @@ kate1.miaukseti()
 ```
 
 
-# 4 objektinio programavimo principai:
+# 4 objektinio programavimo principai - Inkapsuliacija
 
 **Inkapsuliacija** (Encapsulation) – vidiniai objekto (klasės) duomenys yra slepiami ir pasiekiami tik metodais (savybėmis, funkcijomis). Tai leidžia neprisirišti prie vidinės objekto struktūros, jį nesunkiai pakeisti kitu arba pakeisti jo struktūrą, nekeičiant pirminio kodo
-
-**Abstrakcija** (Abstraction) – galimybė naudotis objektais, nesigilinant į tai, kaip jie veikia. Supaprastina objektų naudojimą, sumažina pakeitimų poveikį likusiams kodui
-
-Geras pavyzdys - https://www.pythontutorial.net/python-oop/python-private-attributes
-
-**Kiti du - **paveldimumas** ir **polimorfizmas**, kitoje paskaitoje**
 
 ```
 class Kate:
